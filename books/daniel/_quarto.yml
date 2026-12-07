@@ -1,0 +1,32 @@
+project:
+  type: book
+  output-dir: ../../_site/daniel
+
+book:
+  title: "Daniel"
+  subtitle: "Studies in biblical prophecy"
+  author: "Daniel Muñoz"
+  site-url: https://prophecies.munoz.app/daniel/
+  chapters:
+    - index.qmd
+  sidebar:
+    search: true
+    tools:
+      - icon: house
+        href: https://prophecies.munoz.app/
+        text: All books
+  page-footer:
+    left: "Prophecies · Daniel Muñoz"
+    right:
+      - text: All books
+        href: https://prophecies.munoz.app/
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true
+    number-sections: true
+    lang: en
+    smooth-scroll: true
+    link-external-newwindow: true

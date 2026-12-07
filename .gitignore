@@ -5,3 +5,6 @@ __pycache__/
 *.pyc
 .env
 .env.*
+# Quarto creates these project-local ignore files automatically.
+books/*/.gitignore
+*.quarto_ipynb

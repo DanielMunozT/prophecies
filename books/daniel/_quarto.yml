@@ -29,4 +29,3 @@ format:
     number-sections: true
     lang: en
     smooth-scroll: true
-    link-external-newwindow: true

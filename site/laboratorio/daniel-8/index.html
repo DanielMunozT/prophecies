@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Tres maneras de leer Daniel 8:3–4: texto continuo, pronunciación interlineal y gramática por color.">
+  <title>Daniel 8 · Laboratorio de lectura</title>
+  <link rel="stylesheet" href="reader.css">
+  <script src="passage.js" defer></script>
+  <script src="reader.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#passage">Ir al texto</a>
+  <header class="site-header"><a class="brand" href="../../">Prophecies<span> / </span>Laboratorio</a><a href="../../daniel/">Libro de Daniel <span aria-hidden="true">↗</span></a></header>
+  <main>
+    <section class="intro" aria-labelledby="page-title">
+      <div><p class="eyebrow">Una página, tres maneras de leer</p><h1 id="page-title">La visión del carnero</h1><p class="subtitle">Daniel 8:3–4 <span>·</span> Español <span>·</span> Prototipo de lectura</p></div>
+      <p class="intro-note">Lee primero. Después, toca una palabra para seguir sus huellas en Daniel.</p>
+    </section>
+    <section class="design-bar" aria-label="Opciones de diseño">
+      <div class="designs" role="group" aria-label="Elegir diseño">
+        <button data-design="lectura" aria-pressed="false"><span>A</span> Lectura</button>
+        <button data-design="interlineal" aria-pressed="true"><span>B</span> Interlineal</button>
+        <button data-design="subrayado" aria-pressed="false"><span>C</span> Subrayado</button>
+      </div>
+      <p id="design-description">Texto y transliteración, con espacio para leer los dos.</p>
+    </section>
+    <div class="workspace">
+      <article class="reading-card" aria-label="Pasaje de Daniel">
+        <div class="reading-toolbar">
+          <span class="passage-label">DANIEL <b>08</b></span>
+          <div class="controls">
+            <label><input id="pronunciation" type="checkbox" checked> Pronunciación</label>
+            <label><input id="gender" type="checkbox" checked> Color</label>
+            <button id="font-size" aria-label="Aumentar tamaño del texto" aria-pressed="false">A<span class="large-a">A</span></button>
+          </div>
+        </div>
+        <div id="passage" class="passage" tabindex="-1"><p>Cargando el pasaje…</p></div>
+        <noscript><p>Activa JavaScript para ver este prototipo interactivo.</p></noscript>
+        <div class="reading-bottom"><span>3–4 / 27 versículos</span><button id="clear-selection">Quitar selección</button></div>
+      </article>
+      <aside class="inspector" aria-labelledby="inspector-heading">
+        <div class="inspector-top"><span class="eyebrow">Una palabra, sus conexiones</span><button id="close-inspector" aria-label="Cerrar detalles">×</button></div>
+        <div id="word-details"><h2 id="inspector-heading">Sigue una palabra</h2><p class="empty-note">Selecciona cualquier palabra del pasaje. Aquí aparecerán su forma original, su gramática y sus coincidencias en Daniel.</p><div class="try"><span>Para empezar</span><button data-select="27Gdj">altos <span>↗</span></button><button data-select="27Drk">mantenerse en pie <span>↗</span></button></div><p class="aside-note">El texto permanece en su sitio mientras exploras.</p></div>
+      </aside>
+    </div>
+    <section class="below-reading">
+      <details><summary>Cómo leer los colores</summary><p><span class="key masculine">Azul</span>: masculino en el original. <span class="key feminine">Rosa</span>: femenino en el original. La tinta oscura reúne las formas sin distinción de género y las marcadas como comunes o de ambos géneros; el panel distingue cada caso. El color no describe el género español.</p><p>En el diseño C, la misma información aparece como un subrayado suave. Puedes apagar el color en cualquier diseño. Los detalles gramaticales también están disponibles al seleccionar una palabra.</p></details>
+      <details><summary>Sobre esta muestra y sus fuentes</summary><p>Ensayo de diseño con una traducción española propia y provisional. No es todavía la edición definitiva ni aplica un vocabulario revisado de todo Daniel. Las palabras auxiliares añadidas para leer en español quedan sin color cuando no tienen una marca de género propia.</p><p>La línea inferior es una transliteración de trabajo, no AFI ni una reconstrucción verificada de la pronunciación antigua. El audio queda para una fase posterior. El guion une algunas unidades alineadas; no marca necesariamente una pausa.</p><p>Este fragmento se presenta como prosa. No se han añadido divisiones poéticas ni interpretaciones proféticas. El espaciado del diseño B separa versículos, no versos poéticos.</p><p>Texto hebreo: Westminster Leningrad Codex (dominio público). Lemas y morfología: <a href="https://hb.openscriptures.org/">Open Scriptures Hebrew Bible</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Se han añadido alineación española, transliteración y visualización. <a id="source-link" href="https://github.com/openscriptures/morphhb">Versión de la fuente</a>.</p><p>Las coincidencias se calculan a partir de las palabras del texto escrito de Daniel, sin sumar las lecturas marginales. Conservan el idioma y el lema aumentado de la fuente; los cognados arameos no se mezclan con los lemas hebreos. Fuera de 8:3–4 se muestra el contexto hebreo: su traducción sigue pendiente.</p></details>
+    </section>
+    <footer><span>Elige A, B o C, y ajusta la pronunciación y el color.</span><button id="copy-link">Copiar enlace a este diseño</button><span id="copy-status" role="status"></span></footer>
+  </main>
+</body>
+</html>

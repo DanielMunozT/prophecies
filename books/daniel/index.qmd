@@ -10,4 +10,8 @@ The first planned study is **Daniel 8**. The findings will be added here when re
 
 The book structure is in place. No research chapters have been published yet.
 
+## Reading preview
+
+[Try the Daniel 8:3–4 Spanish reading preview](https://prophecies.munoz.app/laboratorio/daniel-8/): compare three layouts with original-language gender, optional transliteration, and word details. This is an experimental reading interface with provisional wording, not a published research chapter.
+
 [Browse both books](../)

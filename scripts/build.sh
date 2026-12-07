@@ -11,7 +11,7 @@ else
 fi
 rm -rf _site
 mkdir -p _site
-cp site/index.html site/styles.css _site/
+cp -R site/. _site/
 "$quarto_bin" render books/daniel --to html
 "$quarto_bin" render books/revelation --to html
 python3 scripts/check-site.py _site

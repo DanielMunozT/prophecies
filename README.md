@@ -7,12 +7,15 @@ Two Quarto HTML books by Daniel Muñoz:
 - [Daniel](https://prophecies.munoz.app/daniel/)
 - [Revelation](https://prophecies.munoz.app/revelation/)
 
-The [Spanish Daniel study reader](https://prophecies.munoz.app/biblia/daniel/)
-contains all twelve chapters with original-language word identities, grammar,
+The [Spanish](https://prophecies.munoz.app/biblia/daniel/) and
+[English](https://prophecies.munoz.app/biblia/daniel/en.html) Daniel study readers
+contain all twelve chapters with original-language word identities, grammar,
 working transliteration, vocabulary labels, and concordance navigation. It is
-an initial editorial draft, with review limits and full source/license credits
+an AI-assisted editorial draft, with review limits and full source/license credits
 in its [methodology](https://prophecies.munoz.app/biblia/daniel/methodology.html).
-The adapted Spanish text and alignment are CC BY-SA 4.0; source morphology and
+Colors retain original grammatical gender; italics identify supplied words.
+English distinguishes singular thou/thee/thy from plural ye/you/your. The adapted
+Spanish and English texts and alignment are CC BY-SA 4.0; source morphology and
 lexicon credits are preserved separately. Generated reader data should be
 edited and rebuilt from the private source repository, not patched here.
 
@@ -34,7 +37,7 @@ Pushes to `main` build both books, check local links, and deploy `_site/` using 
 ## Structure
 
 - `site/`: collection homepage and static readers.
-- `site/biblia/daniel/`: complete Spanish Daniel reader and generated data.
+- `site/biblia/daniel/`: complete Spanish and English Daniel readers and generated data.
 - `books/daniel/`: released Daniel manuscript.
 - `books/revelation/`: released Revelation manuscript.
 - `scripts/`: build and link checks.

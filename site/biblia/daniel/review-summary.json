@@ -1,0 +1,4500 @@
+{
+  "schemaVersion": 1,
+  "book": "Daniel",
+  "status": "AI-reviewed editorial draft",
+  "complete": true,
+  "languages": {
+    "es": {
+      "reviewedVerses": 357,
+      "suppliedSpans": 436
+    },
+    "en": {
+      "reviewedVerses": 357,
+      "suppliedSpans": 501
+    }
+  },
+  "reviewedVerses": 357,
+  "reports": [
+    {
+      "chapter": 1,
+      "part": null,
+      "status": "agent-reviewed-draft",
+      "checkedRefs": [
+        "Dan.1.1",
+        "Dan.1.2",
+        "Dan.1.3",
+        "Dan.1.4",
+        "Dan.1.5",
+        "Dan.1.6",
+        "Dan.1.7",
+        "Dan.1.8",
+        "Dan.1.9",
+        "Dan.1.10",
+        "Dan.1.11",
+        "Dan.1.12",
+        "Dan.1.13",
+        "Dan.1.14",
+        "Dan.1.15",
+        "Dan.1.16",
+        "Dan.1.17",
+        "Dan.1.18",
+        "Dan.1.19",
+        "Dan.1.20",
+        "Dan.1.21"
+      ],
+      "scope": {},
+      "uncertainties": [],
+      "candidateDispositions": []
+    },
+    {
+      "chapter": 2,
+      "part": "a",
+      "status": "agent-reviewed-draft-partial-chapter",
+      "checkedRefs": [
+        "Dan.2.1",
+        "Dan.2.2",
+        "Dan.2.3",
+        "Dan.2.4",
+        "Dan.2.5",
+        "Dan.2.6",
+        "Dan.2.7",
+        "Dan.2.8",
+        "Dan.2.9",
+        "Dan.2.10",
+        "Dan.2.11",
+        "Dan.2.12",
+        "Dan.2.13",
+        "Dan.2.14",
+        "Dan.2.15",
+        "Dan.2.16",
+        "Dan.2.17",
+        "Dan.2.18",
+        "Dan.2.19",
+        "Dan.2.20",
+        "Dan.2.21",
+        "Dan.2.22",
+        "Dan.2.23",
+        "Dan.2.24",
+        "Dan.2.25"
+      ],
+      "scope": "Only Daniel2:1–25. Every source group and its OSHB original morphology read; structural coverage checked independently. Verses26–49 remain untouched and unreviewed by this pass.",
+      "uncertainties": [],
+      "candidateDispositions": []
+    },
+    {
+      "chapter": 2,
+      "part": "b",
+      "status": "agent-reviewed-draft",
+      "checkedRefs": [
+        "Dan.2.26",
+        "Dan.2.27",
+        "Dan.2.28",
+        "Dan.2.29",
+        "Dan.2.30",
+        "Dan.2.31",
+        "Dan.2.32",
+        "Dan.2.33",
+        "Dan.2.34",
+        "Dan.2.35",
+        "Dan.2.36",
+        "Dan.2.37",
+        "Dan.2.38",
+        "Dan.2.39",
+        "Dan.2.40",
+        "Dan.2.41",
+        "Dan.2.42",
+        "Dan.2.43",
+        "Dan.2.44",
+        "Dan.2.45",
+        "Dan.2.46",
+        "Dan.2.47",
+        "Dan.2.48",
+        "Dan.2.49"
+      ],
+      "scope": "Daniel2:26–49 only. All original groups read with source surface and morphology; first25 verses preserved by hash. Chapter2 may now be marked agent-reviewed-draft across both reports.",
+      "uncertainties": [],
+      "candidateDispositions": []
+    },
+    {
+      "chapter": 3,
+      "part": null,
+      "status": "agent-reviewed-with-documented-uncertainties",
+      "checkedRefs": [
+        "Dan.3.1",
+        "Dan.3.2",
+        "Dan.3.3",
+        "Dan.3.4",
+        "Dan.3.5",
+        "Dan.3.6",
+        "Dan.3.7",
+        "Dan.3.8",
+        "Dan.3.9",
+        "Dan.3.10",
+        "Dan.3.11",
+        "Dan.3.12",
+        "Dan.3.13",
+        "Dan.3.14",
+        "Dan.3.15",
+        "Dan.3.16",
+        "Dan.3.17",
+        "Dan.3.18",
+        "Dan.3.19",
+        "Dan.3.20",
+        "Dan.3.21",
+        "Dan.3.22",
+        "Dan.3.23",
+        "Dan.3.24",
+        "Dan.3.25",
+        "Dan.3.26",
+        "Dan.3.27",
+        "Dan.3.28",
+        "Dan.3.29",
+        "Dan.3.30"
+      ],
+      "scope": {
+        "languages": [
+          "es",
+          "en"
+        ],
+        "method": "Two 15-verse sections read against every original Aramaic surface and morphological tag; original articles, number, person, verbal voice and supplied expressions compared to both texts. Candidate inventory checked separately.",
+        "sourceWords": 596
+      },
+      "uncertainties": [
+        "Instrument identifications remain approximate.",
+        "OSHB singular tag on my gods at3:14 differs from conventional contextual plural; retained with note.",
+        "Scope of elliptical if at3:17 remains open.",
+        "Written/marginal variants retained separately; source grammatical annotations are not independently certified."
+      ],
+      "candidateDispositions": []
+    },
+    {
+      "chapter": 4,
+      "part": null,
+      "status": "agent-reviewed-with-documented-uncertainties",
+      "checkedRefs": [
+        "Dan.4.1",
+        "Dan.4.2",
+        "Dan.4.3",
+        "Dan.4.4",
+        "Dan.4.5",
+        "Dan.4.6",
+        "Dan.4.7",
+        "Dan.4.8",
+        "Dan.4.9",
+        "Dan.4.10",
+        "Dan.4.11",
+        "Dan.4.12",
+        "Dan.4.13",
+        "Dan.4.14",
+        "Dan.4.15",
+        "Dan.4.16",
+        "Dan.4.17",
+        "Dan.4.18",
+        "Dan.4.19",
+        "Dan.4.20",
+        "Dan.4.21",
+        "Dan.4.22",
+        "Dan.4.23",
+        "Dan.4.24",
+        "Dan.4.25",
+        "Dan.4.26",
+        "Dan.4.27",
+        "Dan.4.28",
+        "Dan.4.29",
+        "Dan.4.30",
+        "Dan.4.31",
+        "Dan.4.32",
+        "Dan.4.33",
+        "Dan.4.34",
+        "Dan.4.35",
+        "Dan.4.36",
+        "Dan.4.37"
+      ],
+      "scope": {
+        "languages": [
+          "es",
+          "en"
+        ],
+        "method": "Read in sections4:1–18 and4:19–37 against every original surface/morphology; reviewed source-linked wording, articles, negation, person/number, supplied spans and morphology caveats.",
+        "sourceWords": 634
+      },
+      "uncertainties": [
+        "Human specialist review of Aramaic lexical and source-morphology anomalies remains necessary.",
+        "Redeem/break off nuance4:27 not resolved theologically.",
+        "Holy gods and watcher terminology retained without prophetic identifications."
+      ],
+      "candidateDispositions": []
+    },
+    {
+      "chapter": 5,
+      "part": "a",
+      "status": "reviewed-scope-complete",
+      "checkedRefs": [
+        "Dan.5.1",
+        "Dan.5.2",
+        "Dan.5.3",
+        "Dan.5.4",
+        "Dan.5.5",
+        "Dan.5.6",
+        "Dan.5.7",
+        "Dan.5.8",
+        "Dan.5.9",
+        "Dan.5.10",
+        "Dan.5.11",
+        "Dan.5.12",
+        "Dan.5.13",
+        "Dan.5.14",
+        "Dan.5.15",
+        "Dan.5.16"
+      ],
+      "scope": {
+        "languages": [
+          "en",
+          "es"
+        ],
+        "verses": 16,
+        "writtenOriginalWords": 303,
+        "morphologicalComponents": 500,
+        "method": "Every written Aramaic word and segmented morphology in5:1–16 read against both target texts, with all marginal entries and source notes in scope. OSHB corpus is primary and ULT is an alignment scaffold. This is agent review, not specialist certification."
+      },
+      "uncertainties": [
+        {
+          "ref": "Dan.5.2",
+          "sourceId": "277G6",
+          "issue": "Concubines is tagged Ncfsc here but Ncfpc in5:3. Main reading remains contextual plural, source unchanged; morphology requires specialist review."
+        },
+        {
+          "ref": "Dan.5.7",
+          "sourceId": "27kTA",
+          "issue": "Marginal Chaldeans form is tagged N g masculine plural construct plus1cs. The main written determined plural is retained; no my inserted. Marginal analysis needs specialist review."
+        },
+        {
+          "ref": "Dan.5.12",
+          "sourceIds": [
+            "27EPL",
+            "27juf",
+            "27FjT"
+          ],
+          "issue": "Capability list combines singular and plural participles, infinitive and feminine-singular found; activities are rendered readably but exact syntactic analysis remains open."
+        },
+        {
+          "refs": [
+            "Dan.5.6",
+            "Dan.5.7",
+            "Dan.5.16"
+          ],
+          "issue": "Knots of the loins is intentionally literal; no physiological diagnosis or administrative explanation of third is asserted."
+        }
+      ],
+      "candidateDispositions": [
+        {
+          "ref": "Dan.5.1",
+          "sourceId": "27H1T",
+          "morph": "ANcmsd/Td",
+          "es": "El rey",
+          "en": "The king",
+          "articleDisposition": "Definiteness realized by the particular target article, possessive/construct relation or shared phrase determiner."
+        },
+        {
+          "ref": "Dan.5.1",
+          "sourceId": "27zSa",
+          "morph": "AAcmsd/Td",
+          "es": "los mil.",
+          "en": "the thousand.",
+          "articleDisposition": "Definiteness realized by the particular target article, possessive/construct relation or shared phrase determiner."
+        },
+        {
+          "ref": "Dan.5.1",
+          "sourceId": "27BQz",
+          "morph": "ANcmsd/Td",
+          "es": "vino",
+          "en": "wine",
+          "articleDisposition": "Aramaic determined-state mass/material noun rendered generically without repeated target article; contextual state retained in source metadata."
+        },
+        {
+          "ref": "Dan.5.2",
+          "sourceId": "27wvJ",
+          "morph": "ANcmsd/Td",
+          "es": "el vino,",
+          "en": "the wine,",
+          "articleDisposition": "Definiteness realized by the particular target article, possessive/construct relation or shared phrase determiner."
+        },
+        {
+          "ref": "Dan.5.2",
+          "sourceId": "27Z4q",
+          "morph": "ANcmsd/Td",
+          "es": "oro",
+          "en": "gold",
+          "articleDisposition": "Aramaic determined-state mass/material noun rendered generically without repeated target article; contextual state retained in source metadata."
+        },
+        {
+          "ref": "Dan.5.2",
+          "sourceId": "27qyW",
+          "morph": "AC/Ncmsd/Td",
+          "es": "y plata",
+          "en": "and silver",
+          "articleDisposition": "Aramaic determined-state mass/material noun rendered generically without repeated target article; contextual state retained in source metadata."
+        },
+        {
+          "ref": "Dan.5.2",
+          "sourceId": "27i5i",
+          "morph": "ANcmsd/Td",
+          "es": "del templo",
+          "en": "the temple",
+          "articleDisposition": "Definiteness realized by the particular target article, possessive/construct relation or shared phrase determiner."
+        },
+        {
+          "ref": "Dan.5.2",
+          "sourceId": "27HP6",
+          "morph": "ANcmsd/Td",
+          "es": "el rey",
+          "en": "the king",
+          "articleDisposition": "Definiteness realized by the particular target article, possessive/construct relation or shared phrase determiner."
+        },
+        {
+          "ref": "Dan.5.3",
+          "sourceId": "275ne",
+          "morph": "ANcmsd/Td",
+          "es": "oro",
+          "en": "gold",
+          "articleDisposition": "Aramaic determined-state mass/material noun rendered generically without repeated target article; contextual state retained in source metadata."
+        },
+        {
+          "ref": "Dan.5.3",
+          "sourceId": "27bQB",
+          "morph": "ANcmsd/Td",
+          "es": "del templo",
+          "en": "the temple",
+          "articleDisposition": "Definiteness realized by the particular target article, possessive/construct relation or shared phrase determiner."
+        },
+        {
+          "ref": "Dan.5.3",
+          "sourceId": "27ZCU",
+          "morph": "ANcmsd/Td",
+          "es": "Dios",
+          "en": "God",
+          "articleDisposition": "Aramaic determined-state divine noun rendered God/Dios; it is not an independent Hebrew ha article."
+        },
+        {
+          "ref": "Dan.5.3",
+          "sourceId": "27io8",
+          "morph": "ANcmsd/Td",
+          "es": "el rey",
+          "en": "the king",
+          "articleDisposition": "Definiteness realized by the particular target article, possessive/construct relation or shared phrase determiner."
+        },
+        {
+          "ref": "Dan.5.4",
+          "sourceId": "27wpi",
+          "morph": "ANcmsd/Td",
+          "es": "vino",
+          "en": "wine,",
+          "articleDisposition": "Aramaic determined-state mass/material noun rendered generically without repeated target article; contextual state retained in source metadata."
+        },
+        {
+          "ref": "Dan.5.4",
+          "sourceId": "27kMd",
+          "morph": "ANcmsd/Td",
+          "es": "oro",
+          "en": "gold",
+          "articleDisposition": "Aramaic determined-state mass/material noun rendered generically without repeated target article; contextual state retained in source metadata."
+        },
+        {
+          "ref": "Dan.5.4",
+          "sourceId": "27Bqk",
+          "morph": "AC/Ncmsd/Td",
+          "es": "y plata,",
+          "en": "and silver,",
+          "articleDisposition": "Aramaic determined-state mass/material noun rendered generically without repeated target article; contextual state retained in source metadata."
+        },
+        {
+          "ref": "Dan.5.4",
+          "sourceId": "27hjj",
+          "morph": "ANcmsd/Td",
+          "es": "bronce,",
+          "en": "bronze,",
+          "articleDisposition": "Aramaic determined-state mass/material noun rendered generically without repeated target article; contextual state retained in source metadata."
+        },
+        {
+          "ref": "Dan.5.4",
+          "sourceId": "27QL7",
+          "morph": "ANcmsd/Td",
+          "es": "hierro,",
+          "en": "iron,",
+          "articleDisposition": "Aramaic determined-state mass/material noun rendered generically without repeated target article; contextual state retained in source metadata."
+        },
+        {
+          "ref": "Dan.5.4",
+          "sourceId": "27cRW",
+          "morph": "ANcmsd/Td",
+          "es": "madera",
+          "en": "wood,",
+          "articleDisposition": "Aramaic determined-state mass/material noun rendered generically without repeated target article; contextual state retained in source metadata."
+        },
+        {
+          "ref": "Dan.5.4",
+          "sourceId": "27iWB",
+          "morph": "AC/Ncfsd/Td",
+          "es": "y piedra.",
+          "en": "and stone.",
+          "articleDisposition": "Aramaic determined-state mass/material noun rendered generically without repeated target article; contextual state retained in source metadata."
+        },
+        {
+          "ref": "Dan.5.5",
+          "sourceId": "27F46",
+          "morph": "ANcfsd/Td",
+          "es": "momento,",
+          "en": "moment,",
+          "articleDisposition": "Shared demonstrative expresses contextual definiteness: that moment or this writing; no repeated article added."
+        },
+        {
+          "ref": "Dan.5.5",
+          "sourceId": "27WgT",
+          "morph": "ANcfsd/Td",
+          "es": "del candelabro,",
+          "en": "the lampstand,",
+          "articleDisposition": "Definiteness realized by the particular target article, possessive/construct relation or shared phrase determiner."
+        },
+        {
+          "ref": "Dan.5.5",
+          "sourceId": "27fc3",
+          "morph": "ANcmsd/Td",
+          "es": "el enlucido",
+          "en": "the plaster",
+          "articleDisposition": "Definiteness realized by the particular target article, possessive/construct relation or shared phrase determiner."
+        },
+        {
+          "ref": "Dan.5.5",
+          "sourceId": "27rKw",
+          "morph": "ANcmsd/Td",
+          "es": "del palacio",
+          "en": "the palace",
+          "articleDisposition": "Definiteness realized by the particular target article, possessive/construct relation or shared phrase determiner."
+        },
+        {
+          "ref": "Dan.5.5",
+          "sourceId": "27mBn",
+          "morph": "ANcmsd/Td",
+          "es": "del rey.",
+          "en": "the king.",
+          "articleDisposition": "Definiteness realized by the particular target article, possessive/construct relation or shared phrase determiner."
+        },
+        {
+          "ref": "Dan.5.5",
+          "sourceId": "27Ney",
+          "morph": "AC/Ncmsd/Td",
+          "es": "Y el rey",
+          "en": "And the king",
+          "articleDisposition": "Definiteness realized by the particular target article, possessive/construct relation or shared phrase determiner."
+        },
+        {
+          "ref": "Dan.5.5",
+          "sourceId": "27aC7",
+          "morph": "ANcfsd/Td",
+          "es": "la mano",
+          "en": "the hand",
+          "articleDisposition": "Definiteness realized by the particular target article, possessive/construct relation or shared phrase determiner."
+        },
+        {
+          "ref": "Dan.5.6",
+          "sourceId": "27nTK",
+          "morph": "ANcmsd/Td",
+          "es": "del rey",
+          "en": "as for the king,",
+          "articleDisposition": "Definiteness realized by the particular target article, possessive/construct relation or shared phrase determiner."
+        },
+        {
+          "ref": "Dan.5.7",
+          "sourceId": "27rbM",
+          "morph": "ANcmsd/Td",
+          "es": "El rey",
+          "en": "The king",
+          "articleDisposition": "Definiteness realized by the particular target article, possessive/construct relation or shared phrase determiner."
+        },
+        {
+          "ref": "Dan.5.7",
+          "sourceId": "27Lnv",
+          "morph": "ATo/Ncmpd/Td",
+          "es": "a los encantadores,",
+          "en": "the enchanters,",
+          "articleDisposition": "Definiteness realized by the particular target article, possessive/construct relation or shared phrase determiner."
+        },
+        {
+          "ref": "Dan.5.7",
+          "sourceId": "27FN2",
+          "morph": "ANgmpd/Td",
+          "es": "los caldeos",
+          "en": "the Chaldeans,",
+          "articleDisposition": "Definiteness realized by the particular target article, possessive/construct relation or shared phrase determiner."
+        },
+        {
+          "ref": "Dan.5.7",
+          "sourceId": "27bQM",
+          "morph": "AC/Vqrmpd/Td",
+          "es": "y los adivinos.",
+          "en": "and the diviners.",
+          "articleDisposition": "Definiteness realized by the particular target article, possessive/construct relation or shared phrase determiner."
+        },
+        {
+          "ref": "Dan.5.7",
+          "sourceId": "27HcR",
+          "morph": "ANcmsd/Td",
+          "es": "El rey",
+          "en": "The king",
+          "articleDisposition": "Definiteness realized by the particular target article, possessive/construct relation or shared phrase determiner."
+        },
+        {
+          "ref": "Dan.5.7",
+          "sourceId": "27DL4",
+          "morph": "ANcmsd/Td",
+          "es": "escritura",
+          "en": "writing",
+          "articleDisposition": "Shared demonstrative expresses contextual definiteness: that moment or this writing; no repeated article added."
+        },
+        {
+          "ref": "Dan.5.7",
+          "sourceId": "27mAC",
+          "morph": "ANcmsd/Td",
+          "es": "púrpura,",
+          "en": "purple,",
+          "articleDisposition": "Aramaic determined-state mass/material noun rendered generically without repeated target article; contextual state retained in source metadata."
+        },
+        {
+          "ref": "Dan.5.7",
+          "sourceId": "27Q5x",
+          "morph": "AC/Ncmsd/Td",
+          "es": "y una cadena",
+          "en": "and a chain",
+          "articleDisposition": "Aramaic determined state rendered contextually as a chain/una cadena for an introduced prize; no original numeral one is claimed."
+        },
+        {
+          "ref": "Dan.5.7",
+          "sourceId": "27jMY",
+          "morph": "ANcmsd/Td",
+          "es": "oro",
+          "en": "gold",
+          "articleDisposition": "Aramaic determined-state mass/material noun rendered generically without repeated target article; contextual state retained in source metadata."
+        },
+        {
+          "ref": "Dan.5.7",
+          "sourceId": "275Aa",
+          "morph": "AR/Ncfsd/Td",
+          "es": "en el reino».",
+          "en": "in the kingdom.”",
+          "articleDisposition": "Definiteness realized by the particular target article, possessive/construct relation or shared phrase determiner."
+        },
+        {
+          "ref": "Dan.5.8",
+          "sourceId": "27UYd",
+          "morph": "ANcmsd/Td",
+          "es": "del rey",
+          "en": "the king",
+          "articleDisposition": "Definiteness realized by the particular target article, possessive/construct relation or shared phrase determiner."
+        },
+        {
+          "ref": "Dan.5.8",
+          "sourceId": "27SZA",
+          "morph": "ANcmsd/Td",
+          "es": "la escritura",
+          "en": "the writing",
+          "articleDisposition": "Definiteness realized by the particular target article, possessive/construct relation or shared phrase determiner."
+        },
+        {
+          "ref": "Dan.5.8",
+          "sourceId": "27FoN",
+          "morph": "AC/Ncmsd/Td",
+          "es": "ni / la interpretación.",
+          "en": "or / the interpretation.",
+          "articleDisposition": "Definiteness realized by the particular target article, possessive/construct relation or shared phrase determiner."
+        },
+        {
+          "ref": "Dan.5.8",
+          "sourceId": "27DV4",
+          "morph": "AR/Ncmsd/Td",
+          "es": "al rey",
+          "en": "the king",
+          "articleDisposition": "Definiteness realized by the particular target article, possessive/construct relation or shared phrase determiner."
+        },
+        {
+          "ref": "Dan.5.9",
+          "sourceId": "27LMe",
+          "morph": "ANcmsd/Td",
+          "es": "el rey",
+          "en": "the king",
+          "articleDisposition": "Definiteness realized by the particular target article, possessive/construct relation or shared phrase determiner."
+        },
+        {
+          "ref": "Dan.5.10",
+          "sourceId": "27icW",
+          "morph": "ANcfsd/Td",
+          "es": "La reina",
+          "en": "The queen",
+          "articleDisposition": "Definiteness realized by the particular target article, possessive/construct relation or shared phrase determiner."
+        },
+        {
+          "ref": "Dan.5.10",
+          "sourceId": "27H5x",
+          "morph": "ANcmsd/Td",
+          "es": "del rey",
+          "en": "the king",
+          "articleDisposition": "Definiteness realized by the particular target article, possessive/construct relation or shared phrase determiner."
+        },
+        {
+          "ref": "Dan.5.10",
+          "sourceId": "27W19",
+          "morph": "ANcmsd/Td",
+          "es": "del banquete",
+          "en": "the banquet",
+          "articleDisposition": "Definiteness realized by the particular target article, possessive/construct relation or shared phrase determiner."
+        },
+        {
+          "ref": "Dan.5.10",
+          "sourceId": "27FgV",
+          "morph": "ANcfsd/Td",
+          "es": "La reina",
+          "en": "The queen",
+          "articleDisposition": "Definiteness realized by the particular target article, possessive/construct relation or shared phrase determiner."
+        },
+        {
+          "ref": "Dan.5.10",
+          "sourceId": "27fPE",
+          "morph": "ANcmsd/Td",
+          "es": "«Rey,",
+          "en": "“King,",
+          "articleDisposition": "Determined king rendered in direct vocative King/Rey; no English/Spanish article required in address."
+        },
+        {
+          "ref": "Dan.5.10",
+          "sourceId": "27oVM",
+          "morph": "AVqv2ms",
+          "es": "vive",
+          "en": "live",
+          "personDisposition": "Singular source address retained in Spanish pronoun/clitic/possessive/verb and English thou/thee/thy/art/canst/shalt or singular imperative."
+        },
+        {
+          "ref": "Dan.5.10",
+          "sourceId": "27T6s",
+          "morph": "AVpi3mp/Sp2ms",
+          "es": "Que / te alarmen,",
+          "en": "May / alarm thee,",
+          "personDisposition": "Singular source address retained in Spanish pronoun/clitic/possessive/verb and English thou/thee/thy/art/canst/shalt or singular imperative."
+        },
+        {
+          "ref": "Dan.5.10",
+          "sourceId": "27UTG",
+          "morph": "ANcmpc/Sp2ms",
+          "es": "tus pensamientos",
+          "en": "thy thoughts",
+          "personDisposition": "Singular source address retained in Spanish pronoun/clitic/possessive/verb and English thou/thee/thy/art/canst/shalt or singular imperative."
+        },
+        {
+          "ref": "Dan.5.10",
+          "sourceId": "27TjC",
+          "morph": "AC/Ncmpc/Sp2ms",
+          "es": "tus rasgos",
+          "en": "thy features",
+          "personDisposition": "Singular source address retained in Spanish pronoun/clitic/possessive/verb and English thou/thee/thy/art/canst/shalt or singular imperative."
+        },
+        {
+          "ref": "Dan.5.11",
+          "sourceId": "27Fmq",
+          "morph": "AR/Ncfsc/Sp2ms",
+          "es": "en tu reino",
+          "en": "in thy kingdom",
+          "personDisposition": "Singular source address retained in Spanish pronoun/clitic/possessive/verb and English thou/thee/thy/art/canst/shalt or singular imperative."
+        },
+        {
+          "ref": "Dan.5.11",
+          "sourceId": "27Pj9",
+          "morph": "ANcmsc/Sp2ms",
+          "es": "tu padre",
+          "en": "thy father,",
+          "personDisposition": "Singular source address retained in Spanish pronoun/clitic/possessive/verb and English thou/thee/thy/art/canst/shalt or singular imperative."
+        },
+        {
+          "ref": "Dan.5.11",
+          "sourceId": "27YQQ",
+          "morph": "AC/Ncmsd/Td",
+          "es": "Y el rey",
+          "en": "And the king",
+          "articleDisposition": "Definiteness realized by the particular target article, possessive/construct relation or shared phrase determiner."
+        },
+        {
+          "ref": "Dan.5.11",
+          "sourceId": "27AAN",
+          "morph": "ANcmsc/Sp2ms",
+          "es": "tu padre,",
+          "en": "thy father,",
+          "personDisposition": "Singular source address retained in Spanish pronoun/clitic/possessive/verb and English thou/thee/thy/art/canst/shalt or singular imperative."
+        },
+        {
+          "ref": "Dan.5.11",
+          "sourceId": "27xr5",
+          "morph": "ANcmsc/Sp2ms",
+          "es": "tu padre",
+          "en": "thy father",
+          "personDisposition": "Singular source address retained in Spanish pronoun/clitic/possessive/verb and English thou/thee/thy/art/canst/shalt or singular imperative."
+        },
+        {
+          "ref": "Dan.5.11",
+          "sourceId": "27G11",
+          "morph": "ANcmsd/Td",
+          "es": "el rey,",
+          "en": "the king,",
+          "articleDisposition": "Definiteness realized by the particular target article, possessive/construct relation or shared phrase determiner."
+        },
+        {
+          "ref": "Dan.5.12",
+          "sourceId": "27L79",
+          "morph": "ANcmsd/Td",
+          "es": "el rey",
+          "en": "the king",
+          "articleDisposition": "Definiteness realized by the particular target article, possessive/construct relation or shared phrase determiner."
+        },
+        {
+          "ref": "Dan.5.12",
+          "sourceId": "27bwY",
+          "morph": "AC/Ncmsd/Td",
+          "es": "y / la interpretación».",
+          "en": "and / the interpretation.”",
+          "articleDisposition": "Definiteness realized by the particular target article, possessive/construct relation or shared phrase determiner."
+        },
+        {
+          "ref": "Dan.5.13",
+          "sourceId": "27cPC",
+          "morph": "ANcmsd/Td",
+          "es": "del rey.",
+          "en": "the king.",
+          "articleDisposition": "Definiteness realized by the particular target article, possessive/construct relation or shared phrase determiner."
+        },
+        {
+          "ref": "Dan.5.13",
+          "sourceId": "27Pdv",
+          "morph": "ANcmsd/Td",
+          "es": "El rey",
+          "en": "The king",
+          "articleDisposition": "Definiteness realized by the particular target article, possessive/construct relation or shared phrase determiner."
+        },
+        {
+          "ref": "Dan.5.13",
+          "sourceId": "27T2K",
+          "morph": "APp2ms",
+          "es": "tú",
+          "en": "thou",
+          "personDisposition": "Singular source address retained in Spanish pronoun/clitic/possessive/verb and English thou/thee/thy/art/canst/shalt or singular imperative."
+        },
+        {
+          "ref": "Dan.5.13",
+          "sourceId": "27Nix",
+          "morph": "ANcfsd/Td",
+          "es": "la cautividad",
+          "en": "the captivity",
+          "articleDisposition": "Definiteness realized by the particular target article, possessive/construct relation or shared phrase determiner."
+        },
+        {
+          "ref": "Dan.5.13",
+          "sourceId": "27mUy",
+          "morph": "ANcmsd/Td",
+          "es": "el rey",
+          "en": "the king",
+          "articleDisposition": "Definiteness realized by the particular target article, possessive/construct relation or shared phrase determiner."
+        },
+        {
+          "ref": "Dan.5.14",
+          "sourceId": "27AWj",
+          "morph": "AR/Sp2ms",
+          "es": "acerca de ti",
+          "en": "about thee",
+          "personDisposition": "Singular source address retained in Spanish pronoun/clitic/possessive/verb and English thou/thee/thy/art/canst/shalt or singular imperative."
+        },
+        {
+          "ref": "Dan.5.14",
+          "sourceId": "271i2",
+          "morph": "AR/Sp2ms",
+          "es": "está en ti,",
+          "en": "is in thee",
+          "personDisposition": "Singular source address retained in Spanish pronoun/clitic/possessive/verb and English thou/thee/thy/art/canst/shalt or singular imperative."
+        },
+        {
+          "ref": "Dan.5.14",
+          "sourceId": "27una",
+          "morph": "AR/Sp2ms",
+          "es": "en ti.",
+          "en": "in thee.",
+          "personDisposition": "Singular source address retained in Spanish pronoun/clitic/possessive/verb and English thou/thee/thy/art/canst/shalt or singular imperative."
+        },
+        {
+          "ref": "Dan.5.15",
+          "sourceId": "276Vo",
+          "morph": "ANcmpd/Td",
+          "es": "los sabios,",
+          "en": "the wise men,",
+          "articleDisposition": "Definiteness realized by the particular target article, possessive/construct relation or shared phrase determiner."
+        },
+        {
+          "ref": "Dan.5.15",
+          "sourceId": "27E91",
+          "morph": "ANcmpd/Td",
+          "es": "los encantadores,",
+          "en": "the enchanters,",
+          "articleDisposition": "Definiteness realized by the particular target article, possessive/construct relation or shared phrase determiner."
+        },
+        {
+          "ref": "Dan.5.15",
+          "sourceId": "27bsi",
+          "morph": "ANcmsd/Td",
+          "es": "escritura",
+          "en": "writing",
+          "articleDisposition": "Shared demonstrative expresses contextual definiteness: that moment or this writing; no repeated article added."
+        },
+        {
+          "ref": "Dan.5.15",
+          "sourceId": "27mCg",
+          "morph": "ANcfsd/Td",
+          "es": "del asunto.",
+          "en": "the matter.",
+          "articleDisposition": "Definiteness realized by the particular target article, possessive/construct relation or shared phrase determiner."
+        },
+        {
+          "ref": "Dan.5.16",
+          "sourceId": "27NHj",
+          "morph": "AR/Sp2ms",
+          "es": "acerca de ti",
+          "en": "about thee,",
+          "personDisposition": "Singular source address retained in Spanish pronoun/clitic/possessive/verb and English thou/thee/thy/art/canst/shalt or singular imperative."
+        },
+        {
+          "ref": "Dan.5.16",
+          "sourceId": "27rsU",
+          "morph": "AVqi2ms",
+          "es": "puedes",
+          "en": "thou canst",
+          "personDisposition": "Singular source address retained in Spanish pronoun/clitic/possessive/verb and English thou/thee/thy/art/canst/shalt or singular imperative."
+        },
+        {
+          "ref": "Dan.5.16",
+          "sourceId": "27yeC",
+          "morph": "AVqi2ms",
+          "es": "puedes",
+          "en": "thou canst",
+          "personDisposition": "Singular source address retained in Spanish pronoun/clitic/possessive/verb and English thou/thee/thy/art/canst/shalt or singular imperative."
+        },
+        {
+          "ref": "Dan.5.16",
+          "sourceId": "27reX",
+          "morph": "ANcmsd/Td",
+          "es": "la escritura",
+          "en": "the writing",
+          "articleDisposition": "Definiteness realized by the particular target article, possessive/construct relation or shared phrase determiner."
+        },
+        {
+          "ref": "Dan.5.16",
+          "sourceId": "27x1h",
+          "morph": "ANcmsd/Td",
+          "es": "púrpura,",
+          "en": "purple",
+          "articleDisposition": "Aramaic determined-state mass/material noun rendered generically without repeated target article; contextual state retained in source metadata."
+        },
+        {
+          "ref": "Dan.5.16",
+          "sourceId": "27YBK",
+          "morph": "AVqi2ms",
+          "es": "vestirás",
+          "en": "thou shalt wear",
+          "personDisposition": "Singular source address retained in Spanish pronoun/clitic/possessive/verb and English thou/thee/thy/art/canst/shalt or singular imperative."
+        },
+        {
+          "ref": "Dan.5.16",
+          "sourceId": "27GL3",
+          "morph": "AC/Ncmsd/Td",
+          "es": "y una cadena",
+          "en": "and a chain",
+          "articleDisposition": "Aramaic determined state rendered contextually as a chain/una cadena for an introduced prize; no original numeral one is claimed."
+        },
+        {
+          "ref": "Dan.5.16",
+          "sourceId": "27zto",
+          "morph": "ANcmsd/Td",
+          "es": "oro",
+          "en": "gold",
+          "articleDisposition": "Aramaic determined-state mass/material noun rendered generically without repeated target article; contextual state retained in source metadata."
+        },
+        {
+          "ref": "Dan.5.16",
+          "sourceId": "277YV",
+          "morph": "ANcmsc/Sp2ms",
+          "es": "tu cuello,",
+          "en": "thy neck,",
+          "personDisposition": "Singular source address retained in Spanish pronoun/clitic/possessive/verb and English thou/thee/thy/art/canst/shalt or singular imperative."
+        },
+        {
+          "ref": "Dan.5.16",
+          "sourceId": "27N17",
+          "morph": "AR/Ncfsd/Td",
+          "es": "en el reino».",
+          "en": "in the kingdom.”",
+          "articleDisposition": "Definiteness realized by the particular target article, possessive/construct relation or shared phrase determiner."
+        },
+        {
+          "ref": "Dan.5.16",
+          "sourceId": "273Nb",
+          "morph": "AVqi2ms",
+          "es": "gobernarás",
+          "en": "thou shalt rule",
+          "personDisposition": "Singular source address retained in Spanish pronoun/clitic/possessive/verb and English thou/thee/thy/art/canst/shalt or singular imperative."
+        }
+      ]
+    },
+    {
+      "chapter": 5,
+      "part": "b",
+      "status": "reviewed-scope-complete",
+      "checkedRefs": [
+        "Dan.5.17",
+        "Dan.5.18",
+        "Dan.5.19",
+        "Dan.5.20",
+        "Dan.5.21",
+        "Dan.5.22",
+        "Dan.5.23",
+        "Dan.5.24",
+        "Dan.5.25",
+        "Dan.5.26",
+        "Dan.5.27",
+        "Dan.5.28",
+        "Dan.5.29",
+        "Dan.5.30",
+        "Dan.5.31"
+      ],
+      "scope": {
+        "languages": [
+          "en",
+          "es"
+        ],
+        "verses": 15,
+        "writtenOriginalWords": 229,
+        "morphologicalComponents": 382,
+        "method": "Every written Aramaic word/morpheme, original paragraph notes and all marginal entries in5:17–31 compared against both target texts. Agent review, not specialist certification."
+      },
+      "uncertainties": [
+        {
+          "ref": "Dan.5.18",
+          "sourceId": "27tvs",
+          "issue": "Dataset annotates gave as imperfect; contextual past rendering retained alongside the different perfect tag of5:19. Morphology needs specialist review."
+        },
+        {
+          "ref": "Dan.5.21",
+          "sourceId": "27Ati",
+          "issue": "Heart is singular while the make-like form is tagged plural passive, including marginal form. Contextual singular passive translation remains provisional; source note acknowledges formal uncertainty."
+        },
+        {
+          "ref": "Dan.5.23",
+          "sourceId": "27Kp3",
+          "issue": "Marginal nobles is tagged singular unlike the written plural. Main written reading remains unchanged."
+        },
+        {
+          "ref": "Dan.5.27",
+          "sourceId": "27h69",
+          "issue": "Weighing form is tagged passive imperfect, while following found is perfect. Conventional past/result translation retained and discrepancy disclosed."
+        },
+        {
+          "refs": [
+            "Dan.5.24",
+            "Dan.5.31"
+          ],
+          "issue": "Source editorial form/edition notes supply no replacement; none is invented."
+        }
+      ],
+      "candidateDispositions": [
+        {
+          "ref": "Dan.5.17",
+          "sourceId": "27irT",
+          "morph": "ANcmsd/Td",
+          "es": "del rey:",
+          "en": "the king:",
+          "articleDisposition": "Contextual definiteness retained by target article, pronoun/demonstrative or construct phrase."
+        },
+        {
+          "ref": "Dan.5.17",
+          "sourceId": "2722j",
+          "morph": "ANcfpc/Sp2ms",
+          "es": "tus dones",
+          "en": "thy gifts",
+          "personDisposition": "Singular source suffix/pronoun/verb preserved; compound subject5:23 has a natural plural target drinking verb, while each second-person possessor remains singular."
+        },
+        {
+          "ref": "Dan.5.17",
+          "sourceId": "272eE",
+          "morph": "AR/Sp2ms",
+          "es": "para ti,",
+          "en": "for thyself,",
+          "personDisposition": "Singular source suffix/pronoun/verb preserved; compound subject5:23 has a natural plural target drinking verb, while each second-person possessor remains singular."
+        },
+        {
+          "ref": "Dan.5.17",
+          "sourceId": "27FKm",
+          "morph": "AC/Ncfpc/Sp2ms",
+          "es": "y / tus recompensas",
+          "en": "and / thy rewards",
+          "personDisposition": "Singular source suffix/pronoun/verb preserved; compound subject5:23 has a natural plural target drinking verb, while each second-person possessor remains singular."
+        },
+        {
+          "ref": "Dan.5.17",
+          "sourceId": "27fqb",
+          "morph": "AVqv2ms",
+          "es": "da",
+          "en": "give",
+          "personDisposition": "Singular source suffix/pronoun/verb preserved; compound subject5:23 has a natural plural target drinking verb, while each second-person possessor remains singular."
+        },
+        {
+          "ref": "Dan.5.17",
+          "sourceId": "27NwS",
+          "morph": "ANcmsd/Td",
+          "es": "la escritura",
+          "en": "the writing",
+          "articleDisposition": "Contextual definiteness retained by target article, pronoun/demonstrative or construct phrase."
+        },
+        {
+          "ref": "Dan.5.17",
+          "sourceId": "271bU",
+          "morph": "AR/Ncmsd/Td",
+          "es": "al rey",
+          "en": "to the king",
+          "articleDisposition": "Contextual definiteness retained by target article, pronoun/demonstrative or construct phrase."
+        },
+        {
+          "ref": "Dan.5.17",
+          "sourceId": "27jno",
+          "morph": "AC/Ncmsd/Td",
+          "es": "y / la interpretación.",
+          "en": "and / the interpretation.",
+          "articleDisposition": "Contextual definiteness retained by target article, pronoun/demonstrative or construct phrase."
+        },
+        {
+          "ref": "Dan.5.18",
+          "sourceId": "27z2B",
+          "morph": "APp2ms",
+          "es": "En cuanto a ti,",
+          "en": "As for thee,",
+          "personDisposition": "Singular source suffix/pronoun/verb preserved; compound subject5:23 has a natural plural target drinking verb, while each second-person possessor remains singular."
+        },
+        {
+          "ref": "Dan.5.18",
+          "sourceId": "27CRu",
+          "morph": "ANcmsd/Td",
+          "es": "rey,",
+          "en": "king,",
+          "articleDisposition": "King/Rey is a vocative; independent target article is not required in direct address."
+        },
+        {
+          "ref": "Dan.5.18",
+          "sourceId": "27fwL",
+          "morph": "ANcmsd/Td",
+          "es": "el / Dios",
+          "en": "the / God",
+          "articleDisposition": "Shared definite divine title; its article is realized once."
+        },
+        {
+          "ref": "Dan.5.18",
+          "sourceId": "27FAr",
+          "morph": "AAamsd/Td",
+          "es": "Altísimo",
+          "en": "Most High",
+          "articleDisposition": "Shared definite divine title Most High God/Dios Altísimo; no repeated article required."
+        },
+        {
+          "ref": "Dan.5.18",
+          "sourceId": "27Bqs",
+          "morph": "ANcfsd/Td",
+          "es": "el reino,",
+          "en": "the kingdom",
+          "articleDisposition": "Contextual definiteness retained by target article, pronoun/demonstrative or construct phrase."
+        },
+        {
+          "ref": "Dan.5.18",
+          "sourceId": "27UA1",
+          "morph": "AC/Ncfsd/Td",
+          "es": "y la grandeza,",
+          "en": "and greatness",
+          "articleDisposition": "Aramaic state rendered according to generic/material/abstract use or shared determiner, rather than inserting a separate article mechanically."
+        },
+        {
+          "ref": "Dan.5.18",
+          "sourceId": "27gLR",
+          "morph": "AC/Ncmsd/Td",
+          "es": "y el honor",
+          "en": "and honor",
+          "articleDisposition": "Aramaic state rendered according to generic/material/abstract use or shared determiner, rather than inserting a separate article mechanically."
+        },
+        {
+          "ref": "Dan.5.18",
+          "sourceId": "27T3A",
+          "morph": "AC/Ncmsd/Td",
+          "es": "y la majestad",
+          "en": "and majesty",
+          "articleDisposition": "Aramaic state rendered according to generic/material/abstract use or shared determiner, rather than inserting a separate article mechanically."
+        },
+        {
+          "ref": "Dan.5.18",
+          "sourceId": "27pr6",
+          "morph": "ANcmsc/Sp2ms",
+          "es": "tu padre.",
+          "en": "thy father.",
+          "personDisposition": "Singular source suffix/pronoun/verb preserved; compound subject5:23 has a natural plural target drinking verb, while each second-person possessor remains singular."
+        },
+        {
+          "ref": "Dan.5.19",
+          "sourceId": "27P1q",
+          "morph": "ANcfsd/Td",
+          "es": "la grandeza",
+          "en": "the greatness",
+          "articleDisposition": "Contextual definiteness retained by target article, pronoun/demonstrative or construct phrase."
+        },
+        {
+          "ref": "Dan.5.19",
+          "sourceId": "27yhg",
+          "morph": "ANcmpd/Td",
+          "es": "los pueblos,",
+          "en": "peoples,",
+          "articleDisposition": "Aramaic state rendered according to generic/material/abstract use or shared determiner, rather than inserting a separate article mechanically."
+        },
+        {
+          "ref": "Dan.5.19",
+          "sourceId": "27T7C",
+          "morph": "ANcfpd/Td",
+          "es": "naciones",
+          "en": "nations,",
+          "articleDisposition": "Aramaic state rendered according to generic/material/abstract use or shared determiner, rather than inserting a separate article mechanically."
+        },
+        {
+          "ref": "Dan.5.19",
+          "sourceId": "27smW",
+          "morph": "AC/Ncmpd/Td",
+          "es": "y lenguas",
+          "en": "and languages",
+          "articleDisposition": "Aramaic state rendered according to generic/material/abstract use or shared determiner, rather than inserting a separate article mechanically."
+        },
+        {
+          "ref": "Dan.5.20",
+          "sourceId": "271AV",
+          "morph": "AC/Ncmsd/Td",
+          "es": "y / el honor",
+          "en": "and / the honor",
+          "articleDisposition": "Contextual definiteness retained by target article, pronoun/demonstrative or construct phrase."
+        },
+        {
+          "ref": "Dan.5.21",
+          "sourceId": "27wci",
+          "morph": "ANcmsd/Td",
+          "es": "del hombre,",
+          "en": "man,",
+          "articleDisposition": "Aramaic state rendered according to generic/material/abstract use or shared determiner, rather than inserting a separate article mechanically."
+        },
+        {
+          "ref": "Dan.5.21",
+          "sourceId": "27EC9",
+          "morph": "ANcfsd/Td",
+          "es": "una bestia,",
+          "en": "an animal,",
+          "articleDisposition": "Determined-state animal class rendered an animal/una bestia in comparison; no numeral one is claimed."
+        },
+        {
+          "ref": "Dan.5.21",
+          "sourceId": "27xcg",
+          "morph": "ANcmpd/Td",
+          "es": "los asnos salvajes.",
+          "en": "the wild donkeys.",
+          "articleDisposition": "Contextual definiteness retained by target article, pronoun/demonstrative or construct phrase."
+        },
+        {
+          "ref": "Dan.5.21",
+          "sourceId": "27Gh2",
+          "morph": "ANcmsd/Td",
+          "es": "hierba",
+          "en": "grass",
+          "articleDisposition": "Aramaic state rendered according to generic/material/abstract use or shared determiner, rather than inserting a separate article mechanically."
+        },
+        {
+          "ref": "Dan.5.21",
+          "sourceId": "27kHE",
+          "morph": "ANcmpd/Td",
+          "es": "los cielos,",
+          "en": "the heavens,",
+          "articleDisposition": "Contextual definiteness retained by target article, pronoun/demonstrative or construct phrase."
+        },
+        {
+          "ref": "Dan.5.21",
+          "sourceId": "279eG",
+          "morph": "ANcmsd/Td",
+          "es": "el / Dios",
+          "en": "the / God",
+          "articleDisposition": "Shared definite divine title; its article is realized once."
+        },
+        {
+          "ref": "Dan.5.21",
+          "sourceId": "27PZV",
+          "morph": "AAamsd/Td",
+          "es": "Altísimo",
+          "en": "Most High",
+          "articleDisposition": "Shared definite divine title Most High God/Dios Altísimo; no repeated article required."
+        },
+        {
+          "ref": "Dan.5.21",
+          "sourceId": "27JGH",
+          "morph": "ANcmsd/Td",
+          "es": "del hombre",
+          "en": "man",
+          "articleDisposition": "Aramaic state rendered according to generic/material/abstract use or shared determiner, rather than inserting a separate article mechanically."
+        },
+        {
+          "ref": "Dan.5.22",
+          "sourceId": "279yf",
+          "morph": "AC/Pp2ms",
+          "es": "Pero tú,",
+          "en": "But thou,",
+          "personDisposition": "Singular source suffix/pronoun/verb preserved; compound subject5:23 has a natural plural target drinking verb, while each second-person possessor remains singular."
+        },
+        {
+          "ref": "Dan.5.22",
+          "sourceId": "27FX1",
+          "morph": "AVhp2ms",
+          "es": "has humillado",
+          "en": "hast / humbled",
+          "personDisposition": "Singular source suffix/pronoun/verb preserved; compound subject5:23 has a natural plural target drinking verb, while each second-person possessor remains singular."
+        },
+        {
+          "ref": "Dan.5.22",
+          "sourceId": "27eb2",
+          "morph": "ANcmsc/Sp2ms",
+          "es": "tu corazón,",
+          "en": "thy heart,",
+          "personDisposition": "Singular source suffix/pronoun/verb preserved; compound subject5:23 has a natural plural target drinking verb, while each second-person possessor remains singular."
+        },
+        {
+          "ref": "Dan.5.22",
+          "sourceId": "27mnj",
+          "morph": "AVqp2ms",
+          "es": "sabías",
+          "en": "thou knewest",
+          "personDisposition": "Singular source suffix/pronoun/verb preserved; compound subject5:23 has a natural plural target drinking verb, while each second-person possessor remains singular."
+        },
+        {
+          "ref": "Dan.5.23",
+          "sourceId": "278qW",
+          "morph": "ANcmpd/Td",
+          "es": "los cielos",
+          "en": "the heavens",
+          "articleDisposition": "Contextual definiteness retained by target article, pronoun/demonstrative or construct phrase."
+        },
+        {
+          "ref": "Dan.5.23",
+          "sourceId": "27FvR",
+          "morph": "AVrp2ms",
+          "es": "te has elevado.",
+          "en": "thou hast lifted thyself up.",
+          "personDisposition": "Singular source suffix/pronoun/verb preserved; compound subject5:23 has a natural plural target drinking verb, while each second-person possessor remains singular."
+        },
+        {
+          "ref": "Dan.5.23",
+          "sourceId": "27G9D",
+          "morph": "AC/To/Ncmpd/Td",
+          "es": "Y trajeron los utensilios",
+          "en": "And they brought the vessels",
+          "articleDisposition": "Contextual definiteness retained by target article, pronoun/demonstrative or construct phrase."
+        },
+        {
+          "ref": "Dan.5.23",
+          "sourceId": "27PJd",
+          "morph": "AR/Sp2ms",
+          "es": "delante de ti,",
+          "en": "before thee,",
+          "personDisposition": "Singular source suffix/pronoun/verb preserved; compound subject5:23 has a natural plural target drinking verb, while each second-person possessor remains singular."
+        },
+        {
+          "ref": "Dan.5.23",
+          "sourceId": "27Jus",
+          "morph": "AC/Pp2ms",
+          "es": "y tú",
+          "en": "and thou",
+          "personDisposition": "Singular source suffix/pronoun/verb preserved; compound subject5:23 has a natural plural target drinking verb, while each second-person possessor remains singular."
+        },
+        {
+          "ref": "Dan.5.23",
+          "sourceId": "27AS9",
+          "morph": "AC/Ncmpc/Sp2ms",
+          "es": "y tus nobles,",
+          "en": "and thy nobles,",
+          "personDisposition": "Singular source suffix/pronoun/verb preserved; compound subject5:23 has a natural plural target drinking verb, while each second-person possessor remains singular."
+        },
+        {
+          "ref": "Dan.5.23",
+          "sourceId": "279db",
+          "morph": "ANcfpc/Sp2ms",
+          "es": "tus mujeres",
+          "en": "thy wives",
+          "personDisposition": "Singular source suffix/pronoun/verb preserved; compound subject5:23 has a natural plural target drinking verb, while each second-person possessor remains singular."
+        },
+        {
+          "ref": "Dan.5.23",
+          "sourceId": "27o7X",
+          "morph": "AC/Ncfpc/Sp2ms",
+          "es": "y tus concubinas",
+          "en": "and thy concubines",
+          "personDisposition": "Singular source suffix/pronoun/verb preserved; compound subject5:23 has a natural plural target drinking verb, while each second-person possessor remains singular."
+        },
+        {
+          "ref": "Dan.5.23",
+          "sourceId": "27WoY",
+          "morph": "ANcmsd/Td",
+          "es": "vino",
+          "en": "wine",
+          "articleDisposition": "Aramaic state rendered according to generic/material/abstract use or shared determiner, rather than inserting a separate article mechanically."
+        },
+        {
+          "ref": "Dan.5.23",
+          "sourceId": "27LeR",
+          "morph": "ANcmsd/Td",
+          "es": "plata",
+          "en": "silver",
+          "articleDisposition": "Aramaic state rendered according to generic/material/abstract use or shared determiner, rather than inserting a separate article mechanically."
+        },
+        {
+          "ref": "Dan.5.23",
+          "sourceId": "27vkF",
+          "morph": "AC/Ncmsd/Td",
+          "es": "y oro,",
+          "en": "and gold,",
+          "articleDisposition": "Aramaic state rendered according to generic/material/abstract use or shared determiner, rather than inserting a separate article mechanically."
+        },
+        {
+          "ref": "Dan.5.23",
+          "sourceId": "27skP",
+          "morph": "ANcmsd/Td",
+          "es": "bronce,",
+          "en": "bronze,",
+          "articleDisposition": "Aramaic state rendered according to generic/material/abstract use or shared determiner, rather than inserting a separate article mechanically."
+        },
+        {
+          "ref": "Dan.5.23",
+          "sourceId": "27MnR",
+          "morph": "ANcmsd/Td",
+          "es": "hierro,",
+          "en": "iron,",
+          "articleDisposition": "Aramaic state rendered according to generic/material/abstract use or shared determiner, rather than inserting a separate article mechanically."
+        },
+        {
+          "ref": "Dan.5.23",
+          "sourceId": "276Ze",
+          "morph": "ANcmsd/Td",
+          "es": "madera",
+          "en": "wood,",
+          "articleDisposition": "Aramaic state rendered according to generic/material/abstract use or shared determiner, rather than inserting a separate article mechanically."
+        },
+        {
+          "ref": "Dan.5.23",
+          "sourceId": "27oeq",
+          "morph": "AC/Ncfsd/Td",
+          "es": "y piedra,",
+          "en": "and stone,",
+          "articleDisposition": "Aramaic state rendered according to generic/material/abstract use or shared determiner, rather than inserting a separate article mechanically."
+        },
+        {
+          "ref": "Dan.5.23",
+          "sourceId": "27JSM",
+          "morph": "AVpp2ms",
+          "es": "has alabado.",
+          "en": "thou hast praised,",
+          "personDisposition": "Singular source suffix/pronoun/verb preserved; compound subject5:23 has a natural plural target drinking verb, while each second-person possessor remains singular."
+        },
+        {
+          "ref": "Dan.5.23",
+          "sourceId": "27LLT",
+          "morph": "AC/R/Ncmsd/Td",
+          "es": "Pero al Dios",
+          "en": "but the God",
+          "articleDisposition": "Contextual definiteness retained by target article, pronoun/demonstrative or construct phrase."
+        },
+        {
+          "ref": "Dan.5.23",
+          "sourceId": "27Wuu",
+          "morph": "ANcfsc/Sp2ms",
+          "es": "tu aliento,",
+          "en": "thy breath",
+          "personDisposition": "Singular source suffix/pronoun/verb preserved; compound subject5:23 has a natural plural target drinking verb, while each second-person possessor remains singular."
+        },
+        {
+          "ref": "Dan.5.23",
+          "sourceId": "272yD",
+          "morph": "ANcfpc/Sp2ms",
+          "es": "tus caminos,",
+          "en": "thy ways,",
+          "personDisposition": "Singular source suffix/pronoun/verb preserved; compound subject5:23 has a natural plural target drinking verb, while each second-person possessor remains singular."
+        },
+        {
+          "ref": "Dan.5.23",
+          "sourceId": "27GwZ",
+          "morph": "AVpp2ms",
+          "es": "has honrado.",
+          "en": "thou hast / honored.",
+          "personDisposition": "Singular source suffix/pronoun/verb preserved; compound subject5:23 has a natural plural target drinking verb, while each second-person possessor remains singular."
+        },
+        {
+          "ref": "Dan.5.24",
+          "sourceId": "27icY",
+          "morph": "ANcmsd/Td",
+          "es": "la palma",
+          "en": "the palm",
+          "articleDisposition": "Contextual definiteness retained by target article, pronoun/demonstrative or construct phrase."
+        },
+        {
+          "ref": "Dan.5.24",
+          "sourceId": "27Vdb",
+          "morph": "ANcfsd/Td",
+          "es": "la mano",
+          "en": "the hand",
+          "articleDisposition": "Contextual definiteness retained by target article, pronoun/demonstrative or construct phrase."
+        },
+        {
+          "ref": "Dan.5.24",
+          "sourceId": "27GEn",
+          "morph": "AC/Ncmsd/Td",
+          "es": "y / escritura",
+          "en": "and / writing",
+          "articleDisposition": "Definite inscription reference realized by this writing or the writing; demonstrative/article applies to the whole phrase."
+        },
+        {
+          "ref": "Dan.5.25",
+          "sourceId": "27FMA",
+          "morph": "ANcmsd/Td",
+          "es": "es la escritura",
+          "en": "is the writing",
+          "articleDisposition": "Definite inscription reference realized by this writing or the writing; demonstrative/article applies to the whole phrase."
+        },
+        {
+          "ref": "Dan.5.26",
+          "sourceId": "27Mxg",
+          "morph": "ANcfsd/Td",
+          "es": "del asunto:",
+          "en": "the matter:",
+          "articleDisposition": "Contextual definiteness retained by target article, pronoun/demonstrative or construct phrase."
+        },
+        {
+          "ref": "Dan.5.26",
+          "sourceId": "27m9N",
+          "morph": "ANcmsd/Td",
+          "es": "Dios",
+          "en": "God",
+          "articleDisposition": "Aramaic state rendered according to generic/material/abstract use or shared determiner, rather than inserting a separate article mechanically."
+        },
+        {
+          "ref": "Dan.5.26",
+          "sourceId": "27Gyf",
+          "morph": "ANcfsc/Sp2ms",
+          "es": "tu reino",
+          "en": "thy kingdom",
+          "personDisposition": "Singular source suffix/pronoun/verb preserved; compound subject5:23 has a natural plural target drinking verb, while each second-person possessor remains singular."
+        },
+        {
+          "ref": "Dan.5.27",
+          "sourceId": "27h69",
+          "morph": "AVQi2ms",
+          "es": "has sido pesado",
+          "en": "thou hast been weighed",
+          "personDisposition": "Singular source suffix/pronoun/verb preserved; compound subject5:23 has a natural plural target drinking verb, while each second-person possessor remains singular."
+        },
+        {
+          "ref": "Dan.5.27",
+          "sourceId": "27Hpm",
+          "morph": "AR/Ncmpd/Td",
+          "es": "en la balanza",
+          "en": "on the scales",
+          "articleDisposition": "Contextual definiteness retained by target article, pronoun/demonstrative or construct phrase."
+        },
+        {
+          "ref": "Dan.5.27",
+          "sourceId": "27U2e",
+          "morph": "AC/Vup2ms",
+          "es": "y hallado",
+          "en": "and found",
+          "personDisposition": "Singular source suffix/pronoun/verb preserved; compound subject5:23 has a natural plural target drinking verb, while each second-person possessor remains singular."
+        },
+        {
+          "ref": "Dan.5.28",
+          "sourceId": "27tFS",
+          "morph": "ANcfsc/Sp2ms",
+          "es": "tu reino",
+          "en": "thy kingdom",
+          "personDisposition": "Singular source suffix/pronoun/verb preserved; compound subject5:23 has a natural plural target drinking verb, while each second-person possessor remains singular."
+        },
+        {
+          "ref": "Dan.5.29",
+          "sourceId": "27UUk",
+          "morph": "ANcmsd/Td",
+          "es": "de púrpura,",
+          "en": "with purple,",
+          "articleDisposition": "Aramaic state rendered according to generic/material/abstract use or shared determiner, rather than inserting a separate article mechanically."
+        },
+        {
+          "ref": "Dan.5.29",
+          "sourceId": "27FGD",
+          "morph": "AC/Ncmsd/Td",
+          "es": "y una cadena",
+          "en": "and a chain",
+          "articleDisposition": "Determined chain phrase rendered a chain/una cadena in reward narrative; contextual article choice, no independent source numeral."
+        },
+        {
+          "ref": "Dan.5.29",
+          "sourceId": "27fQf",
+          "morph": "ANcmsd/Td",
+          "es": "oro",
+          "en": "gold",
+          "articleDisposition": "Aramaic state rendered according to generic/material/abstract use or shared determiner, rather than inserting a separate article mechanically."
+        },
+        {
+          "ref": "Dan.5.29",
+          "sourceId": "27gNm",
+          "morph": "AR/Ncfsd/Td",
+          "es": "en el reino.",
+          "en": "in the kingdom.",
+          "articleDisposition": "Contextual definiteness retained by target article, pronoun/demonstrative or construct phrase."
+        },
+        {
+          "ref": "Dan.5.30",
+          "sourceId": "27u1F",
+          "morph": "AR/Ncmsd/Td",
+          "es": "noche,",
+          "en": "night,",
+          "articleDisposition": "Aramaic state rendered according to generic/material/abstract use or shared determiner, rather than inserting a separate article mechanically."
+        },
+        {
+          "ref": "Dan.5.30",
+          "sourceId": "27wNM",
+          "morph": "ANcmsd/Td",
+          "es": "rey de",
+          "en": "the king of",
+          "articleDisposition": "Aramaic state rendered according to generic/material/abstract use or shared determiner, rather than inserting a separate article mechanically."
+        },
+        {
+          "ref": "Dan.5.30",
+          "sourceId": "27rRN",
+          "morph": "ANgmpd/Td",
+          "es": "los caldeos,",
+          "en": "the Chaldeans,",
+          "articleDisposition": "Contextual definiteness retained by target article, pronoun/demonstrative or construct phrase."
+        },
+        {
+          "ref": "Dan.5.31",
+          "sourceId": "27kAt",
+          "morph": "ANgmsd/Td",
+          "es": "el medo",
+          "en": "the Mede",
+          "articleDisposition": "Contextual definiteness retained by target article, pronoun/demonstrative or construct phrase."
+        },
+        {
+          "ref": "Dan.5.31",
+          "sourceId": "27KWf",
+          "morph": "ANcfsd/Td",
+          "es": "el reino,",
+          "en": "the kingdom,",
+          "articleDisposition": "Contextual definiteness retained by target article, pronoun/demonstrative or construct phrase."
+        }
+      ]
+    },
+    {
+      "chapter": 6,
+      "part": "a",
+      "status": "agent-reviewed-draft-partial-chapter",
+      "checkedRefs": [
+        "Dan.6.1",
+        "Dan.6.2",
+        "Dan.6.3",
+        "Dan.6.4",
+        "Dan.6.5",
+        "Dan.6.6",
+        "Dan.6.7",
+        "Dan.6.8",
+        "Dan.6.9",
+        "Dan.6.10",
+        "Dan.6.11",
+        "Dan.6.12",
+        "Dan.6.13",
+        "Dan.6.14"
+      ],
+      "scope": "Only Daniel6:1–14 (MT6:2–15). Every source group read with original spelling and morphology. Verses15–28 untouched by hash. Source link coverage checked separately from semantic review.",
+      "uncertainties": [],
+      "candidateDispositions": []
+    },
+    {
+      "chapter": 6,
+      "part": "b",
+      "status": "agent-reviewed-draft",
+      "checkedRefs": [
+        "Dan.6.15",
+        "Dan.6.16",
+        "Dan.6.17",
+        "Dan.6.18",
+        "Dan.6.19",
+        "Dan.6.20",
+        "Dan.6.21",
+        "Dan.6.22",
+        "Dan.6.23",
+        "Dan.6.24",
+        "Dan.6.25",
+        "Dan.6.26",
+        "Dan.6.27",
+        "Dan.6.28"
+      ],
+      "scope": "Only Daniel6:15–28 (MT6:16–29). All original groups read with source spelling and morphology. First14 verses preserved by hash. Together with6a, chapter6 is now agent-reviewed draft.",
+      "uncertainties": [
+        {
+          "ref": "Dan.6.18",
+          "id": "27Cn7",
+          "status": "documented-lexical-review",
+          "issue": "Musical instruments follows pinned ULT and working lexicon; precise sense of dahawan remains a specialist-review question."
+        }
+      ],
+      "candidateDispositions": []
+    },
+    {
+      "chapter": 7,
+      "part": null,
+      "status": "targeted-bilingual-editorial-review-complete",
+      "checkedRefs": [
+        "Dan.7.1",
+        "Dan.7.2",
+        "Dan.7.3",
+        "Dan.7.4",
+        "Dan.7.5",
+        "Dan.7.6",
+        "Dan.7.7",
+        "Dan.7.8",
+        "Dan.7.9",
+        "Dan.7.10",
+        "Dan.7.11",
+        "Dan.7.12",
+        "Dan.7.13",
+        "Dan.7.14"
+      ],
+      "scope": {
+        "writtenWords": 277,
+        "morphemeComponents": 411,
+        "checks": [
+          "articles/determined state",
+          "conjunctions",
+          "prepositions",
+          "suffixes",
+          "negation",
+          "number/person",
+          "lexical additions/omissions",
+          "ketiv/qere",
+          "source colors",
+          "supplied spans"
+        ]
+      },
+      "uncertainties": [
+        {
+          "refs": [
+            "Dan.7.5",
+            "Dan.7.6",
+            "Dan.7.7",
+            "Dan.7.8"
+          ],
+          "issue": "Written/qere nominal forms and parser endings require specialist review; natural contextual possession retained transparently."
+        },
+        {
+          "ref": "Dan.7.14",
+          "issue": "Purpose reading of conjunction is contextual, not separately written purpose morphology."
+        }
+      ],
+      "candidateDispositions": [
+        {
+          "refs": [
+            "Dan.7.2",
+            "Dan.7.4",
+            "Dan.7.8",
+            "Dan.7.14"
+          ],
+          "decision": "Aramaic determined forms rendered contextually/shared determiners, not one-for-one Hebrew articles."
+        },
+        {
+          "refs": [
+            "Dan.7.5",
+            "Dan.7.6",
+            "Dan.7.7",
+            "Dan.7.8"
+          ],
+          "decision": "Suspect written nominal-ending parses do not support guessed suffix gender; traditional contextual possession explicitly supplied and qere/ketiv note present."
+        },
+        {
+          "ref": "Dan.7.12",
+          "sourceId": "27nWK",
+          "decision": "Corrected for/por to until/hasta, preserving עד."
+        },
+        {
+          "ref": "Dan.7.9",
+          "decision": "Merged source-less auxiliary scaffold group into its actual source-linked I-was group."
+        }
+      ]
+    },
+    {
+      "chapter": 7,
+      "part": null,
+      "status": "targeted-bilingual-editorial-review-complete",
+      "checkedRefs": [
+        "Dan.7.15",
+        "Dan.7.16",
+        "Dan.7.17",
+        "Dan.7.18",
+        "Dan.7.19",
+        "Dan.7.20",
+        "Dan.7.21",
+        "Dan.7.22",
+        "Dan.7.23",
+        "Dan.7.24",
+        "Dan.7.25",
+        "Dan.7.26",
+        "Dan.7.27",
+        "Dan.7.28"
+      ],
+      "scope": {
+        "writtenWords": 215,
+        "morphemeComponents": 342,
+        "checks": [
+          "articles/determined state",
+          "conjunctions",
+          "prepositions",
+          "suffixes",
+          "negation",
+          "number/person",
+          "lexical additions/omissions",
+          "ketiv/qere",
+          "source colors",
+          "supplied spans"
+        ]
+      },
+      "uncertainties": [
+        {
+          "refs": [
+            "Dan.7.19",
+            "Dan.7.22",
+            "Dan.7.23"
+          ],
+          "issue": "Marginal suffix number, Most High number tags, and thus/all morphology require specialist source review."
+        },
+        {
+          "ref": "Dan.7.27",
+          "issue": "Future reading of source perfect and antecedent of kingdom suffix remain contextual, without new identities."
+        }
+      ],
+      "candidateDispositions": [
+        {
+          "refs": [
+            "Dan.7.17",
+            "Dan.7.19",
+            "Dan.7.20",
+            "Dan.7.23"
+          ],
+          "decision": "Demonstrative/attributive determined phrases use shared target determiners; no repeated articles imposed."
+        },
+        {
+          "ref": "Dan.7.25",
+          "sourceId": "27SmQ",
+          "decision": "until/hasta restores עד; temporal units left uninterpreted."
+        },
+        {
+          "refs": [
+            "Dan.7.19",
+            "Dan.7.20",
+            "Dan.7.23"
+          ],
+          "decision": "Written suffix/verb/adjective gender differences retained against marginal variants and explicitly noted."
+        },
+        {
+          "ref": "Dan.7.23",
+          "sourceIds": [
+            "27FMs",
+            "27U8L"
+          ],
+          "decision": "Color withheld for suspect parsing, source group links retained; parts marked colorWithheld/source-parse-under-review, not supplied."
+        },
+        {
+          "ref": "Dan.7.24",
+          "decision": "from this kingdom is contextual realization of anticipatory feminine suffix; no independent demonstrative claimed."
+        }
+      ]
+    },
+    {
+      "chapter": 8,
+      "part": null,
+      "status": "targeted-bilingual-editorial-review-complete",
+      "checkedRefs": [
+        "Dan.8.1",
+        "Dan.8.2",
+        "Dan.8.3",
+        "Dan.8.4",
+        "Dan.8.5",
+        "Dan.8.6",
+        "Dan.8.7",
+        "Dan.8.8",
+        "Dan.8.9",
+        "Dan.8.10",
+        "Dan.8.11",
+        "Dan.8.12",
+        "Dan.8.13",
+        "Dan.8.14",
+        "Dan.8.15",
+        "Dan.8.16",
+        "Dan.8.17",
+        "Dan.8.18",
+        "Dan.8.19",
+        "Dan.8.20",
+        "Dan.8.21",
+        "Dan.8.22",
+        "Dan.8.23",
+        "Dan.8.24",
+        "Dan.8.25",
+        "Dan.8.26",
+        "Dan.8.27"
+      ],
+      "scope": {
+        "verses": 27,
+        "sourceWrittenWords": 383,
+        "sourceMorphemeComponents": 644,
+        "alignmentGroupsPerLanguage": 400,
+        "languages": [
+          "es",
+          "en"
+        ],
+        "checked": [
+          "articles and definiteness",
+          "conjunctions and prepositions",
+          "negation",
+          "pronominal suffixes",
+          "number and person",
+          "lexical omissions and additions",
+          "written versus marginal forms",
+          "mixed source gender color assignments",
+          "translation-supplied spans"
+        ]
+      },
+      "uncertainties": [
+        {
+          "ref": "Dan.8.9",
+          "sourceId": "27jnZ",
+          "issue": "Force of מִן in מִצְּעִירָה remains disputed; contextual little/pequeño absorbs it rather than inventing a new chronology. Note present in both languages."
+        },
+        {
+          "ref": "Dan.8.12",
+          "sourceIds": [
+            "27RRm",
+            "27HhQ"
+          ],
+          "issue": "עַל and בְּפֶשַׁע relations remain provisional (along with/junto con; through/por transgression). No prophetic identity assigned."
+        },
+        {
+          "ref": "Dan.8.14",
+          "sourceId": "27xcf",
+          "issue": "Contextual semantic range of niphal צדק remains open; vindicated/vindicado is provisional and no ritual or chronological interpretation asserted."
+        },
+        {
+          "ref": "Dan.8.23",
+          "sourceId": "27Mhm",
+          "issue": "Hifil completion construction rendered reach full measure/llegar al colmo without supplying sins as an object; specialist review remains needed."
+        },
+        {
+          "ref": "Dan.8.24",
+          "sourceId": "27Vfx",
+          "issue": "Adverbial reading of feminine plural participle is a contextual decision and explicitly noted."
+        },
+        {
+          "ref": "Dan.8.27",
+          "sourceId": "27tsb",
+          "issue": "Niphal of היה rendered exhausted/agotado contextually; not a claim that the lexeme always has this sense."
+        }
+      ],
+      "candidateDispositions": [
+        {
+          "language": "es",
+          "ref": "Dan.8.5",
+          "id": "271zb",
+          "decision": "The definite article is contracted in the adjacent del group (del oeste / parte del ejército).",
+          "status": "reviewed-no-omission"
+        },
+        {
+          "language": "es",
+          "ref": "Dan.8.8",
+          "id": "27rN3",
+          "decision": "A shared determiner expresses the Hebrew definite attributive phrase; repeating the determiner would add an appositional syntax not required by the source.",
+          "status": "reviewed-no-omission"
+        },
+        {
+          "language": "es",
+          "ref": "Dan.8.10",
+          "id": "27R4T",
+          "decision": "The definite article is contracted in the adjacent del group (del oeste / parte del ejército).",
+          "status": "reviewed-no-omission"
+        },
+        {
+          "language": "es",
+          "ref": "Dan.8.13",
+          "id": "27sDy",
+          "decision": "A shared determiner expresses the Hebrew definite attributive phrase; repeating the determiner would add an appositional syntax not required by the source.",
+          "status": "reviewed-no-omission"
+        },
+        {
+          "language": "es",
+          "ref": "Dan.8.21",
+          "id": "279Dg",
+          "decision": "A shared determiner expresses the Hebrew definite attributive phrase; repeating the determiner would add an appositional syntax not required by the source.",
+          "status": "reviewed-no-omission"
+        },
+        {
+          "language": "es",
+          "ref": "Dan.8.21",
+          "id": "27ZqP",
+          "decision": "A shared determiner expresses the Hebrew definite attributive phrase; repeating the determiner would add an appositional syntax not required by the source.",
+          "status": "reviewed-no-omission"
+        },
+        {
+          "language": "es",
+          "ref": "Dan.8.21",
+          "id": "27n48",
+          "decision": "A shared determiner expresses the Hebrew definite attributive phrase; repeating the determiner would add an appositional syntax not required by the source.",
+          "status": "reviewed-no-omission"
+        },
+        {
+          "language": "en",
+          "ref": "Dan.8.8",
+          "id": "27rN3",
+          "decision": "A shared determiner expresses the Hebrew definite attributive phrase; repeating the determiner would add an appositional syntax not required by the source.",
+          "status": "reviewed-no-omission"
+        },
+        {
+          "language": "en",
+          "ref": "Dan.8.13",
+          "id": "27sDy",
+          "decision": "A shared determiner expresses the Hebrew definite attributive phrase; repeating the determiner would add an appositional syntax not required by the source.",
+          "status": "reviewed-no-omission"
+        },
+        {
+          "language": "en",
+          "ref": "Dan.8.21",
+          "id": "27ZqP",
+          "decision": "A shared determiner expresses the Hebrew definite attributive phrase; repeating the determiner would add an appositional syntax not required by the source.",
+          "status": "reviewed-no-omission"
+        },
+        {
+          "language": "en",
+          "ref": "Dan.8.21",
+          "id": "27n48",
+          "decision": "A shared determiner expresses the Hebrew definite attributive phrase; repeating the determiner would add an appositional syntax not required by the source.",
+          "status": "reviewed-no-omission"
+        }
+      ]
+    },
+    {
+      "chapter": 9,
+      "part": null,
+      "status": "targeted-bilingual-editorial-review-complete",
+      "checkedRefs": [
+        "Dan.9.1",
+        "Dan.9.2",
+        "Dan.9.3",
+        "Dan.9.4",
+        "Dan.9.5",
+        "Dan.9.6",
+        "Dan.9.7",
+        "Dan.9.8",
+        "Dan.9.9",
+        "Dan.9.10",
+        "Dan.9.11",
+        "Dan.9.12",
+        "Dan.9.13",
+        "Dan.9.14",
+        "Dan.9.15",
+        "Dan.9.16",
+        "Dan.9.17",
+        "Dan.9.18",
+        "Dan.9.19",
+        "Dan.9.20",
+        "Dan.9.21",
+        "Dan.9.22",
+        "Dan.9.23",
+        "Dan.9.24",
+        "Dan.9.25",
+        "Dan.9.26",
+        "Dan.9.27"
+      ],
+      "scope": {
+        "verses": 27,
+        "writtenWords": 462,
+        "morphemeComponents": 775,
+        "groupsPerLanguage": 490,
+        "checks": [
+          "articles",
+          "conjunctions",
+          "prepositions",
+          "suffixes",
+          "negation",
+          "number/person",
+          "lexical omissions/additions",
+          "written/marginal variants",
+          "source color",
+          "supplied spans"
+        ]
+      },
+      "uncertainties": [
+        {
+          "refs": [
+            "Dan.9.7",
+            "Dan.9.8"
+          ],
+          "sourceIds": [
+            "27T6V",
+            "27ey4"
+          ],
+          "issue": "Dataset tags final address suffixes Sp2fs. Natural ti/thee retained and color faithfully exposes annotation. Parsing explanation needs specialist review; no theological gender inference."
+        },
+        {
+          "ref": "Dan.9.21",
+          "sourceIds": [
+            "276Em",
+            "275S4"
+          ],
+          "issue": "Flying swiftly/volando con rapidez follows traditional ULT interpretation provisionally; source participle is passive and lemma labels also involve weariness. Not resolved by this review."
+        },
+        {
+          "refs": [
+            "Dan.9.24",
+            "Dan.9.25",
+            "Dan.9.26",
+            "Dan.9.27"
+          ],
+          "issue": "Temporal relationships, syntax of final desolations clauses, and antecedents remain open. Sevens/septenas not converted into days or years; no historical identities assigned."
+        },
+        {
+          "ref": "Dan.9.27",
+          "sourceIds": [
+            "27ybr",
+            "27yeW"
+          ],
+          "issue": "Poel and qal participles differ. Current contextual desolator/desolador retained provisionally; final form can be construed desolate. No new referent asserted."
+        }
+      ],
+      "candidateDispositions": [
+        {
+          "language": "es",
+          "ref": "Dan.9.4",
+          "sourceId": "27rRa",
+          "rendering": "grande",
+          "disposition": "accepted-grammatical-realization",
+          "reason": "noun-modifier-shared-definiteness"
+        },
+        {
+          "language": "es",
+          "ref": "Dan.9.4",
+          "sourceId": "27UgC",
+          "rendering": "y temible",
+          "disposition": "accepted-grammatical-realization",
+          "reason": "noun-modifier-shared-definiteness"
+        },
+        {
+          "language": "es",
+          "ref": "Dan.9.7",
+          "sourceId": "27ovC",
+          "rendering": "como en / día:",
+          "disposition": "accepted-grammatical-realization",
+          "reason": "demonstrative-shared-definiteness"
+        },
+        {
+          "language": "es",
+          "ref": "Dan.9.7",
+          "sourceId": "27XE9",
+          "rendering": "este",
+          "disposition": "accepted-grammatical-realization",
+          "reason": "demonstrative-shared-definiteness"
+        },
+        {
+          "language": "es",
+          "ref": "Dan.9.13",
+          "sourceId": "27rWy",
+          "rendering": "mal",
+          "disposition": "accepted-grammatical-realization",
+          "reason": "demonstrative-shared-definiteness"
+        },
+        {
+          "language": "es",
+          "ref": "Dan.9.13",
+          "sourceId": "278Pg",
+          "rendering": "este",
+          "disposition": "accepted-grammatical-realization",
+          "reason": "demonstrative-shared-definiteness"
+        },
+        {
+          "language": "es",
+          "ref": "Dan.9.15",
+          "sourceId": "27y8q",
+          "rendering": "como en / día:",
+          "disposition": "accepted-grammatical-realization",
+          "reason": "demonstrative-shared-definiteness"
+        },
+        {
+          "language": "es",
+          "ref": "Dan.9.15",
+          "sourceId": "276Us",
+          "rendering": "este",
+          "disposition": "accepted-grammatical-realization",
+          "reason": "demonstrative-shared-definiteness"
+        },
+        {
+          "language": "es",
+          "ref": "Dan.9.17",
+          "sourceId": "27cLd",
+          "rendering": "desolado,",
+          "disposition": "accepted-grammatical-realization",
+          "reason": "possessive-shared-definiteness"
+        },
+        {
+          "language": "es",
+          "ref": "Dan.9.18",
+          "sourceId": "278qh",
+          "rendering": "grandes",
+          "disposition": "accepted-grammatical-realization",
+          "reason": "possessive-shared-definiteness"
+        },
+        {
+          "language": "es",
+          "ref": "Dan.9.26",
+          "sourceId": "27cZp",
+          "rendering": "que viene.",
+          "disposition": "accepted-grammatical-realization",
+          "reason": "noun-modifier-shared-definiteness"
+        },
+        {
+          "language": "en",
+          "ref": "Dan.9.4",
+          "sourceId": "27rRa",
+          "rendering": "great",
+          "disposition": "accepted-grammatical-realization",
+          "reason": "noun-modifier-shared-definiteness"
+        },
+        {
+          "language": "en",
+          "ref": "Dan.9.4",
+          "sourceId": "27UgC",
+          "rendering": "and fearsome",
+          "disposition": "accepted-grammatical-realization",
+          "reason": "noun-modifier-shared-definiteness"
+        },
+        {
+          "language": "en",
+          "ref": "Dan.9.7",
+          "sourceId": "27ovC",
+          "rendering": "as / day,",
+          "disposition": "accepted-grammatical-realization",
+          "reason": "demonstrative-shared-definiteness"
+        },
+        {
+          "language": "en",
+          "ref": "Dan.9.7",
+          "sourceId": "27XE9",
+          "rendering": "this",
+          "disposition": "accepted-grammatical-realization",
+          "reason": "demonstrative-shared-definiteness"
+        },
+        {
+          "language": "en",
+          "ref": "Dan.9.13",
+          "sourceId": "27rWy",
+          "rendering": "evil",
+          "disposition": "accepted-grammatical-realization",
+          "reason": "demonstrative-shared-definiteness"
+        },
+        {
+          "language": "en",
+          "ref": "Dan.9.13",
+          "sourceId": "278Pg",
+          "rendering": "this",
+          "disposition": "accepted-grammatical-realization",
+          "reason": "demonstrative-shared-definiteness"
+        },
+        {
+          "language": "en",
+          "ref": "Dan.9.15",
+          "sourceId": "27y8q",
+          "rendering": "as / day,",
+          "disposition": "accepted-grammatical-realization",
+          "reason": "demonstrative-shared-definiteness"
+        },
+        {
+          "language": "en",
+          "ref": "Dan.9.15",
+          "sourceId": "276Us",
+          "rendering": "this",
+          "disposition": "accepted-grammatical-realization",
+          "reason": "demonstrative-shared-definiteness"
+        },
+        {
+          "language": "en",
+          "ref": "Dan.9.17",
+          "sourceId": "27cLd",
+          "rendering": "desolate",
+          "disposition": "accepted-grammatical-realization",
+          "reason": "possessive-shared-definiteness"
+        },
+        {
+          "language": "en",
+          "ref": "Dan.9.18",
+          "sourceId": "278qh",
+          "rendering": "great",
+          "disposition": "accepted-grammatical-realization",
+          "reason": "possessive-shared-definiteness"
+        },
+        {
+          "language": "en",
+          "ref": "Dan.9.26",
+          "sourceId": "27cZp",
+          "rendering": "who comes",
+          "disposition": "accepted-grammatical-realization",
+          "reason": "noun-modifier-shared-definiteness"
+        }
+      ]
+    },
+    {
+      "chapter": 10,
+      "part": null,
+      "status": "completed-with-documented-uncertainties",
+      "checkedRefs": [
+        "Dan.10.1",
+        "Dan.10.2",
+        "Dan.10.3",
+        "Dan.10.4",
+        "Dan.10.5",
+        "Dan.10.6",
+        "Dan.10.7",
+        "Dan.10.8",
+        "Dan.10.9",
+        "Dan.10.10",
+        "Dan.10.11",
+        "Dan.10.12",
+        "Dan.10.13",
+        "Dan.10.14",
+        "Dan.10.15",
+        "Dan.10.16",
+        "Dan.10.17",
+        "Dan.10.18",
+        "Dan.10.19",
+        "Dan.10.20",
+        "Dan.10.21"
+      ],
+      "scope": {
+        "languages": [
+          "es",
+          "en"
+        ],
+        "verses": 21,
+        "writtenOriginalWords": 342,
+        "morphologicalComponents": 546,
+        "method": "Every written Hebrew word and its segmented morphology was read against both target texts; review included explicit articles, conjunctions, prepositions, person/number/gender suffixes, negation, stems, lexical repetition and source marginal records. This is an agent linguistic review, not specialist certification.",
+        "originalSource": "Pinned OSHB corpus.json plus translation-scaffold/ch10.json; ULT used only as alignment scaffold."
+      },
+      "uncertainties": [
+        {
+          "ref": "Dan.10.19",
+          "sourceId": "276CL",
+          "issue": "Dataset labels לָךְ HR/Sp2fs in masculine address context; source tag and color retained, no inferred addressee change. Needs specialist morphology review."
+        },
+        {
+          "refs": [
+            "Dan.10.1",
+            "Dan.10.6",
+            "Dan.10.8",
+            "Dan.10.10",
+            "Dan.10.13",
+            "Dan.10.16",
+            "Dan.10.17"
+          ],
+          "issue": "Exact senses of warfare/host, gemstone and feet area, splendor turning to destruction, causative hand movement, remaining beside kings, pains turning, and demonstrative attachment remain literal contextual draft choices."
+        }
+      ],
+      "candidateDispositions": [
+        {
+          "ref": "Dan.10.1",
+          "sourceId": "27Zsb",
+          "morph": "HTd/Ncmsa",
+          "es": "la palabra",
+          "en": "the word",
+          "articleDisposition": "Explicit article preserved in target phrase, including fused preposition/article where applicable."
+        },
+        {
+          "ref": "Dan.10.1",
+          "sourceId": "27hHK",
+          "morph": "HTd/Ncmsa",
+          "es": "la palabra,",
+          "en": "the word,",
+          "articleDisposition": "Explicit article preserved in target phrase, including fused preposition/article where applicable."
+        },
+        {
+          "ref": "Dan.10.1",
+          "sourceId": "27sWP",
+          "morph": "HRd/Ncmsa",
+          "es": "sobre la visión.",
+          "en": "of the appearance.",
+          "articleDisposition": "Explicit article preserved in target phrase, including fused preposition/article where applicable."
+        },
+        {
+          "ref": "Dan.10.2",
+          "sourceId": "27GBG",
+          "morph": "HRd/Ncmpa",
+          "es": "En / días,",
+          "en": "In / days,",
+          "articleDisposition": "Shared determiner expresses definiteness across the full phrase: those days / aquellos días"
+        },
+        {
+          "ref": "Dan.10.2",
+          "sourceId": "27acQ",
+          "morph": "HTd/Pp3mp",
+          "es": "aquellos",
+          "en": "those",
+          "articleDisposition": "Shared determiner expresses definiteness across the full phrase: those days / aquellos días"
+        },
+        {
+          "ref": "Dan.10.4",
+          "sourceId": "27HXV",
+          "morph": "HRd/Ncmsa",
+          "es": "del / mes,",
+          "en": "of the / month,",
+          "articleDisposition": "Explicit article preserved in target phrase, including fused preposition/article where applicable."
+        },
+        {
+          "ref": "Dan.10.4",
+          "sourceId": "27fTJ",
+          "morph": "HTd/Aomsa",
+          "es": "primer",
+          "en": "first",
+          "articleDisposition": "Shared determiner expresses definiteness across the full phrase: the first month / del primer mes"
+        },
+        {
+          "ref": "Dan.10.4",
+          "sourceId": "27xro",
+          "morph": "HTd/Ncmsa",
+          "es": "del / río,",
+          "en": "the / river,",
+          "articleDisposition": "Explicit article preserved in target phrase, including fused preposition/article where applicable."
+        },
+        {
+          "ref": "Dan.10.4",
+          "sourceId": "27GFp",
+          "morph": "HTd/Aamsa",
+          "es": "gran",
+          "en": "great",
+          "articleDisposition": "Shared determiner expresses definiteness across the full phrase: the great river / del gran río"
+        },
+        {
+          "ref": "Dan.10.7",
+          "sourceId": "27Lgi",
+          "morph": "HTd/Ncfsa",
+          "es": "la visión;",
+          "en": "the vision,",
+          "articleDisposition": "Explicit article preserved in target phrase, including fused preposition/article where applicable."
+        },
+        {
+          "ref": "Dan.10.7",
+          "sourceId": "276Yk",
+          "morph": "HC/Td/Ncmpa",
+          "es": "y los hombres",
+          "en": "and the men",
+          "articleDisposition": "Explicit article preserved in target phrase, including fused preposition/article where applicable."
+        },
+        {
+          "ref": "Dan.10.7",
+          "sourceId": "27MDh",
+          "morph": "HTd/Ncfsa",
+          "es": "la visión.",
+          "en": "the vision.",
+          "articleDisposition": "Explicit article preserved in target phrase, including fused preposition/article where applicable."
+        },
+        {
+          "ref": "Dan.10.8",
+          "sourceId": "27Byp",
+          "morph": "HTd/Ncfsa",
+          "es": "visión.",
+          "en": "vision.",
+          "articleDisposition": "Shared determiner expresses definiteness across the full phrase: this great vision / esta gran visión"
+        },
+        {
+          "ref": "Dan.10.8",
+          "sourceId": "27WT7",
+          "morph": "HTd/Aafsa",
+          "es": "gran",
+          "en": "great",
+          "articleDisposition": "Shared determiner expresses definiteness across the full phrase: this great vision / esta gran visión"
+        },
+        {
+          "ref": "Dan.10.8",
+          "sourceId": "27mgg",
+          "morph": "HTd/Pdxfs",
+          "es": "esta",
+          "en": "this",
+          "articleDisposition": "Shared determiner expresses definiteness across the full phrase: this great vision / esta gran visión"
+        },
+        {
+          "ref": "Dan.10.11",
+          "sourceId": "27GmR",
+          "morph": "HVhv2ms",
+          "es": "entiende",
+          "en": "understand",
+          "personDisposition": "Singular person retained as Spanish verb/clitic/possessive or ti and English imperative/thou/thee/thy; proper English agreement checked."
+        },
+        {
+          "ref": "Dan.10.11",
+          "sourceId": "27xun",
+          "morph": "HRd/Ncmpa",
+          "es": "las palabras",
+          "en": "the words",
+          "articleDisposition": "Explicit article preserved in target phrase, including fused preposition/article where applicable."
+        },
+        {
+          "ref": "Dan.10.11",
+          "sourceId": "278oG",
+          "morph": "HR/Sp2ms",
+          "es": "a ti.",
+          "en": "to thee.",
+          "personDisposition": "Singular person retained as Spanish verb/clitic/possessive or ti and English imperative/thou/thee/thy; proper English agreement checked."
+        },
+        {
+          "ref": "Dan.10.11",
+          "sourceId": "272L1",
+          "morph": "HC/Vqv2ms",
+          "es": "Y ponte en pie",
+          "en": "And stand",
+          "personDisposition": "Singular person retained as Spanish verb/clitic/possessive or ti and English imperative/thou/thee/thy; proper English agreement checked."
+        },
+        {
+          "ref": "Dan.10.11",
+          "sourceId": "27Ae1",
+          "morph": "HNcmsc/Sp2ms",
+          "es": "tu lugar,",
+          "en": "thy place,",
+          "personDisposition": "Singular person retained as Spanish verb/clitic/possessive or ti and English imperative/thou/thee/thy; proper English agreement checked."
+        },
+        {
+          "ref": "Dan.10.11",
+          "sourceId": "27KxQ",
+          "morph": "HR/Sp2ms",
+          "es": "a ti».",
+          "en": "to thee.”",
+          "personDisposition": "Singular person retained as Spanish verb/clitic/possessive or ti and English imperative/thou/thee/thy; proper English agreement checked."
+        },
+        {
+          "ref": "Dan.10.11",
+          "sourceId": "278nK",
+          "morph": "HTd/Ncmsa",
+          "es": "palabra",
+          "en": "word",
+          "articleDisposition": "Shared determiner expresses definiteness across the full phrase: this word / esta palabra"
+        },
+        {
+          "ref": "Dan.10.11",
+          "sourceId": "27tSz",
+          "morph": "HTd/Pdxms",
+          "es": "esta",
+          "en": "this",
+          "articleDisposition": "Shared determiner expresses definiteness across the full phrase: this word / esta palabra"
+        },
+        {
+          "ref": "Dan.10.12",
+          "sourceId": "27h14",
+          "morph": "HVqj2ms",
+          "es": "«No / temas,",
+          "en": "“Fear",
+          "personDisposition": "Singular person retained as Spanish verb/clitic/possessive or ti and English imperative/thou/thee/thy; proper English agreement checked."
+        },
+        {
+          "ref": "Dan.10.12",
+          "sourceId": "27zMp",
+          "morph": "HTd/Ncmsa",
+          "es": "el / día",
+          "en": "the / day",
+          "articleDisposition": "Explicit article preserved in target phrase, including fused preposition/article where applicable."
+        },
+        {
+          "ref": "Dan.10.12",
+          "sourceId": "27mxd",
+          "morph": "HTd/Aomsa",
+          "es": "primer",
+          "en": "first",
+          "articleDisposition": "Shared determiner expresses definiteness across the full phrase: the first day / el primer día"
+        },
+        {
+          "ref": "Dan.10.12",
+          "sourceId": "276mr",
+          "morph": "HVqp2ms",
+          "es": "pusiste",
+          "en": "thou didst set",
+          "personDisposition": "Singular person retained as Spanish verb/clitic/possessive or ti and English imperative/thou/thee/thy; proper English agreement checked."
+        },
+        {
+          "ref": "Dan.10.12",
+          "sourceId": "27CCa",
+          "morph": "HNcmsc/Sp2ms",
+          "es": "tu corazón",
+          "en": "thy heart",
+          "personDisposition": "Singular person retained as Spanish verb/clitic/possessive or ti and English imperative/thou/thee/thy; proper English agreement checked."
+        },
+        {
+          "ref": "Dan.10.12",
+          "sourceId": "27SYU",
+          "morph": "HNcmpc/Sp2ms",
+          "es": "tu Dios,",
+          "en": "thy God,",
+          "personDisposition": "Singular person retained as Spanish verb/clitic/possessive or ti and English imperative/thou/thee/thy; proper English agreement checked."
+        },
+        {
+          "ref": "Dan.10.12",
+          "sourceId": "27Z2g",
+          "morph": "HNcmpc/Sp2ms",
+          "es": "tus palabras",
+          "en": "thy words",
+          "personDisposition": "Singular person retained as Spanish verb/clitic/possessive or ti and English imperative/thou/thee/thy; proper English agreement checked."
+        },
+        {
+          "ref": "Dan.10.12",
+          "sourceId": "27cxS",
+          "morph": "HR/Ncmpc/Sp2ms",
+          "es": "a causa de tus palabras.",
+          "en": "because of thy words.",
+          "personDisposition": "Singular person retained as Spanish verb/clitic/possessive or ti and English imperative/thou/thee/thy; proper English agreement checked."
+        },
+        {
+          "ref": "Dan.10.13",
+          "sourceId": "279QM",
+          "morph": "HTd/Ncmpa",
+          "es": "los / príncipes,",
+          "en": "the / princes,",
+          "articleDisposition": "Explicit article preserved in target phrase, including fused preposition/article where applicable."
+        },
+        {
+          "ref": "Dan.10.13",
+          "sourceId": "27Sgb",
+          "morph": "HTd/Aampa",
+          "es": "principales",
+          "en": "chief",
+          "articleDisposition": "Shared determiner expresses definiteness across the full phrase: the chief princes / los principales príncipes"
+        },
+        {
+          "ref": "Dan.10.14",
+          "sourceId": "278fH",
+          "morph": "HR/Vhc/Sp2ms",
+          "es": "para hacerte entender",
+          "en": "to make thee understand",
+          "personDisposition": "Singular person retained as Spanish verb/clitic/possessive or ti and English imperative/thou/thee/thy; proper English agreement checked."
+        },
+        {
+          "ref": "Dan.10.14",
+          "sourceId": "27uj4",
+          "morph": "HR/Ncmsc/Sp2ms",
+          "es": "a tu pueblo",
+          "en": "to thy people",
+          "personDisposition": "Singular person retained as Spanish verb/clitic/possessive or ti and English imperative/thou/thee/thy; proper English agreement checked."
+        },
+        {
+          "ref": "Dan.10.14",
+          "sourceId": "276gh",
+          "morph": "HTd/Ncmpa",
+          "es": "los días;",
+          "en": "the days.",
+          "articleDisposition": "Explicit article preserved in target phrase, including fused preposition/article where applicable."
+        },
+        {
+          "ref": "Dan.10.14",
+          "sourceId": "27LRa",
+          "morph": "HRd/Ncmpa",
+          "es": "para los días».",
+          "en": "for the days.”",
+          "articleDisposition": "Explicit article preserved in target phrase, including fused preposition/article where applicable."
+        },
+        {
+          "ref": "Dan.10.15",
+          "sourceId": "27t7q",
+          "morph": "HRd/Ncmpa",
+          "es": "según / palabras,",
+          "en": "according to / words,",
+          "articleDisposition": "Shared determiner expresses definiteness across the full phrase: these words / estas palabras"
+        },
+        {
+          "ref": "Dan.10.15",
+          "sourceId": "27cXi",
+          "morph": "HTd/Pdxcp",
+          "es": "estas",
+          "en": "these",
+          "articleDisposition": "Shared determiner expresses definiteness across the full phrase: these words / estas palabras"
+        },
+        {
+          "ref": "Dan.10.16",
+          "sourceId": "27PRQ",
+          "morph": "HTd/Vqrmsa",
+          "es": "al que estaba en pie",
+          "en": "the one standing",
+          "articleDisposition": "Explicit article preserved in target phrase, including fused preposition/article where applicable."
+        },
+        {
+          "ref": "Dan.10.16",
+          "sourceId": "27fdJ",
+          "morph": "HRd/Ncfsa",
+          "es": "a causa de la visión",
+          "en": "because of the vision,",
+          "articleDisposition": "Explicit article preserved in target phrase, including fused preposition/article where applicable."
+        },
+        {
+          "ref": "Dan.10.19",
+          "sourceId": "27Prc",
+          "morph": "HVqj2ms",
+          "es": "«No / temas,",
+          "en": "“Fear",
+          "personDisposition": "Singular person retained as Spanish verb/clitic/possessive or ti and English imperative/thou/thee/thy; proper English agreement checked."
+        },
+        {
+          "ref": "Dan.10.19",
+          "sourceId": "276CL",
+          "morph": "HR/Sp2fs",
+          "es": "a ti.",
+          "en": "to thee.",
+          "personDisposition": "Singular address retained in both languages; source gender discrepancy explicitly noted, not silently corrected."
+        },
+        {
+          "ref": "Dan.10.19",
+          "sourceId": "27mjS",
+          "morph": "HVqv2ms",
+          "es": "Sé fuerte",
+          "en": "Be strong",
+          "personDisposition": "Singular person retained as Spanish verb/clitic/possessive or ti and English imperative/thou/thee/thy; proper English agreement checked."
+        },
+        {
+          "ref": "Dan.10.19",
+          "sourceId": "27dzV",
+          "morph": "HC/Vqv2ms",
+          "es": "y sé fuerte».",
+          "en": "and be strong.”",
+          "personDisposition": "Singular person retained as Spanish verb/clitic/possessive or ti and English imperative/thou/thee/thy; proper English agreement checked."
+        },
+        {
+          "ref": "Dan.10.19",
+          "sourceId": "27mBa",
+          "morph": "HVpp2ms/Sp1cs",
+          "es": "me has fortalecido».",
+          "en": "thou hast strengthened me.”",
+          "personDisposition": "Singular person retained as Spanish verb/clitic/possessive or ti and English imperative/thou/thee/thy; proper English agreement checked."
+        },
+        {
+          "ref": "Dan.10.20",
+          "sourceId": "27vSJ",
+          "morph": "HTi/Vqp2ms",
+          "es": "«¿Sabes",
+          "en": "“Dost thou know",
+          "personDisposition": "Singular person retained as Spanish verb/clitic/possessive or ti and English imperative/thou/thee/thy; proper English agreement checked."
+        },
+        {
+          "ref": "Dan.10.20",
+          "sourceId": "27NfR",
+          "morph": "HR/Sp2ms",
+          "es": "a ti?",
+          "en": "to thee?",
+          "personDisposition": "Singular person retained as Spanish verb/clitic/possessive or ti and English imperative/thou/thee/thy; proper English agreement checked."
+        },
+        {
+          "ref": "Dan.10.21",
+          "sourceId": "27TsQ",
+          "morph": "HR/Sp2ms",
+          "es": "a ti",
+          "en": "to thee",
+          "personDisposition": "Singular person retained as Spanish verb/clitic/possessive or ti and English imperative/thou/thee/thy; proper English agreement checked."
+        },
+        {
+          "ref": "Dan.10.21",
+          "sourceId": "27HAP",
+          "morph": "HTd/Vqsmsa",
+          "es": "lo inscrito",
+          "en": "that which is inscribed",
+          "articleDisposition": "Nominalized definite participle: lo inscrito / that which is inscribed; not an indefinite inscription."
+        },
+        {
+          "ref": "Dan.10.21",
+          "sourceId": "274sy",
+          "morph": "HNcmsc/Sp2mp",
+          "es": "vuestro príncipe.",
+          "en": "your prince.",
+          "personDisposition": "Plural source suffix retained as vuestro / your."
+        }
+      ]
+    },
+    {
+      "chapter": 11,
+      "part": "1–23",
+      "status": "agent-reviewed-draft",
+      "checkedRefs": [
+        "Dan.11.1",
+        "Dan.11.2",
+        "Dan.11.3",
+        "Dan.11.4",
+        "Dan.11.5",
+        "Dan.11.6",
+        "Dan.11.7",
+        "Dan.11.8",
+        "Dan.11.9",
+        "Dan.11.10",
+        "Dan.11.11",
+        "Dan.11.12",
+        "Dan.11.13",
+        "Dan.11.14",
+        "Dan.11.15",
+        "Dan.11.16",
+        "Dan.11.17",
+        "Dan.11.18",
+        "Dan.11.19",
+        "Dan.11.20",
+        "Dan.11.21",
+        "Dan.11.22",
+        "Dan.11.23"
+      ],
+      "scope": {
+        "languages": [
+          "es",
+          "en"
+        ],
+        "method": "Every original surface and morphology checked against aligned target groups; articles, second-person number, supplied additions, and all marginal readings reviewed."
+      },
+      "uncertainties": [
+        {
+          "ref": "Dan.11.2",
+          "issue": "OSHB second-person feminine suffix in masculine address context; annotation retained as color, with explicit uncertainty."
+        },
+        {
+          "ref": "Dan.11.6",
+          "issue": "Agreement/uprightness semantics require contextual specialist review."
+        },
+        {
+          "ref": "Dan.11.10",
+          "issue": "Written singular son, plural verbs and feminine fortress suffix differ from marginal forms. Written forms preserved with readable topic construction."
+        },
+        {
+          "ref": "Dan.11.17",
+          "issue": "Feminine antecedents and uprightness/agreement expression not interpreted historically."
+        },
+        {
+          "ref": "Dan.11.18",
+          "issue": "Pronoun referents and without/reproach construction remain uncertain."
+        }
+      ],
+      "candidateDispositions": {
+        "es": [
+          {
+            "ref": "Dan.11.1",
+            "id": "27gyf",
+            "original": "הַמָּדִ֑י",
+            "morph": "HTd/Ngmsa",
+            "articleComponents": [
+              0
+            ],
+            "secondPerson": [],
+            "rendering": "el medo,",
+            "articleNeedsInspection": false,
+            "disposition": "Explicit definiteness retained in target phrase."
+          },
+          {
+            "ref": "Dan.11.2",
+            "id": "27CBX",
+            "original": "לָ֑ךְ",
+            "morph": "HR/Sp2fs",
+            "articleComponents": [],
+            "secondPerson": [
+              {
+                "index": 1,
+                "number": "s",
+                "code": "Sp2fs"
+              }
+            ],
+            "rendering": "a ti.",
+            "articleNeedsInspection": false,
+            "disposition": "Singular retained: thee/thy or ti/tu; feminine annotation in11:2 noted, not normalized."
+          },
+          {
+            "ref": "Dan.11.2",
+            "id": "27jNR",
+            "original": "וְהָֽרְבִיעִי֙",
+            "morph": "HC/Td/Aomsa",
+            "articleComponents": [
+              1
+            ],
+            "secondPerson": [],
+            "rendering": "y el cuarto",
+            "articleNeedsInspection": false,
+            "disposition": "Explicit definiteness retained in target phrase."
+          },
+          {
+            "ref": "Dan.11.2",
+            "id": "27x5M",
+            "original": "הַכֹּ֔ל",
+            "morph": "HTd/Ncmsa",
+            "articleComponents": [
+              0
+            ],
+            "secondPerson": [],
+            "rendering": "a todos",
+            "articleNeedsInspection": true,
+            "disposition": "Definite totality expressed by all/todos; a duplicate determiner is not required by natural target grammar."
+          },
+          {
+            "ref": "Dan.11.4",
+            "id": "27dza",
+            "original": "הַשָּׁמָ֑יִם",
+            "morph": "HTd/Ncmpa",
+            "articleComponents": [
+              0
+            ],
+            "secondPerson": [],
+            "rendering": "los cielos;",
+            "articleNeedsInspection": false,
+            "disposition": "Explicit definiteness retained in target phrase."
+          },
+          {
+            "ref": "Dan.11.5",
+            "id": "27Yoy",
+            "original": "הַנֶּ֖גֶב",
+            "morph": "HTd/Ncmsa",
+            "articleComponents": [
+              0
+            ],
+            "secondPerson": [],
+            "rendering": "del sur",
+            "articleNeedsInspection": false,
+            "disposition": "Explicit definiteness retained in target phrase."
+          },
+          {
+            "ref": "Dan.11.6",
+            "id": "27hZ8",
+            "original": "הַנֶּ֗גֶב",
+            "morph": "HTd/Ncmsa",
+            "articleComponents": [
+              0
+            ],
+            "secondPerson": [],
+            "rendering": "del sur",
+            "articleNeedsInspection": false,
+            "disposition": "Explicit definiteness retained in target phrase."
+          },
+          {
+            "ref": "Dan.11.6",
+            "id": "27C22",
+            "original": "הַצָּפ֔וֹן",
+            "morph": "HTd/Ncfsa",
+            "articleComponents": [
+              0
+            ],
+            "secondPerson": [],
+            "rendering": "del norte",
+            "articleNeedsInspection": false,
+            "disposition": "Explicit definiteness retained in target phrase."
+          },
+          {
+            "ref": "Dan.11.6",
+            "id": "278Wu",
+            "original": "הַזְּר֗וֹעַ",
+            "morph": "HTd/Ncbsa",
+            "articleComponents": [
+              0
+            ],
+            "secondPerson": [],
+            "rendering": "del brazo,",
+            "articleNeedsInspection": false,
+            "disposition": "Explicit definiteness retained in target phrase."
+          },
+          {
+            "ref": "Dan.11.6",
+            "id": "27oBv",
+            "original": "וְהַיֹּ֣לְדָ֔הּ",
+            "morph": "HC/Td/Vqrmsc/Sp3fs",
+            "articleComponents": [
+              1
+            ],
+            "secondPerson": [],
+            "rendering": "y el que la engendró,",
+            "articleNeedsInspection": false,
+            "disposition": "Explicit definiteness retained in target phrase."
+          },
+          {
+            "ref": "Dan.11.6",
+            "id": "27qQy",
+            "original": "בָּעִתִּֽים",
+            "morph": "HRd/Ncbpa",
+            "articleComponents": [
+              0
+            ],
+            "secondPerson": [],
+            "rendering": "en los tiempos.",
+            "articleNeedsInspection": false,
+            "disposition": "Explicit definiteness retained in target phrase."
+          },
+          {
+            "ref": "Dan.11.7",
+            "id": "27EGe",
+            "original": "הַחַ֗יִל",
+            "morph": "HTd/Ncmsa",
+            "articleComponents": [
+              0
+            ],
+            "secondPerson": [],
+            "rendering": "el ejército,",
+            "articleNeedsInspection": false,
+            "disposition": "Explicit definiteness retained in target phrase."
+          },
+          {
+            "ref": "Dan.11.7",
+            "id": "275NY",
+            "original": "הַצָּפ֔וֹן",
+            "morph": "HTd/Ncfsa",
+            "articleComponents": [
+              0
+            ],
+            "secondPerson": [],
+            "rendering": "del norte.",
+            "articleNeedsInspection": false,
+            "disposition": "Explicit definiteness retained in target phrase."
+          },
+          {
+            "ref": "Dan.11.8",
+            "id": "27FCx",
+            "original": "בַּשְּׁבִ֖י",
+            "morph": "HRd/Ncbsa",
+            "articleComponents": [
+              0
+            ],
+            "secondPerson": [],
+            "rendering": "al cautiverio,",
+            "articleNeedsInspection": false,
+            "disposition": "Explicit definiteness retained in target phrase."
+          },
+          {
+            "ref": "Dan.11.8",
+            "id": "274VQ",
+            "original": "הַצָּפֽוֹן",
+            "morph": "HTd/Ncfsa",
+            "articleComponents": [
+              0
+            ],
+            "secondPerson": [],
+            "rendering": "del norte.",
+            "articleNeedsInspection": false,
+            "disposition": "Explicit definiteness retained in target phrase."
+          },
+          {
+            "ref": "Dan.11.9",
+            "id": "276iZ",
+            "original": "הַנֶּ֔גֶב",
+            "morph": "HTd/Ncmsa",
+            "articleComponents": [
+              0
+            ],
+            "secondPerson": [],
+            "rendering": "del sur,",
+            "articleNeedsInspection": false,
+            "disposition": "Explicit definiteness retained in target phrase."
+          },
+          {
+            "ref": "Dan.11.11",
+            "id": "27F8H",
+            "original": "הַנֶּ֔גֶב",
+            "morph": "HTd/Ncmsa",
+            "articleComponents": [
+              0
+            ],
+            "secondPerson": [],
+            "rendering": "del sur",
+            "articleNeedsInspection": false,
+            "disposition": "Explicit definiteness retained in target phrase."
+          },
+          {
+            "ref": "Dan.11.11",
+            "id": "27Rro",
+            "original": "הַצָּפ֑וֹן",
+            "morph": "HTd/Ncfsa",
+            "articleComponents": [
+              0
+            ],
+            "secondPerson": [],
+            "rendering": "del norte.",
+            "articleNeedsInspection": false,
+            "disposition": "Explicit definiteness retained in target phrase."
+          },
+          {
+            "ref": "Dan.11.11",
+            "id": "27KT7",
+            "original": "הֶהָמ֖וֹן",
+            "morph": "HTd/Ncmsa",
+            "articleComponents": [
+              0
+            ],
+            "secondPerson": [],
+            "rendering": "la multitud",
+            "articleNeedsInspection": false,
+            "disposition": "Explicit definiteness retained in target phrase."
+          },
+          {
+            "ref": "Dan.11.12",
+            "id": "27LQH",
+            "original": "הֶהָמ֖וֹן",
+            "morph": "HTd/Ncmsa",
+            "articleComponents": [
+              0
+            ],
+            "secondPerson": [],
+            "rendering": "la multitud",
+            "articleNeedsInspection": false,
+            "disposition": "Explicit definiteness retained in target phrase."
+          },
+          {
+            "ref": "Dan.11.13",
+            "id": "27k7i",
+            "original": "הַצָּפ֔וֹן",
+            "morph": "HTd/Ncfsa",
+            "articleComponents": [
+              0
+            ],
+            "secondPerson": [],
+            "rendering": "del norte",
+            "articleNeedsInspection": false,
+            "disposition": "Explicit definiteness retained in target phrase."
+          },
+          {
+            "ref": "Dan.11.13",
+            "id": "275Zp",
+            "original": "הָרִאשׁ֑וֹן",
+            "morph": "HTd/Aomsa",
+            "articleComponents": [
+              0
+            ],
+            "secondPerson": [],
+            "rendering": "la primera.",
+            "articleNeedsInspection": false,
+            "disposition": "Explicit definiteness retained in target phrase."
+          },
+          {
+            "ref": "Dan.11.13",
+            "id": "27MNP",
+            "original": "הָֽעִתִּ֤ים",
+            "morph": "HTd/Ncbpa",
+            "articleComponents": [
+              0
+            ],
+            "secondPerson": [],
+            "rendering": "los tiempos,",
+            "articleNeedsInspection": false,
+            "disposition": "Explicit definiteness retained in target phrase."
+          },
+          {
+            "ref": "Dan.11.14",
+            "id": "27ZR9",
+            "original": "וּבָעִתִּ֣ים",
+            "morph": "HC/Rd/Ncbpa",
+            "articleComponents": [
+              1
+            ],
+            "secondPerson": [],
+            "rendering": "Y en / tiempos,",
+            "articleNeedsInspection": true,
+            "disposition": "Those/aquellos expresses the definiteness of the noun and demonstrative together."
+          },
+          {
+            "ref": "Dan.11.14",
+            "id": "27z2U",
+            "original": "הָהֵ֔ם",
+            "morph": "HTd/Pp3mp",
+            "articleComponents": [
+              0
+            ],
+            "secondPerson": [],
+            "rendering": "aquellos",
+            "articleNeedsInspection": true,
+            "disposition": "Those/aquellos expresses the definiteness of the noun and demonstrative together."
+          },
+          {
+            "ref": "Dan.11.14",
+            "id": "27Qpi",
+            "original": "הַנֶּ֑גֶב",
+            "morph": "HTd/Ncmsa",
+            "articleComponents": [
+              0
+            ],
+            "secondPerson": [],
+            "rendering": "del sur.",
+            "articleNeedsInspection": false,
+            "disposition": "Explicit definiteness retained in target phrase."
+          },
+          {
+            "ref": "Dan.11.14",
+            "id": "27eV2",
+            "original": "עַמְּךָ֗",
+            "morph": "HNcmsc/Sp2ms",
+            "articleComponents": [],
+            "secondPerson": [
+              {
+                "index": 1,
+                "number": "s",
+                "code": "Sp2ms"
+              }
+            ],
+            "rendering": "tu pueblo",
+            "articleNeedsInspection": false,
+            "disposition": "Singular retained: thee/thy or ti/tu; feminine annotation in11:2 noted, not normalized."
+          },
+          {
+            "ref": "Dan.11.15",
+            "id": "27wes",
+            "original": "הַצָּפ֔וֹן",
+            "morph": "HTd/Ncfsa",
+            "articleComponents": [
+              0
+            ],
+            "secondPerson": [],
+            "rendering": "del norte",
+            "articleNeedsInspection": false,
+            "disposition": "Explicit definiteness retained in target phrase."
+          },
+          {
+            "ref": "Dan.11.15",
+            "id": "27yuf",
+            "original": "הַנֶּ֨גֶב֙",
+            "morph": "HTd/Ncmsa",
+            "articleComponents": [
+              0
+            ],
+            "secondPerson": [],
+            "rendering": "del sur",
+            "articleNeedsInspection": false,
+            "disposition": "Explicit definiteness retained in target phrase."
+          },
+          {
+            "ref": "Dan.11.16",
+            "id": "2753j",
+            "original": "הַבָּ֤א",
+            "morph": "HTd/Vqrmsa",
+            "articleComponents": [
+              0
+            ],
+            "secondPerson": [],
+            "rendering": "el que venga",
+            "articleNeedsInspection": false,
+            "disposition": "Explicit definiteness retained in target phrase."
+          },
+          {
+            "ref": "Dan.11.16",
+            "id": "27nt7",
+            "original": "הַצְּבִ֖י",
+            "morph": "HTd/Ncmsa",
+            "articleComponents": [
+              0
+            ],
+            "secondPerson": [],
+            "rendering": "la Hermosura,",
+            "articleNeedsInspection": false,
+            "disposition": "Explicit definiteness retained in target phrase."
+          },
+          {
+            "ref": "Dan.11.17",
+            "id": "27DL7",
+            "original": "הַנָּשִׁים֙",
+            "morph": "HTd/Ncfpa",
+            "articleComponents": [
+              0
+            ],
+            "secondPerson": [],
+            "rendering": "las mujeres",
+            "articleNeedsInspection": false,
+            "disposition": "Explicit definiteness retained in target phrase."
+          },
+          {
+            "ref": "Dan.11.22",
+            "id": "27nWY",
+            "original": "הַשֶּׁ֛טֶף",
+            "morph": "HTd/Ncmsa",
+            "articleComponents": [
+              0
+            ],
+            "secondPerson": [],
+            "rendering": "la inundación",
+            "articleNeedsInspection": false,
+            "disposition": "Explicit definiteness retained in target phrase."
+          }
+        ],
+        "en": [
+          {
+            "ref": "Dan.11.1",
+            "id": "27gyf",
+            "original": "הַמָּדִ֑י",
+            "morph": "HTd/Ngmsa",
+            "articleComponents": [
+              0
+            ],
+            "secondPerson": [],
+            "rendering": "the Mede,",
+            "articleNeedsInspection": false,
+            "disposition": "Explicit definiteness retained in target phrase."
+          },
+          {
+            "ref": "Dan.11.2",
+            "id": "27CBX",
+            "original": "לָ֑ךְ",
+            "morph": "HR/Sp2fs",
+            "articleComponents": [],
+            "secondPerson": [
+              {
+                "index": 1,
+                "number": "s",
+                "code": "Sp2fs"
+              }
+            ],
+            "rendering": "to thee.",
+            "articleNeedsInspection": false,
+            "disposition": "Singular retained: thee/thy or ti/tu; feminine annotation in11:2 noted, not normalized."
+          },
+          {
+            "ref": "Dan.11.2",
+            "id": "27jNR",
+            "original": "וְהָֽרְבִיעִי֙",
+            "morph": "HC/Td/Aomsa",
+            "articleComponents": [
+              1
+            ],
+            "secondPerson": [],
+            "rendering": "and the fourth",
+            "articleNeedsInspection": false,
+            "disposition": "Explicit definiteness retained in target phrase."
+          },
+          {
+            "ref": "Dan.11.2",
+            "id": "27x5M",
+            "original": "הַכֹּ֔ל",
+            "morph": "HTd/Ncmsa",
+            "articleComponents": [
+              0
+            ],
+            "secondPerson": [],
+            "rendering": "all",
+            "articleNeedsInspection": true,
+            "disposition": "Definite totality expressed by all/todos; a duplicate determiner is not required by natural target grammar."
+          },
+          {
+            "ref": "Dan.11.4",
+            "id": "27dza",
+            "original": "הַשָּׁמָ֑יִם",
+            "morph": "HTd/Ncmpa",
+            "articleComponents": [
+              0
+            ],
+            "secondPerson": [],
+            "rendering": "the heavens,",
+            "articleNeedsInspection": false,
+            "disposition": "Explicit definiteness retained in target phrase."
+          },
+          {
+            "ref": "Dan.11.5",
+            "id": "27Yoy",
+            "original": "הַנֶּ֖גֶב",
+            "morph": "HTd/Ncmsa",
+            "articleComponents": [
+              0
+            ],
+            "secondPerson": [],
+            "rendering": "the south",
+            "articleNeedsInspection": false,
+            "disposition": "Explicit definiteness retained in target phrase."
+          },
+          {
+            "ref": "Dan.11.6",
+            "id": "27hZ8",
+            "original": "הַנֶּ֗גֶב",
+            "morph": "HTd/Ncmsa",
+            "articleComponents": [
+              0
+            ],
+            "secondPerson": [],
+            "rendering": "the south",
+            "articleNeedsInspection": false,
+            "disposition": "Explicit definiteness retained in target phrase."
+          },
+          {
+            "ref": "Dan.11.6",
+            "id": "27C22",
+            "original": "הַצָּפ֔וֹן",
+            "morph": "HTd/Ncfsa",
+            "articleComponents": [
+              0
+            ],
+            "secondPerson": [],
+            "rendering": "the north",
+            "articleNeedsInspection": false,
+            "disposition": "Explicit definiteness retained in target phrase."
+          },
+          {
+            "ref": "Dan.11.6",
+            "id": "278Wu",
+            "original": "הַזְּר֗וֹעַ",
+            "morph": "HTd/Ncbsa",
+            "articleComponents": [
+              0
+            ],
+            "secondPerson": [],
+            "rendering": "the arm,",
+            "articleNeedsInspection": false,
+            "disposition": "Explicit definiteness retained in target phrase."
+          },
+          {
+            "ref": "Dan.11.6",
+            "id": "27oBv",
+            "original": "וְהַיֹּ֣לְדָ֔הּ",
+            "morph": "HC/Td/Vqrmsc/Sp3fs",
+            "articleComponents": [
+              1
+            ],
+            "secondPerson": [],
+            "rendering": "and the one having fathered her",
+            "articleNeedsInspection": false,
+            "disposition": "Explicit definiteness retained in target phrase."
+          },
+          {
+            "ref": "Dan.11.6",
+            "id": "27qQy",
+            "original": "בָּעִתִּֽים",
+            "morph": "HRd/Ncbpa",
+            "articleComponents": [
+              0
+            ],
+            "secondPerson": [],
+            "rendering": "at the times.",
+            "articleNeedsInspection": false,
+            "disposition": "Explicit definiteness retained in target phrase."
+          },
+          {
+            "ref": "Dan.11.7",
+            "id": "27EGe",
+            "original": "הַחַ֗יִל",
+            "morph": "HTd/Ncmsa",
+            "articleComponents": [
+              0
+            ],
+            "secondPerson": [],
+            "rendering": "the army,",
+            "articleNeedsInspection": false,
+            "disposition": "Explicit definiteness retained in target phrase."
+          },
+          {
+            "ref": "Dan.11.7",
+            "id": "275NY",
+            "original": "הַצָּפ֔וֹן",
+            "morph": "HTd/Ncfsa",
+            "articleComponents": [
+              0
+            ],
+            "secondPerson": [],
+            "rendering": "the north.",
+            "articleNeedsInspection": false,
+            "disposition": "Explicit definiteness retained in target phrase."
+          },
+          {
+            "ref": "Dan.11.8",
+            "id": "27FCx",
+            "original": "בַּשְּׁבִ֖י",
+            "morph": "HRd/Ncbsa",
+            "articleComponents": [
+              0
+            ],
+            "secondPerson": [],
+            "rendering": "into the captivity",
+            "articleNeedsInspection": false,
+            "disposition": "Explicit definiteness retained in target phrase."
+          },
+          {
+            "ref": "Dan.11.8",
+            "id": "274VQ",
+            "original": "הַצָּפֽוֹן",
+            "morph": "HTd/Ncfsa",
+            "articleComponents": [
+              0
+            ],
+            "secondPerson": [],
+            "rendering": "the north.",
+            "articleNeedsInspection": false,
+            "disposition": "Explicit definiteness retained in target phrase."
+          },
+          {
+            "ref": "Dan.11.9",
+            "id": "276iZ",
+            "original": "הַנֶּ֔גֶב",
+            "morph": "HTd/Ncmsa",
+            "articleComponents": [
+              0
+            ],
+            "secondPerson": [],
+            "rendering": "the south,",
+            "articleNeedsInspection": false,
+            "disposition": "Explicit definiteness retained in target phrase."
+          },
+          {
+            "ref": "Dan.11.11",
+            "id": "27F8H",
+            "original": "הַנֶּ֔גֶב",
+            "morph": "HTd/Ncmsa",
+            "articleComponents": [
+              0
+            ],
+            "secondPerson": [],
+            "rendering": "the south",
+            "articleNeedsInspection": false,
+            "disposition": "Explicit definiteness retained in target phrase."
+          },
+          {
+            "ref": "Dan.11.11",
+            "id": "27Rro",
+            "original": "הַצָּפ֑וֹן",
+            "morph": "HTd/Ncfsa",
+            "articleComponents": [
+              0
+            ],
+            "secondPerson": [],
+            "rendering": "the north.",
+            "articleNeedsInspection": false,
+            "disposition": "Explicit definiteness retained in target phrase."
+          },
+          {
+            "ref": "Dan.11.11",
+            "id": "27KT7",
+            "original": "הֶהָמ֖וֹן",
+            "morph": "HTd/Ncmsa",
+            "articleComponents": [
+              0
+            ],
+            "secondPerson": [],
+            "rendering": "the multitude",
+            "articleNeedsInspection": false,
+            "disposition": "Explicit definiteness retained in target phrase."
+          },
+          {
+            "ref": "Dan.11.12",
+            "id": "27LQH",
+            "original": "הֶהָמ֖וֹן",
+            "morph": "HTd/Ncmsa",
+            "articleComponents": [
+              0
+            ],
+            "secondPerson": [],
+            "rendering": "the multitude",
+            "articleNeedsInspection": false,
+            "disposition": "Explicit definiteness retained in target phrase."
+          },
+          {
+            "ref": "Dan.11.13",
+            "id": "27k7i",
+            "original": "הַצָּפ֔וֹן",
+            "morph": "HTd/Ncfsa",
+            "articleComponents": [
+              0
+            ],
+            "secondPerson": [],
+            "rendering": "the north",
+            "articleNeedsInspection": false,
+            "disposition": "Explicit definiteness retained in target phrase."
+          },
+          {
+            "ref": "Dan.11.13",
+            "id": "275Zp",
+            "original": "הָרִאשׁ֑וֹן",
+            "morph": "HTd/Aomsa",
+            "articleComponents": [
+              0
+            ],
+            "secondPerson": [],
+            "rendering": "the first.",
+            "articleNeedsInspection": false,
+            "disposition": "Explicit definiteness retained in target phrase."
+          },
+          {
+            "ref": "Dan.11.13",
+            "id": "27MNP",
+            "original": "הָֽעִתִּ֤ים",
+            "morph": "HTd/Ncbpa",
+            "articleComponents": [
+              0
+            ],
+            "secondPerson": [],
+            "rendering": "the times,",
+            "articleNeedsInspection": false,
+            "disposition": "Explicit definiteness retained in target phrase."
+          },
+          {
+            "ref": "Dan.11.14",
+            "id": "27ZR9",
+            "original": "וּבָעִתִּ֣ים",
+            "morph": "HC/Rd/Ncbpa",
+            "articleComponents": [
+              1
+            ],
+            "secondPerson": [],
+            "rendering": "And in / times,",
+            "articleNeedsInspection": true,
+            "disposition": "Those/aquellos expresses the definiteness of the noun and demonstrative together."
+          },
+          {
+            "ref": "Dan.11.14",
+            "id": "27z2U",
+            "original": "הָהֵ֔ם",
+            "morph": "HTd/Pp3mp",
+            "articleComponents": [
+              0
+            ],
+            "secondPerson": [],
+            "rendering": "those",
+            "articleNeedsInspection": true,
+            "disposition": "Those/aquellos expresses the definiteness of the noun and demonstrative together."
+          },
+          {
+            "ref": "Dan.11.14",
+            "id": "27Qpi",
+            "original": "הַנֶּ֑גֶב",
+            "morph": "HTd/Ncmsa",
+            "articleComponents": [
+              0
+            ],
+            "secondPerson": [],
+            "rendering": "the south.",
+            "articleNeedsInspection": false,
+            "disposition": "Explicit definiteness retained in target phrase."
+          },
+          {
+            "ref": "Dan.11.14",
+            "id": "27eV2",
+            "original": "עַמְּךָ֗",
+            "morph": "HNcmsc/Sp2ms",
+            "articleComponents": [],
+            "secondPerson": [
+              {
+                "index": 1,
+                "number": "s",
+                "code": "Sp2ms"
+              }
+            ],
+            "rendering": "thy people",
+            "articleNeedsInspection": false,
+            "disposition": "Singular retained: thee/thy or ti/tu; feminine annotation in11:2 noted, not normalized."
+          },
+          {
+            "ref": "Dan.11.15",
+            "id": "27wes",
+            "original": "הַצָּפ֔וֹן",
+            "morph": "HTd/Ncfsa",
+            "articleComponents": [
+              0
+            ],
+            "secondPerson": [],
+            "rendering": "the north",
+            "articleNeedsInspection": false,
+            "disposition": "Explicit definiteness retained in target phrase."
+          },
+          {
+            "ref": "Dan.11.15",
+            "id": "27yuf",
+            "original": "הַנֶּ֨גֶב֙",
+            "morph": "HTd/Ncmsa",
+            "articleComponents": [
+              0
+            ],
+            "secondPerson": [],
+            "rendering": "the south",
+            "articleNeedsInspection": false,
+            "disposition": "Explicit definiteness retained in target phrase."
+          },
+          {
+            "ref": "Dan.11.16",
+            "id": "2753j",
+            "original": "הַבָּ֤א",
+            "morph": "HTd/Vqrmsa",
+            "articleComponents": [
+              0
+            ],
+            "secondPerson": [],
+            "rendering": "the one coming",
+            "articleNeedsInspection": false,
+            "disposition": "Explicit definiteness retained in target phrase."
+          },
+          {
+            "ref": "Dan.11.16",
+            "id": "27nt7",
+            "original": "הַצְּבִ֖י",
+            "morph": "HTd/Ncmsa",
+            "articleComponents": [
+              0
+            ],
+            "secondPerson": [],
+            "rendering": "the beauty,",
+            "articleNeedsInspection": false,
+            "disposition": "Explicit definiteness retained in target phrase."
+          },
+          {
+            "ref": "Dan.11.17",
+            "id": "27DL7",
+            "original": "הַנָּשִׁים֙",
+            "morph": "HTd/Ncfpa",
+            "articleComponents": [
+              0
+            ],
+            "secondPerson": [],
+            "rendering": "the women",
+            "articleNeedsInspection": false,
+            "disposition": "Explicit definiteness retained in target phrase."
+          },
+          {
+            "ref": "Dan.11.22",
+            "id": "27nWY",
+            "original": "הַשֶּׁ֛טֶף",
+            "morph": "HTd/Ncmsa",
+            "articleComponents": [
+              0
+            ],
+            "secondPerson": [],
+            "rendering": "the flood",
+            "articleNeedsInspection": false,
+            "disposition": "Explicit definiteness retained in target phrase."
+          }
+        ]
+      }
+    },
+    {
+      "chapter": 11,
+      "part": "b",
+      "status": "reviewed-scope-complete",
+      "checkedRefs": [
+        "Dan.11.24",
+        "Dan.11.25",
+        "Dan.11.26",
+        "Dan.11.27",
+        "Dan.11.28",
+        "Dan.11.29",
+        "Dan.11.30",
+        "Dan.11.31",
+        "Dan.11.32",
+        "Dan.11.33",
+        "Dan.11.34",
+        "Dan.11.35",
+        "Dan.11.36",
+        "Dan.11.37",
+        "Dan.11.38",
+        "Dan.11.39",
+        "Dan.11.40",
+        "Dan.11.41",
+        "Dan.11.42",
+        "Dan.11.43",
+        "Dan.11.44",
+        "Dan.11.45"
+      ],
+      "scope": {
+        "languages": [
+          "en",
+          "es"
+        ],
+        "verses": 22,
+        "writtenOriginalWords": 297,
+        "morphologicalComponents": 490,
+        "method": "Each written Hebrew word and morphological component, source paragraph notes and marginal entries in11:24–45 compared with both targets. Source articles, conjunctions, prepositions, suffixes, negatives, person/number, stem and target additions reviewed. This is an agent-reviewed draft, not specialist certification."
+      },
+      "uncertainties": [
+        {
+          "ref": "Dan.11.27",
+          "sourceId": "27c5h",
+          "issue": "Feminine singular prosper form has an unexpressed subject; generic it is retained in English without assigning a prophetic identity."
+        },
+        {
+          "ref": "Dan.11.29",
+          "sourceIds": [
+            "27BE6",
+            "274Hh"
+          ],
+          "issue": "Former/latter are feminine substantives; exact omitted comparison head is uncertain. Spanish vez is explicitly supplied."
+        },
+        {
+          "ref": "Dan.11.31",
+          "sourceId": "27dJi",
+          "issue": "Pointed mimennu can support homographic readings; corpus annotates first-person plural from us, while contextual from him/de él is retained by explicit editorial decision. Annotation remains unchanged and target notes disclose the disagreement."
+        },
+        {
+          "ref": "Dan.11.35",
+          "sourceId": "27jzx",
+          "issue": "b-them can admit among/by/in-them readings; among them/entre ellos keeps the preposition without claiming its precise role or identifying participants."
+        },
+        {
+          "refs": [
+            "Dan.11.37",
+            "Dan.11.38",
+            "Dan.11.39"
+          ],
+          "issue": "Desire-of-women, masculine its-place referent and the11:39 relative-clause attachment remain unresolved; no historical, personal or theological identification added."
+        },
+        {
+          "refs": [
+            "Dan.11.41",
+            "Dan.11.44"
+          ],
+          "issue": "Feminine many/reports occur beside masculine plural verb tags; natural target agreement is retained, with source morphology visible and explicitly noted."
+        },
+        {
+          "ref": "Dan.11.45",
+          "sourceIds": [
+            "27r8i",
+            "27QpT",
+            "27TzY"
+          ],
+          "issue": "Mountain/beauty/holiness chain retained in a literal noun construction; geographic referent and exact syntactic relation remain open."
+        }
+      ],
+      "candidateDispositions": [
+        {
+          "ref": "Dan.11.25",
+          "sourceId": "27Dd4",
+          "morph": "HTd/Ncmsa",
+          "es": "del sur",
+          "en": "the south",
+          "articleDisposition": "Explicit article retained with natural target gender; any construct-chain definiteness is shared across the phrase."
+        },
+        {
+          "ref": "Dan.11.25",
+          "sourceId": "27Zo4",
+          "morph": "HTd/Ncmsa",
+          "es": "del sur",
+          "en": "the south",
+          "articleDisposition": "Explicit article retained with natural target gender; any construct-chain definiteness is shared across the phrase."
+        },
+        {
+          "ref": "Dan.11.25",
+          "sourceId": "27x3o",
+          "morph": "HRd/Ncfsa",
+          "es": "para la batalla",
+          "en": "for the battle",
+          "articleDisposition": "Explicit article retained with natural target gender; any construct-chain definiteness is shared across the phrase."
+        },
+        {
+          "ref": "Dan.11.27",
+          "sourceId": "27gmt",
+          "morph": "HTd/Ncmpa",
+          "es": "los reyes,",
+          "en": "the kings,",
+          "articleDisposition": "Explicit article retained with natural target gender; any construct-chain definiteness is shared across the phrase."
+        },
+        {
+          "ref": "Dan.11.27",
+          "sourceId": "27SsZ",
+          "morph": "HRd/Ncmsa",
+          "es": "para el plazo señalado.",
+          "en": "for the appointed time.",
+          "articleDisposition": "Explicit article retained with natural target gender; any construct-chain definiteness is shared across the phrase."
+        },
+        {
+          "ref": "Dan.11.29",
+          "sourceId": "27rcS",
+          "morph": "HRd/Ncmsa",
+          "es": "Al plazo señalado",
+          "en": "At the appointed time,",
+          "articleDisposition": "Explicit article retained with natural target gender; any construct-chain definiteness is shared across the phrase."
+        },
+        {
+          "ref": "Dan.11.29",
+          "sourceId": "27L8L",
+          "morph": "HRd/Ncmsa",
+          "es": "al sur.",
+          "en": "into the south.",
+          "articleDisposition": "Explicit article retained with natural target gender; any construct-chain definiteness is shared across the phrase."
+        },
+        {
+          "ref": "Dan.11.29",
+          "sourceId": "27BE6",
+          "morph": "HRd/Aofsa",
+          "es": "como la primera vez",
+          "en": "like the former",
+          "articleDisposition": "Definite feminine comparison adjectives remain substantival in English; Spanish comparison head vez is supplied, while source article remains sourced."
+        },
+        {
+          "ref": "Dan.11.29",
+          "sourceId": "274Hh",
+          "morph": "HC/Rd/Aafsa",
+          "es": "ni como la última.",
+          "en": "and like the latter.",
+          "articleDisposition": "Definite feminine comparison adjectives remain substantival in English; Spanish comparison head vez is supplied, while source article remains sourced."
+        },
+        {
+          "ref": "Dan.11.31",
+          "sourceId": "27BCd",
+          "morph": "HTd/Ncmsa",
+          "es": "el santuario,",
+          "en": "the sanctuary,",
+          "articleDisposition": "Explicit article retained with natural target gender; any construct-chain definiteness is shared across the phrase."
+        },
+        {
+          "ref": "Dan.11.31",
+          "sourceId": "27WHx",
+          "morph": "HTd/Ncmsa",
+          "es": "la fortaleza.",
+          "en": "the fortress.",
+          "articleDisposition": "Explicit article retained with natural target gender; any construct-chain definiteness is shared across the phrase."
+        },
+        {
+          "ref": "Dan.11.31",
+          "sourceId": "27C8V",
+          "morph": "HTd/Ncmsa",
+          "es": "lo continuo,",
+          "en": "the continual,",
+          "articleDisposition": "Source definite substantive retained as the continual/lo continuo, without adding sacrifice."
+        },
+        {
+          "ref": "Dan.11.31",
+          "sourceId": "27wzb",
+          "morph": "HTd/Ncmsa",
+          "es": "la abominación",
+          "en": "the abomination",
+          "articleDisposition": "Explicit article retained with natural target gender; any construct-chain definiteness is shared across the phrase."
+        },
+        {
+          "ref": "Dan.11.33",
+          "sourceId": "27oke",
+          "morph": "HRd/Aampa",
+          "es": "a los muchos.",
+          "en": "the many",
+          "articleDisposition": "Explicit article retained with natural target gender; any construct-chain definiteness is shared across the phrase."
+        },
+        {
+          "ref": "Dan.11.35",
+          "sourceId": "27VPw",
+          "morph": "HTd/Vhrmpa",
+          "es": "los entendidos",
+          "en": "the discerning",
+          "articleDisposition": "Explicit article retained with natural target gender; any construct-chain definiteness is shared across the phrase."
+        },
+        {
+          "ref": "Dan.11.35",
+          "sourceId": "27NuL",
+          "morph": "HRd/Ncmsa",
+          "es": "para el plazo señalado.",
+          "en": "for the appointed time.",
+          "articleDisposition": "Explicit article retained with natural target gender; any construct-chain definiteness is shared across the phrase."
+        },
+        {
+          "ref": "Dan.11.36",
+          "sourceId": "27DF8",
+          "morph": "HTd/Ncmsa",
+          "es": "el rey",
+          "en": "the king",
+          "articleDisposition": "Explicit article retained with natural target gender; any construct-chain definiteness is shared across the phrase."
+        },
+        {
+          "ref": "Dan.11.39",
+          "sourceId": "27n6n",
+          "morph": "HRd/Aampa",
+          "es": "sobre los muchos,",
+          "en": "over the many,",
+          "articleDisposition": "Explicit article retained with natural target gender; any construct-chain definiteness is shared across the phrase."
+        },
+        {
+          "ref": "Dan.11.40",
+          "sourceId": "27dgR",
+          "morph": "HTd/Ncmsa",
+          "es": "del sur",
+          "en": "the south",
+          "articleDisposition": "Explicit article retained with natural target gender; any construct-chain definiteness is shared across the phrase."
+        },
+        {
+          "ref": "Dan.11.40",
+          "sourceId": "27h2b",
+          "morph": "HTd/Ncfsa",
+          "es": "del norte",
+          "en": "the north",
+          "articleDisposition": "Explicit article retained with natural target gender; any construct-chain definiteness is shared across the phrase."
+        },
+        {
+          "ref": "Dan.11.41",
+          "sourceId": "27Vio",
+          "morph": "HTd/Ncmsa",
+          "es": "la hermosura,",
+          "en": "the beauty,",
+          "articleDisposition": "Explicit article retained with natural target gender; any construct-chain definiteness is shared across the phrase."
+        },
+        {
+          "ref": "Dan.11.43",
+          "sourceId": "27TGg",
+          "morph": "HTd/Ncmsa",
+          "es": "del oro",
+          "en": "the gold",
+          "articleDisposition": "Explicit article retained with natural target gender; any construct-chain definiteness is shared across the phrase."
+        },
+        {
+          "ref": "Dan.11.43",
+          "sourceId": "27HrY",
+          "morph": "HC/Td/Ncmsa",
+          "es": "y de la plata,",
+          "en": "and the silver",
+          "articleDisposition": "Explicit article retained with natural target gender; any construct-chain definiteness is shared across the phrase."
+        }
+      ]
+    },
+    {
+      "chapter": 12,
+      "part": null,
+      "status": "completed-with-documented-uncertainties",
+      "checkedRefs": [
+        "Dan.12.1",
+        "Dan.12.2",
+        "Dan.12.3",
+        "Dan.12.4",
+        "Dan.12.5",
+        "Dan.12.6",
+        "Dan.12.7",
+        "Dan.12.8",
+        "Dan.12.9",
+        "Dan.12.10",
+        "Dan.12.11",
+        "Dan.12.12",
+        "Dan.12.13"
+      ],
+      "scope": {
+        "languages": [
+          "en",
+          "es"
+        ],
+        "verses": 13,
+        "writtenOriginalWords": 177,
+        "morphologicalComponents": 279,
+        "method": "Every written Hebrew word and segmented morphology reviewed against both target texts, including articles, person/number/gender, conjunctions, prepositions, negation, stems and lexical repetition. Pinned OSHB corpus is primary; ULT is the alignment scaffold. Agent linguistic review is not specialist certification."
+      },
+      "uncertainties": [
+        {
+          "refs": [
+            "Dan.12.3",
+            "Dan.12.10"
+          ],
+          "issue": "The precise semantic force of H7919 hifil participle (discerning versus giving insight) remains a lexical question; morphology and notes expose it."
+        },
+        {
+          "refs": [
+            "Dan.12.7"
+          ],
+          "issue": "The hand-shattering image and temporal phrase remain literal without identifying agent, political referent or the number represented by plural appointed times."
+        },
+        {
+          "refs": [
+            "Dan.12.11"
+          ],
+          "issue": "Perfect removal within a temporal construction and the desolating participle require continued contextual review; no historical chronology is supplied."
+        }
+      ],
+      "candidateDispositions": [
+        {
+          "ref": "Dan.12.1",
+          "sourceId": "275xN",
+          "morph": "HC/Rd/Ncbsa",
+          "es": "Y en / tiempo,",
+          "en": "And at / time,",
+          "articleDisposition": "Shared phrase determiner: that time / aquel tiempo"
+        },
+        {
+          "ref": "Dan.12.1",
+          "sourceId": "27wtE",
+          "morph": "HTd/Pp3fs",
+          "es": "aquel",
+          "en": "that",
+          "articleDisposition": "Shared phrase determiner: that time / aquel tiempo"
+        },
+        {
+          "ref": "Dan.12.1",
+          "sourceId": "27sUc",
+          "morph": "HTd/Ncmsa",
+          "es": "el / príncipe,",
+          "en": "the / prince,",
+          "articleDisposition": "Explicit article preserved in target phrase, including nominalizing article or fused preposition/article as appropriate."
+        },
+        {
+          "ref": "Dan.12.1",
+          "sourceId": "27SSP",
+          "morph": "HTd/Aamsa",
+          "es": "gran",
+          "en": "great",
+          "articleDisposition": "Shared phrase determiner: the great prince / el gran príncipe"
+        },
+        {
+          "ref": "Dan.12.1",
+          "sourceId": "27XF1",
+          "morph": "HTd/Vqrmsa",
+          "es": "el que está en pie",
+          "en": "the one standing",
+          "articleDisposition": "Explicit article preserved in target phrase, including nominalizing article or fused preposition/article as appropriate."
+        },
+        {
+          "ref": "Dan.12.1",
+          "sourceId": "27YeZ",
+          "morph": "HNcmsc/Sp2ms",
+          "es": "tu pueblo,",
+          "en": "thy people,",
+          "personDisposition": "Singular source address retained in Spanish pronoun/verb/possessive and English thou/thy/shalt or singular command; no plural address substituted."
+        },
+        {
+          "ref": "Dan.12.1",
+          "sourceId": "27AS3",
+          "morph": "HTd/Ncbsa",
+          "es": "tiempo.",
+          "en": "time.",
+          "articleDisposition": "Shared phrase determiner: that time / aquel tiempo"
+        },
+        {
+          "ref": "Dan.12.1",
+          "sourceId": "27NNB",
+          "morph": "HTd/Pp3fs",
+          "es": "aquel",
+          "en": "that",
+          "articleDisposition": "Shared phrase determiner: that time / aquel tiempo"
+        },
+        {
+          "ref": "Dan.12.1",
+          "sourceId": "27ooW",
+          "morph": "HC/Rd/Ncbsa",
+          "es": "Y en / tiempo",
+          "en": "And at / time,",
+          "articleDisposition": "Shared phrase determiner: that time / aquel tiempo"
+        },
+        {
+          "ref": "Dan.12.1",
+          "sourceId": "2744e",
+          "morph": "HTd/Pp3fs",
+          "es": "aquel",
+          "en": "that",
+          "articleDisposition": "Shared phrase determiner: that time / aquel tiempo"
+        },
+        {
+          "ref": "Dan.12.1",
+          "sourceId": "27Lr5",
+          "morph": "HNcmsc/Sp2ms",
+          "es": "tu pueblo",
+          "en": "thy people",
+          "personDisposition": "Singular source address retained in Spanish pronoun/verb/possessive and English thou/thy/shalt or singular command; no plural address substituted."
+        },
+        {
+          "ref": "Dan.12.1",
+          "sourceId": "27aa5",
+          "morph": "HTd/VNrmsa",
+          "es": "el que se halle",
+          "en": "who is found",
+          "articleDisposition": "Universal definite relative: todo el que se halle / everyone who is found; the relative is scoped under the universal quantifier."
+        },
+        {
+          "ref": "Dan.12.1",
+          "sourceId": "275M6",
+          "morph": "HRd/Ncmsa",
+          "es": "en el libro.",
+          "en": "in the book.",
+          "articleDisposition": "Explicit article preserved in target phrase, including nominalizing article or fused preposition/article as appropriate."
+        },
+        {
+          "ref": "Dan.12.3",
+          "sourceId": "27yLn",
+          "morph": "HC/Td/Vhrmpa",
+          "es": "Y los entendidos",
+          "en": "And the discerning",
+          "articleDisposition": "Explicit article preserved in target phrase, including nominalizing article or fused preposition/article as appropriate."
+        },
+        {
+          "ref": "Dan.12.3",
+          "sourceId": "27G4s",
+          "morph": "HTd/Ncmsa",
+          "es": "del firmamento;",
+          "en": "the firmament,",
+          "articleDisposition": "Explicit article preserved in target phrase, including nominalizing article or fused preposition/article as appropriate."
+        },
+        {
+          "ref": "Dan.12.3",
+          "sourceId": "27VHe",
+          "morph": "HTd/Aampa",
+          "es": "a los muchos,",
+          "en": "the many",
+          "articleDisposition": "Explicit article preserved in target phrase, including nominalizing article or fused preposition/article as appropriate."
+        },
+        {
+          "ref": "Dan.12.3",
+          "sourceId": "276MU",
+          "morph": "HRd/Ncmpa",
+          "es": "como las estrellas,",
+          "en": "like the stars,",
+          "articleDisposition": "Explicit article preserved in target phrase, including nominalizing article or fused preposition/article as appropriate."
+        },
+        {
+          "ref": "Dan.12.4",
+          "sourceId": "27jQu",
+          "morph": "HC/Pp2ms",
+          "es": "Pero tú,",
+          "en": "But thou,",
+          "personDisposition": "Singular source address retained in Spanish pronoun/verb/possessive and English thou/thy/shalt or singular command; no plural address substituted."
+        },
+        {
+          "ref": "Dan.12.4",
+          "sourceId": "27EVD",
+          "morph": "HVqv2ms",
+          "es": "cierra",
+          "en": "close up",
+          "personDisposition": "Singular source address retained in Spanish pronoun/verb/possessive and English thou/thy/shalt or singular command; no plural address substituted."
+        },
+        {
+          "ref": "Dan.12.4",
+          "sourceId": "27yJE",
+          "morph": "HTd/Ncmpa",
+          "es": "las palabras",
+          "en": "the words,",
+          "articleDisposition": "Explicit article preserved in target phrase, including nominalizing article or fused preposition/article as appropriate."
+        },
+        {
+          "ref": "Dan.12.4",
+          "sourceId": "27cfw",
+          "morph": "HC/Vqv2ms",
+          "es": "y sella",
+          "en": "and seal",
+          "personDisposition": "Singular source address retained in Spanish pronoun/verb/possessive and English thou/thy/shalt or singular command; no plural address substituted."
+        },
+        {
+          "ref": "Dan.12.4",
+          "sourceId": "276j8",
+          "morph": "HTd/Ncmsa",
+          "es": "el libro",
+          "en": "the book",
+          "articleDisposition": "Explicit article preserved in target phrase, including nominalizing article or fused preposition/article as appropriate."
+        },
+        {
+          "ref": "Dan.12.4",
+          "sourceId": "27wwe",
+          "morph": "HTd/Ncfsa",
+          "es": "el conocimiento",
+          "en": "the knowledge",
+          "articleDisposition": "Explicit article preserved in target phrase, including nominalizing article or fused preposition/article as appropriate."
+        },
+        {
+          "ref": "Dan.12.5",
+          "sourceId": "271A6",
+          "morph": "HTd/Ncmsa",
+          "es": "del río,",
+          "en": "the river,",
+          "articleDisposition": "Explicit article preserved in target phrase, including nominalizing article or fused preposition/article as appropriate."
+        },
+        {
+          "ref": "Dan.12.5",
+          "sourceId": "27ket",
+          "morph": "HTd/Ncmsa",
+          "es": "del río.",
+          "en": "the river.",
+          "articleDisposition": "Explicit article preserved in target phrase, including nominalizing article or fused preposition/article as appropriate."
+        },
+        {
+          "ref": "Dan.12.6",
+          "sourceId": "27UwW",
+          "morph": "HRd/Ncmsa",
+          "es": "al hombre",
+          "en": "to the man",
+          "articleDisposition": "Explicit article preserved in target phrase, including nominalizing article or fused preposition/article as appropriate."
+        },
+        {
+          "ref": "Dan.12.6",
+          "sourceId": "277PA",
+          "morph": "HTd/Ncmpa",
+          "es": "con las prendas de lino,",
+          "en": "in the linens,",
+          "articleDisposition": "Explicit article preserved in target phrase, including nominalizing article or fused preposition/article as appropriate."
+        },
+        {
+          "ref": "Dan.12.6",
+          "sourceId": "27B6k",
+          "morph": "HTd/Ncmsa",
+          "es": "del río:",
+          "en": "the river:",
+          "articleDisposition": "Explicit article preserved in target phrase, including nominalizing article or fused preposition/article as appropriate."
+        },
+        {
+          "ref": "Dan.12.6",
+          "sourceId": "27vaQ",
+          "morph": "HTd/Ncmpa",
+          "es": "las maravillas?»",
+          "en": "the wonders?”",
+          "articleDisposition": "Explicit article preserved in target phrase, including nominalizing article or fused preposition/article as appropriate."
+        },
+        {
+          "ref": "Dan.12.7",
+          "sourceId": "27y4Q",
+          "morph": "HTd/Ncmsa",
+          "es": "al hombre",
+          "en": "the man",
+          "articleDisposition": "Explicit article preserved in target phrase, including nominalizing article or fused preposition/article as appropriate."
+        },
+        {
+          "ref": "Dan.12.7",
+          "sourceId": "27gpN",
+          "morph": "HTd/Ncmpa",
+          "es": "con las prendas de lino",
+          "en": "in the linens",
+          "articleDisposition": "Explicit article preserved in target phrase, including nominalizing article or fused preposition/article as appropriate."
+        },
+        {
+          "ref": "Dan.12.7",
+          "sourceId": "27dpv",
+          "morph": "HTd/Ncmsa",
+          "es": "del río.",
+          "en": "the river.",
+          "articleDisposition": "Explicit article preserved in target phrase, including nominalizing article or fused preposition/article as appropriate."
+        },
+        {
+          "ref": "Dan.12.7",
+          "sourceId": "27jsg",
+          "morph": "HTd/Ncmpa",
+          "es": "los cielos,",
+          "en": "the heavens,",
+          "articleDisposition": "Explicit article preserved in target phrase, including nominalizing article or fused preposition/article as appropriate."
+        },
+        {
+          "ref": "Dan.12.7",
+          "sourceId": "27RMf",
+          "morph": "HTd/Ncmsa",
+          "es": "la eternidad",
+          "en": "the eternity",
+          "articleDisposition": "Explicit article preserved in target phrase, including nominalizing article or fused preposition/article as appropriate."
+        },
+        {
+          "ref": "Dan.12.9",
+          "sourceId": "27PW7",
+          "morph": "HVqv2ms",
+          "es": "«Ve,",
+          "en": "“Go,",
+          "personDisposition": "Singular source address retained in Spanish pronoun/verb/possessive and English thou/thy/shalt or singular command; no plural address substituted."
+        },
+        {
+          "ref": "Dan.12.9",
+          "sourceId": "2743X",
+          "morph": "HTd/Ncmpa",
+          "es": "las palabras",
+          "en": "the words",
+          "articleDisposition": "Explicit article preserved in target phrase, including nominalizing article or fused preposition/article as appropriate."
+        },
+        {
+          "ref": "Dan.12.10",
+          "sourceId": "27HnU",
+          "morph": "HC/Td/Vhrmpa",
+          "es": "pero los entendidos",
+          "en": "but the discerning",
+          "articleDisposition": "Explicit article preserved in target phrase, including nominalizing article or fused preposition/article as appropriate."
+        },
+        {
+          "ref": "Dan.12.11",
+          "sourceId": "27RMN",
+          "morph": "HTd/Ncmsa",
+          "es": "lo continuo",
+          "en": "the continual",
+          "articleDisposition": "Explicit article preserved in target phrase, including nominalizing article or fused preposition/article as appropriate."
+        },
+        {
+          "ref": "Dan.12.12",
+          "sourceId": "27Yeh",
+          "morph": "HTd/Vprmsa",
+          "es": "el que espera",
+          "en": "the one who waits",
+          "articleDisposition": "Explicit article preserved in target phrase, including nominalizing article or fused preposition/article as appropriate."
+        },
+        {
+          "ref": "Dan.12.13",
+          "sourceId": "27FkQ",
+          "morph": "HC/Pp2ms",
+          "es": "Pero tú,",
+          "en": "But thou,",
+          "personDisposition": "Singular source address retained in Spanish pronoun/verb/possessive and English thou/thy/shalt or singular command; no plural address substituted."
+        },
+        {
+          "ref": "Dan.12.13",
+          "sourceId": "27vf3",
+          "morph": "HVqv2ms",
+          "es": "ve",
+          "en": "go",
+          "personDisposition": "Singular source address retained in Spanish pronoun/verb/possessive and English thou/thy/shalt or singular command; no plural address substituted."
+        },
+        {
+          "ref": "Dan.12.13",
+          "sourceId": "27y8F",
+          "morph": "HRd/Ncmsa",
+          "es": "hacia el fin;",
+          "en": "to the end;",
+          "articleDisposition": "Explicit article preserved in target phrase, including nominalizing article or fused preposition/article as appropriate."
+        },
+        {
+          "ref": "Dan.12.13",
+          "sourceId": "27uwa",
+          "morph": "HC/Vqi2ms",
+          "es": "y descansarás",
+          "en": "and thou shalt rest,",
+          "personDisposition": "Singular source address retained in Spanish pronoun/verb/possessive and English thou/thy/shalt or singular command; no plural address substituted."
+        },
+        {
+          "ref": "Dan.12.13",
+          "sourceId": "27quH",
+          "morph": "HC/Vqi2ms",
+          "es": "y te pondrás en pie",
+          "en": "and thou shalt stand",
+          "personDisposition": "Singular source address retained in Spanish pronoun/verb/possessive and English thou/thy/shalt or singular command; no plural address substituted."
+        },
+        {
+          "ref": "Dan.12.13",
+          "sourceId": "27FKK",
+          "morph": "HR/Ncmsc/Sp2ms",
+          "es": "para tu porción",
+          "en": "for thy lot",
+          "personDisposition": "Singular source address retained in Spanish pronoun/verb/possessive and English thou/thy/shalt or singular command; no plural address substituted."
+        },
+        {
+          "ref": "Dan.12.13",
+          "sourceId": "273bJ",
+          "morph": "HTd/Ncmpa",
+          "es": "los días».",
+          "en": "the days.”",
+          "articleDisposition": "Explicit article preserved in target phrase, including nominalizing article or fused preposition/article as appropriate."
+        }
+      ]
+    }
+  ],
+  "targetedSecondReviews": [
+    {
+      "status": "targeted-independent-editorial-spot-review-complete",
+      "checkedRefs": [
+        "Dan.3.14",
+        "Dan.3.15",
+        "Dan.3.16",
+        "Dan.3.21",
+        "Dan.3.22",
+        "Dan.3.23",
+        "Dan.3.24",
+        "Dan.3.25",
+        "Dan.3.26",
+        "Dan.3.27",
+        "Dan.3.28",
+        "Dan.3.29",
+        "Dan.4.16",
+        "Dan.4.22",
+        "Dan.4.33",
+        "Dan.4.34",
+        "Dan.4.35",
+        "Dan.4.36"
+      ],
+      "scope": [
+        "Compared selected ES/EN wording with pinned written original and source components.",
+        "Checked source-meaning alignment, number/person, possessive suffixes, grammatical additions and marked supplied spans.",
+        "Validated all selected group IDs, absorption targets and explicit source/color parts."
+      ],
+      "changes": [
+        {
+          "ref": "Dan.3.14",
+          "language": "en",
+          "groupId": "Dan.3.14.g5",
+          "evidence": "279gs הַ/צְדָּא ATi/Ncmsa supplies interrogative particle + truth, with no explicit copula or expletive pronoun.",
+          "change": "Marked Is it supplied; retained true linked to noun component1. Target wording unchanged."
+        },
+        {
+          "ref": "Dan.3.27",
+          "language": "en",
+          "groupId": "Dan.3.27.g25",
+          "evidence": "27vnB וְ/רֵיחַ AC/Ncfsc followed by 27U2p נוּר ANcbsa is a construct phrase with an absolute-state second noun, without an explicit determiner.",
+          "change": "Marked English the in and the smell of as supplied; linked and to conjunction component0, smell of to noun component1. Spanish already uses bare olor a fuego."
+        }
+      ],
+      "sourceFlags": [
+        {
+          "ref": "Dan.3.14",
+          "result": "Existing source noun-number discrepancy in my gods retained as a source flag, not declared a target translation error."
+        },
+        {
+          "ref": "Dan.4.34",
+          "result": "Existing source singular tag for my eyes retained as a source flag, not declared a target translation error."
+        },
+        {
+          "refs": [
+            "Dan.3.23",
+            "Dan.3.24"
+          ],
+          "sourceIds": [
+            "27EBC",
+            "27R5N"
+          ],
+          "evidence": "The same pointed מכפתין is tagged AVpsmpa in3:23 and AVprmpa in3:24 (passive/active participle distinction).",
+          "result": "Bound is contextually consistent in both targets; source parsing left unchanged and flagged for review."
+        },
+        {
+          "ref": "Dan.4.36",
+          "sourceIds": [
+            "27oAy",
+            "27FQm",
+            "27DYw"
+          ],
+          "evidence": "Current target makes my kingdom the subject of was established, following source AVHp3fs. Source phrase וְעַל מַלְכוּתִי includes a preposition; the verb ending also requires specialist assessment against the alternative first-person reading.",
+          "result": "Existing verse note flags difficult number/person annotations. No speculative correction applied; this target-clause choice remains unresolved."
+        }
+      ],
+      "limitations": [
+        "Bounded dataset-assisted editorial spot-review, not specialist certification or exhaustive chapter review.",
+        "Aramaic determined-state morphology is assessed contextually rather than automatically treated as an independent Hebrew article.",
+        "No theological or prophetic identification was introduced.",
+        "No public rebuild, commit or push."
+      ]
+    }
+  ],
+  "inputHashes": {
+    "research/daniel/reviews/fidelity/ch01.json": "187d3094229680154a8e06ff8d03477d9bf93737b0ef335ed8b87b45ddf75a3f",
+    "research/daniel/reviews/fidelity/ch02a.json": "01f784422af719dd0ea06ecb1304f9e87168a0e59569bfd28f255b8737878edc",
+    "research/daniel/reviews/fidelity/ch02b.json": "6be888723a2ede7f7ab6f436348719a1643660a1d307bcf5f14d57b5aca68bd6",
+    "research/daniel/reviews/fidelity/ch03.json": "5bb6611fd41e57a9e28a682ef49a528ab293de105bae3ba6da22954312404cd8",
+    "research/daniel/reviews/fidelity/ch04.json": "c43c37a5c08478ca8e505643a993289bf3aa9119d82da7e5ae66c23a203d3515",
+    "research/daniel/reviews/fidelity/ch05a.json": "3707dad38711ca0d899f3bd56fadc352e87d33c20b06568db276156ec0a5a42a",
+    "research/daniel/reviews/fidelity/ch05b.json": "f08866112a01d59076960d8d3fde23203a9d9a01aeb46c7b364d917ab96be74e",
+    "research/daniel/reviews/fidelity/ch06a.json": "c40e0346b6decb476e6abc5a369c7821c3a27904cdf6fc326d9d62489fd1babb",
+    "research/daniel/reviews/fidelity/ch06b.json": "37e056dc9ecdb17e807a3c96c279fc00b54a7756fe29d11169684949bb322d44",
+    "research/daniel/reviews/fidelity/ch07a.json": "906789a934d9d34b28b33cfcf6b54ff137f0b8e434232980d290998809565f65",
+    "research/daniel/reviews/fidelity/ch07b.json": "17386309e4d2fffd2463f650d817b0dc6a17bb04fc88dbcce45ab3bffc927390",
+    "research/daniel/reviews/fidelity/ch08.json": "a72a388d3949861b258e8d23115047b41da908eba0156cc4341068ca843ae34d",
+    "research/daniel/reviews/fidelity/ch09.json": "f3f2b80f758f0d95c400e3090367503a32c298bc853c00206f0fdca2753d2f61",
+    "research/daniel/reviews/fidelity/ch10.json": "a3fddfd0263fcf656af0dab3870d9af856053a77e977b3742821dd62b79e3076",
+    "research/daniel/reviews/fidelity/ch11a.json": "487c302c4f6c61e409be603a79cc55bafa7abaf6ff6c75f0528991c025dbfca5",
+    "research/daniel/reviews/fidelity/ch11b.json": "f898213b24a0d03413c7661e4eb52861852b84a0d9094187bb978b8bc614bd3a",
+    "research/daniel/reviews/fidelity/ch12.json": "f8883a622c2c41f4f2add5dae781b167b9b8696f08559498f2da3ee60940c6c7",
+    "research/daniel/es/ch01.json": "e7d4652d848e0562af1edf78bb1965cc790ed9f85062c80d408ebd9745ef8bf4",
+    "research/daniel/es/ch02.json": "87b96aa192514e63188bee2e6ae24da158b907cd6aced8bccefd25dc080da6c3",
+    "research/daniel/es/ch03.json": "4419245299ab27662cba1d08a8ca21b90b3e9f4b064b2e85813d3cd3df2d6e98",
+    "research/daniel/es/ch04.json": "22e5125c940b2146d4a68d9e93b306104c87dd1ffdcb320246eb45c819611129",
+    "research/daniel/es/ch05.json": "83b2c2689e68f2f6fcd0b18122884d63c0d42e92fe2763a549ae30687dbb6857",
+    "research/daniel/es/ch06.json": "c802044d6e69363f81b00b4368ea16889d72f9c60e46d752a51030678f901d85",
+    "research/daniel/es/ch07.json": "1fb3937d3c133fc5f8a1d27258a049e2846c6a40387e2d1126947496ad647481",
+    "research/daniel/es/ch08.json": "915af82a6c9ece29a9baac8ff4f9c8ea3c672310a1bd6fda32a236258d18ae4b",
+    "research/daniel/es/ch09.json": "56345f16de7e8e42b215086089e60a1d358a967c3478608321f4e9e9bbed826e",
+    "research/daniel/es/ch10.json": "a4e3ead91c0c1b3448b11a0aac8afaa5ce51d2ce131b682bece13327b734c0b7",
+    "research/daniel/es/ch11.json": "6460a05b6b752df34a64596f992012f88430d78cb61a2905a358edfcd09244b8",
+    "research/daniel/es/ch12.json": "86569f522b07e18a9e504bcc3ece5874820e7e71585ba635f1f47374b46e65e3",
+    "research/daniel/en/ch01.json": "14acdf9d617d3a8b06476b5fc921efc8db87fda9c65e9aab86cf3134eddbd327",
+    "research/daniel/en/ch02.json": "dbe625c3f0e49532db55a1610bfe9d98805e201d13db09d97302da729239643a",
+    "research/daniel/en/ch03.json": "9fa995845ed3ae79e43a83969ee034b0d0170dbb40f4f20c399c627d5f21b704",
+    "research/daniel/en/ch04.json": "ecabddc2048bea453cff5012258c83db65eec5d5daa9bd4ad4c5a12ac1db7d6e",
+    "research/daniel/en/ch05.json": "11336dce9cfad227b39b0b2e761498f7074b54c7c3605869bc1da68b00a02e73",
+    "research/daniel/en/ch06.json": "969cfdbdf666511ced0f4720130f7d576d556e129f4d4dd632037dc0251b2cc7",
+    "research/daniel/en/ch07.json": "145dff8f13b1f150c2002a9dda112c25ea214fb3133ef357d64c37ce3be082c0",
+    "research/daniel/en/ch08.json": "c8a0f3ad89b4312913105aac811e75a08d6c6eb6e423ec392d865729b0756562",
+    "research/daniel/en/ch09.json": "489c132730ed60b7c9e38932a2faf5273cb76c16b3c5be3236efe524c0d8167f",
+    "research/daniel/en/ch10.json": "ed3898f3027ed308d5ad3ab1dd9ba95c37b6b5257768ae71cb5357edf6742f2f",
+    "research/daniel/en/ch11.json": "a3131a04fc4f1f07384cdb5c87a6f55faa9809581a99b6040f5d7d2c0cfd22d8",
+    "research/daniel/en/ch12.json": "d9c2c945c0b8a3be38e2499cca9ec97d771b9c413b1f9fc72ca8a11586ce4087",
+    "research/daniel/reviews/fidelity/cross-review-root.json": "31cb0407176bc372c9b1ab114453a078045343936222e8ec2e2193d2a02264a4"
+  },
+  "limitations": [
+    "These are AI-assisted chapter-sized reviews, not independent specialist certification.",
+    "Source morphology uncertainties and written/marginal differences remain documented.",
+    "Supplied-word spans are editorial decisions; inflectional auxiliaries are not automatically additions.",
+    "Original gender colors are retained independently of natural target-language grammatical gender."
+  ]
+}

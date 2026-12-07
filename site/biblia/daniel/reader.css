@@ -26,3 +26,9 @@
 @media(max-width:1050px){.bottom-nav{margin-right:298px}.book-tools{gap:10px}#search-form{margin-left:0}.chapter-nav{gap:6px}#lexicon-list{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:760px){.book-tools{align-items:flex-start;gap:12px}.chapter-nav{width:100%;justify-content:space-between}#search-form{flex:1;min-width:0}#search{width:100%;min-width:80px}.book-tools input,.book-tools button{padding:7px 9px;font-size:11px}.bottom-nav{margin-right:0}.search-list,#lexicon-list{grid-template-columns:1fr}.poetry-line{margin-left:.5em}.poetry-line.indent-2{margin-left:1em}}
 @media print{.site-header,.book-tools,.design-bar,.reading-toolbar,.inspector,.bottom-nav,.below-reading,footer,.reading-bottom,.skip{display:none!important}body,main,.reading-card{background:white!important;color:black!important;margin:0!important;padding:0!important;border:0!important;box-shadow:none!important}.workspace{display:block}.passage{padding:1cm;font-size:12pt}.intro{padding:1cm 1cm 0}.word{break-inside:avoid}}
+
+.language-nav{display:flex;align-items:center;gap:24px;flex-wrap:wrap}
+.language-nav #language-switch{border-bottom:1px solid currentColor;padding-bottom:2px}
+@media(max-width:600px){.language-nav{gap:12px}}
+
+.translation .supplied{font-style:italic}

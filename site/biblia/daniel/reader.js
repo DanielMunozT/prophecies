@@ -1,16 +1,18 @@
 'use strict';
 (async () => {
+  const language = document.documentElement.lang === 'en' ? 'en' : 'es';
+  const t = text => language === 'en' ? (window.danielEnglishUI[text] ?? text) : text;
   const $ = selector => document.querySelector(selector);
   const passage = $('#passage');
   let data;
   try {
-    const response = await fetch('data.json');
+    const response = await fetch(language === 'en' ? 'data-en.json' : 'data.json', {cache: 'no-cache'});
     if (!response.ok) throw new Error('HTTP ' + response.status);
     data = await response.json();
   } catch {
     passage.replaceChildren();
     const p = document.createElement('p');
-    p.textContent = 'No se pudo cargar Daniel. Recarga la página o usa el enlace al texto completo al pie.';
+    p.textContent = t('No se pudo cargar Daniel. Recarga la página o usa el enlace al texto completo al pie.');
     passage.append(p);
     return;
   }
@@ -22,7 +24,7 @@
   };
   const normalize = text => String(text).normalize('NFD').replace(/[\u0300-\u036f\u0591-\u05c7]/g, '').toLowerCase().trim();
   const refLabel = ref => 'Daniel ' + ref.split('.').slice(1).join(':');
-  const langLabel = language => language === 'A' ? 'Arameo' : 'Hebreo';
+  const langLabel = language => language === 'A' ? t('Arameo') : t('Hebreo');
   const verses = new Map(data.verses.map(v => [v.ref, v]));
   const groups = new Map(data.verses.flatMap(v => v.groups.map(g => [g.id, g])));
   const wordGroups = new Map();
@@ -31,9 +33,9 @@
     wordGroups.get(id).push(g);
   })));
   const descriptions = {
-    lectura: 'Texto continuo. La pronunciación puede acompañar la lectura entre líneas.',
-    interlineal: 'Texto y transliteración, con espacio para leer los dos.',
-    subrayado: 'Tinta oscura y subrayados de color para la gramática del original.'
+    lectura: t('Texto continuo. La pronunciación puede acompañar la lectura entre líneas.'),
+    interlineal: t('Texto y transliteración, con espacio para leer los dos.'),
+    subrayado: t('Tinta oscura y subrayados de color para la gramática del original.')
   };
   const params = new URLSearchParams(location.search);
   const state = {
@@ -62,6 +64,9 @@
     if (state.selected) url.searchParams.set('word', state.selected);
     if (state.selected && state.lemma) url.searchParams.set('lemma', state.lemma);
     history.replaceState(null, '', url);
+    const other = new URL(language === 'en' ? './' : 'en.html', location.href);
+    other.search = url.search;
+    $('#language-switch').href = other.href;
   }
   function applyAppearance() {
     document.body.classList.remove('design-lectura', 'design-interlineal', 'design-subrayado');
@@ -72,24 +77,34 @@
     $('#pronunciation').checked = state.pronunciation;
     $('#gender').checked = state.color;
     $('#font-size').setAttribute('aria-pressed', String(state.large));
-    $('#font-size').setAttribute('aria-label', state.large ? 'Restaurar tamaño del texto' : 'Aumentar tamaño del texto');
+    $('#font-size').setAttribute('aria-label', state.large ? t('Restaurar tamaño del texto') : t('Aumentar tamaño del texto'));
     document.querySelectorAll('[data-design]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.design === state.design)));
     $('#design-description').textContent = descriptions[state.design];
     syncUrl();
+  }
+  function appendTranslation(translation, g, color = true) {
+    g.segments.forEach(s => {
+      const part = el(s.supplied ? 'em' : 'span', color && s.gender === 'm' ? 'masculine' : color && s.gender === 'f' ? 'feminine' : '', s.text);
+      if (s.supplied) {
+        part.classList.add('supplied');
+        part.title = t('Palabras proporcionadas por la traducción.');
+      }
+      translation.append(part);
+    });
   }
   function appendGroup(container, g) {
     if (!g.text.trim()) return;
     const button = el('button', 'word');
     button.id = 'group-' + g.id;
     button.dataset.group = g.id;
-    button.setAttribute('aria-label', g.text + ' — ver original y coincidencias');
+    button.setAttribute('aria-label', g.text + t(' — ver original y coincidencias'));
     button.setAttribute('aria-controls', 'word-details');
     button.setAttribute('aria-pressed', 'false');
     const translation = el('span', 'translation');
-    g.segments.forEach(s => translation.append(el('span', s.gender === 'm' ? 'masculine' : s.gender === 'f' ? 'feminine' : '', s.text)));
+    appendTranslation(translation, g);
     const pron = el('span', 'pron', g.pron);
     pron.setAttribute('aria-hidden', 'true');
-    if (g.pronShared) pron.title = 'Una misma palabra original puede corresponder a varios grupos españoles. Su transliteración aparece una sola vez.';
+    if (g.pronShared) pron.title = t('Una misma palabra original puede corresponder a varios grupos españoles. Su transliteración aparece una sola vez.');
     button.append(translation, pron);
     button.addEventListener('click', () => {
       const first = g.sourceIds.find(id => data.words[id].lexemeKeys.length) || g.sourceIds[0];
@@ -105,8 +120,8 @@
     $('#chapter').value = state.chapter;
     $('#chapter-label').textContent = String(state.chapter).padStart(2, '0');
     $('#page-title').textContent = 'Daniel ' + state.chapter;
-    document.title = 'Daniel ' + state.chapter + ' · Biblia de estudio';
-    $('#chapter-progress').textContent = chapterVerses.length + ' versículos · ' + state.chapter + ' / 12 capítulos';
+    document.title = 'Daniel ' + state.chapter + t(' · Biblia de estudio');
+    $('#chapter-progress').textContent = chapterVerses.length + t(' versículos · ') + state.chapter + t(' / 12 capítulos');
     $('#verse-select').replaceChildren(...chapterVerses.map(v => {
       const option = el('option', '', String(v.number)); option.value = v.number; return option;
     }));
@@ -117,7 +132,7 @@
     chapterVerses.forEach(v => {
       const verse = el('span', 'verse');
       verse.id = 'verse-' + v.number;
-      verse.setAttribute('aria-label', 'Versículo ' + v.number);
+      verse.setAttribute('aria-label', t('Versículo ') + v.number);
       const number = el('a', 'verse-number', String(v.number));
       number.href = '?chapter=' + state.chapter + '&verse=' + v.number;
       number.addEventListener('click', event => {event.preventDefault(); navigate(v.ref);});
@@ -166,7 +181,7 @@
   function showUnaligned(g) {
     clearSelection();
     const heading = el('h2', '', g.text); heading.id = 'inspector-heading';
-    $('#word-details').replaceChildren(heading, el('p', 'detail-note', 'Palabras auxiliares de la traducción sin una equivalencia léxica independiente en el original.'));
+    $('#word-details').replaceChildren(heading, el('p', 'detail-note', t('Palabras auxiliares de la traducción sin una equivalencia léxica independiente en el original.')));
   }
   function selectWord(id, groupId = null, scroll = true, lemmaKey = null) {
     const word = data.words[id];
@@ -188,10 +203,10 @@
     });
     const panel = $('#word-details'); panel.replaceChildren();
     panel.append(el('p', 'source-ref', refLabel(word.ref) + (word.sourceRef !== word.ref ? ' · MT ' + word.sourceRef.split('.').slice(1).join(':') : '')));
-    const heading = el('h2', '', group?.text || entry?.preferredEs || word.surface); heading.id = 'inspector-heading';
+    const heading = el('h2', '', group?.text || entry?.preferredLabel || word.surface); heading.id = 'inspector-heading';
     panel.append(heading);
     if (group && group.sourceIds.length > 1) {
-      panel.append(el('p', 'detail-note', 'Esta frase reúne varias palabras. Selecciona una:'));
+      panel.append(el('p', 'detail-note', t('Esta frase reúne varias palabras. Selecciona una:')));
       const chooser = el('div', 'source-choices');
       group.sourceIds.forEach(wid => {
         const b = el('button', '', data.words[wid].surface); b.lang = data.words[wid].language === 'A' ? 'arc' : 'he'; b.dir = 'rtl';
@@ -202,9 +217,9 @@
     const original = el('p', 'original', word.surface); original.dir = 'rtl'; original.lang = word.language === 'A' ? 'arc' : 'he';
     panel.append(original, el('p', 'phonetic', word.pron));
     const meta = el('dl', 'word-meta');
-    const info = [['Idioma', langLabel(word.language)], ['Strong', entry?.strong || 'Partícula / afijo'], ['Etiqueta fija', entry?.displayLabel || 'Sin lema numérico independiente']];
-    if (entry?.headword) info.push(['Diccionario', entry.headword]);
-    if (entry) info.push(['Identidad', state.lemma]);
+    const info = [[t('Idioma'), langLabel(word.language)], ['Strong', entry?.strong || t('Partícula / afijo')], [t('Etiqueta fija'), entry?.displayLabel || t('Sin lema numérico independiente')]];
+    if (entry?.headword) info.push([t('Diccionario'), entry.headword]);
+    if (entry) info.push([t('Identidad'), state.lemma]);
     info.forEach(([label, value]) => meta.append(el('dt', '', label), el('dd', '', value)));
     panel.append(meta);
     if (word.lexemeKeys.length > 1) {
@@ -218,14 +233,14 @@
     if (group?.note) panel.append(el('p', 'detail-note', group.note));
     if (word.notes?.length) panel.append(el('p', 'detail-note', word.notes.join(' ')));
     const fullOriginal = el('details', 'editorial-notes');
-    fullOriginal.append(el('summary', '', 'Versículo en el orden original'));
+    fullOriginal.append(el('summary', '', t('Versículo en el orden original')));
     const sourceWords = verses.get(word.ref).wordIds.map(id => data.words[id]);
     const sourceText = el('p', 'hebrew-context', sourceWords.map(w => w.surface).join(' ')); sourceText.dir = 'rtl';
     fullOriginal.append(sourceText, el('p', 'phonetic original-pronunciation', sourceWords.map(w => w.pron).join(' ')));
     panel.append(fullOriginal);
     if (entry) renderOccurrences(panel, entry, state.lemma);
     else {
-      panel.append(el('p', 'detail-note', 'Esta forma no tiene un lema Strong independiente. Se buscan las palabras del mismo idioma con la misma combinación de partículas de la fuente; no se presenta esa combinación como una entrada de diccionario.'));
+      panel.append(el('p', 'detail-note', t('Esta forma no tiene un lema Strong independiente. Se buscan las palabras del mismo idioma con la misma combinación de partículas de la fuente; no se presenta esa combinación como una entrada de diccionario.')));
       const particleIds = Object.keys(data.words).filter(wid => {
         const candidate = data.words[wid];
         return candidate.language === word.language && candidate.lemma === word.lemma && !candidate.lexemeKeys.length;
@@ -234,12 +249,12 @@
     }
     const verseNotes = verses.get(word.ref)?.notes || [];
     if (verseNotes.length) {
-      const details = el('details', 'editorial-notes'); details.append(el('summary', '', 'Notas de traducción del versículo'));
+      const details = el('details', 'editorial-notes'); details.append(el('summary', '', t('Notas de traducción del versículo')));
       verseNotes.forEach(note => details.append(el('p', 'detail-note', typeof note === 'string' ? note : JSON.stringify(note)))); panel.append(details);
     }
     const originalNotes = verses.get(word.ref)?.textualNotes || [];
     if (originalNotes.length) {
-      const details = el('details', 'editorial-notes'); details.append(el('summary', '', 'Lecturas y notas de la fuente'));
+      const details = el('details', 'editorial-notes'); details.append(el('summary', '', t('Lecturas y notas de la fuente')));
       originalNotes.forEach(note => details.append(el('p', 'detail-note', note))); panel.append(details);
     }
     $('.inspector').scrollTop = 0;
@@ -250,25 +265,26 @@
     const ids = entry.wordIds;
     const refs = [...new Set(ids.map(id => data.words[id].ref))];
     const header = el('div', 'occurrence-header');
-    header.append(el('h3', '', key ? 'Mismo lema en Daniel' : 'Misma combinación en Daniel'), el('span', 'count', ids.length + (ids.length === 1 ? ' aparición' : ' apariciones'))); panel.append(header);
-    panel.append(el('p', 'detail-note', langLabel(key ? key[0] : particleWord.language) + ' · Las lecturas marginales no se suman al recuento.'));
+    header.append(el('h3', '', key ? t('Mismo lema en Daniel') : t('Misma combinación en Daniel')), el('span', 'count', ids.length + (ids.length === 1 ? t(' aparición') : t(' apariciones')))); panel.append(header);
+    panel.append(el('p', 'detail-note', langLabel(key ? key[0] : particleWord.language) + t(' · Las lecturas marginales no se suman al recuento.')));
     const renderings = new Set();
     ids.forEach(id => (wordGroups.get(id) || []).forEach(g => {if (g.text.trim()) renderings.add(g.text.replace(/[.,;:!?¡¿«»“”]/g, '').trim().toLowerCase());}));
-    const wording = el('details', 'editorial-notes'); wording.append(el('summary', '', key ? 'Redacciones españolas de este lema' : 'Redacciones españolas de esta combinación'));
+    const wording = el('details', 'editorial-notes'); wording.append(el('summary', '', key ? t('Redacciones españolas de este lema') : t('Redacciones españolas de esta combinación')));
     wording.append(el('p', 'detail-note', Array.from(renderings).join(' · '))); panel.append(wording);
     const list = el('div', 'occurrences');
     refs.forEach(ref => {
       const v = verses.get(ref); if (!v) return;
       const hits = ids.filter(id => data.words[id].ref === ref);
       const item = el('details', 'occurrence');
-      item.append(el('summary', '', refLabel(ref) + (hits.length > 1 ? ' · ' + hits.length + ' veces' : '')));
+      item.append(el('summary', '', refLabel(ref) + (hits.length > 1 ? ' · ' + hits.length + t(' veces') : '')));
       const context = el('p', 'selected-context');
       v.groups.forEach(g => {
         if (!g.text) return;
         const match = g.sourceIds.some(id => ids.includes(id));
-        context.append(el(match ? 'mark' : 'span', '', g.text), document.createTextNode(' '));
+        const text = el(match ? 'mark' : 'span'); appendTranslation(text, g, false);
+        context.append(text, document.createTextNode(' '));
       }); item.append(context);
-      const jump = el('button', 'jump', 'Leer este pasaje');
+      const jump = el('button', 'jump', t('Leer este pasaje'));
       jump.addEventListener('click', () => navigate(ref, hits[0], key)); item.append(jump); list.append(item);
     }); panel.append(list);
   }
@@ -276,23 +292,26 @@
     const query = $('#search').value.trim();
     const panel = $('#search-results'); panel.hidden = false; panel.replaceChildren();
     const heading = el('div', 'results-heading');
-    heading.append(el('h2', '', 'Buscar en Daniel'));
-    const close = el('button', '', '×'); close.setAttribute('aria-label', 'Cerrar resultados'); close.addEventListener('click', () => panel.hidden = true); heading.append(close); panel.append(heading);
-    if (!query) {panel.append(el('p', '', 'Escribe una palabra, un número Strong o una referencia, por ejemplo 8:4.')); return;}
+    heading.append(el('h2', '', t('Buscar en Daniel')));
+    const close = el('button', '', '×'); close.setAttribute('aria-label', t('Cerrar resultados')); close.addEventListener('click', () => panel.hidden = true); heading.append(close); panel.append(heading);
+    if (!query) {panel.append(el('p', '', t('Escribe una palabra, un número Strong o una referencia, por ejemplo 8:4.'))); return;}
     const reference = query.match(/^(?:dan(?:iel)?\s*)?(\d{1,2})\s*[:.,]\s*(\d{1,2})$/i);
     if (reference && verses.has('Dan.' + Number(reference[1]) + '.' + Number(reference[2]))) {
       panel.hidden = true; navigate('Dan.' + Number(reference[1]) + '.' + Number(reference[2])); return;
     }
     const needle = normalize(query);
-    const matchingKeys = new Set(Object.entries(data.lexicon).filter(([key, e]) => normalize(e.preferredEs).includes(needle) || normalize(e.displayLabel).includes(needle) || normalize(e.headword || '').includes(needle) || (e.strong || '').toLowerCase() === needle || key.toLowerCase() === needle).map(([key]) => key));
+    const matchingKeys = new Set(Object.entries(data.lexicon).filter(([key, e]) => normalize(e.preferredLabel).includes(needle) || normalize(e.displayLabel).includes(needle) || normalize(e.headword || '').includes(needle) || (e.strong || '').toLowerCase() === needle || key.toLowerCase() === needle).map(([key]) => key));
     const results = data.verses.filter(v => normalize(v.groups.map(g => g.text).join(' ')).includes(needle) || v.groups.some(g => g.sourceIds.some(id => data.words[id].lexemeKeys.some(key => matchingKeys.has(key)))));
-    panel.append(el('p', 'result-count', results.length + ' versículos · texto español y etiquetas de vocabulario'));
+    panel.append(el('p', 'result-count', results.length + t(' versículos · texto español y etiquetas de vocabulario')));
     let count = 0;
     const list = el('div', 'search-list'); panel.append(list);
-    const more = el('button', 'more', 'Mostrar más');
+    const more = el('button', 'more', t('Mostrar más'));
     function batch() {
       results.slice(count, count + 30).forEach(v => {
-        const b = el('button', 'search-result'); b.append(el('strong', '', refLabel(v.ref)), el('span', '', v.groups.map(g => g.text).join(' ')));
+        const b = el('button', 'search-result');
+        const excerpt = el('span');
+        v.groups.forEach(g => {appendTranslation(excerpt, g, false); excerpt.append(document.createTextNode(' '));});
+        b.append(el('strong', '', refLabel(v.ref)), excerpt);
         b.addEventListener('click', () => {panel.hidden = true; navigate(v.ref);}); list.append(b);
       }); count += 30; more.hidden = count >= results.length;
     }
@@ -301,11 +320,11 @@
   let vocabularyLimit = 70;
   function renderVocabulary() {
     const needle = normalize($('#lexicon-search').value);
-    const entries = Object.entries(data.lexicon).filter(([key, e]) => !needle || normalize([key, e.preferredEs, e.displayLabel, e.headword, e.strong].join(' ')).includes(needle)).sort((a,b) => a[1].preferredEs.localeCompare(b[1].preferredEs, 'es'));
-    $('#lexicon-count').textContent = entries.length + ' lemas · ' + Object.keys(data.lexicon).length + ' en todo Daniel';
+    const entries = Object.entries(data.lexicon).filter(([key, e]) => !needle || normalize([key, e.preferredLabel, e.displayLabel, e.headword, e.strong].join(' ')).includes(needle)).sort((a,b) => a[1].preferredLabel.localeCompare(b[1].preferredLabel, language));
+    $('#lexicon-count').textContent = entries.length + t(' lemas · ') + Object.keys(data.lexicon).length + t(' en todo Daniel');
     $('#lexicon-list').replaceChildren(...entries.slice(0, vocabularyLimit).map(([key, e]) => {
       const b = el('button', 'lexicon-entry');
-      b.append(el('strong', '', e.displayLabel), el('span', '', langLabel(key[0]) + ' · ' + e.strong + ' · ' + e.wordIds.length + ' apariciones'));
+      b.append(el('strong', '', e.displayLabel), el('span', '', langLabel(key[0]) + ' · ' + e.strong + ' · ' + e.wordIds.length + t(' apariciones')));
       b.addEventListener('click', () => {$('#lexicon-section').hidden = true; $('#lexicon-toggle').setAttribute('aria-expanded', 'false'); navigate(data.words[e.wordIds[0]].ref, e.wordIds[0], key);}); return b;
     }));
     $('#lexicon-more').hidden = entries.length <= vocabularyLimit;
@@ -328,8 +347,8 @@
   $('#lexicon-search').addEventListener('input', () => {vocabularyLimit = 70; renderVocabulary();});
   $('#lexicon-more').addEventListener('click', () => {vocabularyLimit += 70; renderVocabulary();});
   $('#copy-link').addEventListener('click', async () => {
-    try {await navigator.clipboard.writeText(location.href); $('#copy-status').textContent = 'Enlace copiado';}
-    catch {$('#copy-status').textContent = 'La dirección del navegador ya contiene tus ajustes; puedes copiarla.';}
+    try {await navigator.clipboard.writeText(location.href); $('#copy-status').textContent = t('Enlace copiado');}
+    catch {$('#copy-status').textContent = t('La dirección del navegador ya contiene tus ajustes; puedes copiarla.');}
   });
   renderChapter(); applyAppearance();
   if (state.selected) selectWord(state.selected, null, false, state.lemma);

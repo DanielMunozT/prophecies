@@ -30,3 +30,4 @@ format:
     lang: es
     smooth-scroll: true
     include-before-body: language-header.html
+    include-in-header: theme-header.html

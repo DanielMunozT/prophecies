@@ -13,4 +13,4 @@
 [data-poetry-font="hand"]{--poetry-font:PoetryHand,cursive}
 .poetry-font-controls{display:flex;align-items:center;flex-wrap:wrap;gap:10px 18px;margin:-8px 0 24px;font-size:12px;color:var(--muted)}
 .poetry-font-controls label{display:flex;align-items:center;gap:9px}
-.poetry-font-controls select{font:inherit;color:var(--green);border:1px solid #ced5c7;background:var(--paper);border-radius:4px;padding:7px 9px;max-width:240px}
+.poetry-font-controls select{font:inherit;color:var(--green);border:1px solid var(--control-border);background:var(--paper);border-radius:4px;padding:7px 9px;max-width:240px}

@@ -1,0 +1,87 @@
+/* Shared palette for readers, studies, and navigation. Text is checked on
+   normal, highlighted, hovered, and selected surfaces in both themes. */
+:root, :root[data-theme="light"] {
+  color-scheme: light;
+  --ink:#222d2a; --muted:#526259; --accent:#2d624c; --green:var(--accent);
+  --bg:#f3f1eb; --paper:#fffdf8; --surface:#e9ede4;
+  --line:#cbd3c8; --control-border:#6b7b70;
+  --hover:#e5eadf; --related:#e5eadf; --selected:#e8dfbd; --mark:#f3e5b4;
+  --male:#235e9b; --female:#a23566; --focus:#1c6284; --warning:#756021;
+}
+@media screen {
+  :root[data-theme="dark"] {
+    color-scheme: dark;
+    --ink:#e6ece8; --muted:#b1c1b6; --accent:#add6b7;
+    --bg:#101714; --paper:#17221c; --surface:#202e25;
+    --line:#405447; --control-border:#7c9383;
+    --hover:#283b2f; --related:#253d30; --selected:#3b4226; --mark:#4b431e;
+    --male:#8fc5ff; --female:#f4a8c7; --focus:#91cfff; --warning:#e0c470;
+  }
+}
+/* Bootstrap/Quarto consume these too; print always uses the light palette. */
+:root {
+  --bs-body-bg:var(--bg); --bs-body-color:var(--ink);
+  --bs-secondary-color:var(--muted); --bs-secondary-bg:var(--surface);
+  --bs-tertiary-bg:var(--paper); --bs-border-color:var(--line);
+  --bs-link-color:var(--accent); --bs-link-hover-color:var(--accent);
+}
+body { color:var(--ink); background:var(--bg); }
+.appearance-pickers { display:flex; flex-wrap:wrap; align-items:center; gap:12px 20px; }
+.theme-picker { display:inline-flex; align-items:center; gap:.6rem; font:500 13px/1.4 system-ui,sans-serif; white-space:nowrap; color:var(--ink); }
+.theme-picker select, .language-picker select { font:inherit; color:var(--ink); background:var(--paper); border:1px solid var(--control-border); border-radius:6px; padding:.45rem 1.8rem .45rem .65rem; min-height:36px; cursor:pointer; }
+.language-picker { color:var(--ink); }
+input, select, textarea { color:var(--ink); background-color:var(--paper); }
+input::placeholder, textarea::placeholder { color:var(--muted); opacity:1; }
+button, input, select, textarea { accent-color:var(--accent); }
+:is(a,button,input,select,textarea,summary):focus-visible { outline:3px solid var(--focus); outline-offset:3px; }
+.results-panel input { border-color:var(--control-border); }
+.search-result,.lexicon-entry,.more,#lexicon-more { border-color:var(--control-border); }
+.load-error { color:var(--ink); }
+::selection { background:var(--selected); color:var(--ink); }
+/* Quarto's generated light-theme rules contain fixed colors. */
+.quarto-container, #quarto-sidebar, #quarto-margin-sidebar, .sidebar, .quarto-secondary-nav,
+.nav-footer, .book-language-header { background:var(--bg); color:var(--ink); }
+.quarto-title, .quarto-title .title, .quarto-title .subtitle, .quarto-title-meta,
+.quarto-title-meta-heading, .quarto-title-meta-contents, .sidebar-title,
+.sidebar-navigation .sidebar-item, .sidebar-navigation .sidebar-link,
+.sidebar nav[role=doc-toc] ul>li>a, .nav-page a, .nav-footer { color:var(--ink); }
+.sidebar-navigation .sidebar-item .sidebar-link.active,
+.sidebar nav[role=doc-toc] ul>li>a.active { color:var(--accent); border-color:var(--accent); }
+#quarto-content a, .nav-footer a { color:var(--accent); }
+.sidebar-item-toggle, .quarto-other-links, .quarto-title-meta-heading,
+.sidebar-tools a, .quarto-category { color:var(--muted); }
+.sidebar-search input, .aa-Input { color:var(--ink); background:var(--paper); }
+.aa-Form { background:var(--paper); border-color:var(--control-border); }
+.aa-InputWrapperPrefix, .aa-InputWrapperSuffix, .aa-Label, .aa-SubmitIcon { color:var(--muted); }
+.aa-Panel,.aa-DetachedContainer,.aa-DetachedFormContainer { color:var(--ink); background:var(--paper); }
+.aa-Item[aria-selected=true], .aa-Item:hover { background:var(--selected); }
+.search-result-doc,.search-result-section,.search-result-text { color:var(--ink); }
+.aa-Panel mark { color:var(--ink); background:var(--mark); }
+.quarto-listing-category, .quarto-listing-category-title { color:var(--muted); }
+@media(max-width:600px) {
+  .appearance-pickers { gap:10px; }
+  .theme-picker { font-size:12px; gap:.4rem; }
+  .book-language-header { flex-wrap:wrap; }
+}
+@media print {
+  .appearance-pickers,.poetry-font-controls { display:none!important; }
+  .word.selected,.word.related:not(.selected),.word:hover { background:transparent; }
+}
+/* Override generated Quarto selectors with higher specificity. Avoid color
+   interpolation during a theme switch, which briefly reduces contrast. */
+html[data-theme] .nav-link { transition:none; }
+html[data-theme] #TOC .nav-link, html[data-theme] #TOC .nav-link.active,
+html[data-theme] a.visually-hidden-focusable { color:var(--accent)!important; }
+html[data-theme] #TOC .nav-link.active { border-color:var(--accent)!important; }
+html[data-theme] .aa-Form, html[data-theme] .aa-DetachedContainer,
+html[data-theme] .aa-Panel, html[data-theme] .aa-DetachedFormContainer { background:var(--paper)!important; color:var(--ink)!important; border-color:var(--control-border)!important; }
+html[data-theme] .aa-Input, html[data-theme] .aa-InputWrapperPrefix,
+html[data-theme] .aa-InputWrapperSuffix, html[data-theme] .aa-SubmitIcon,
+html[data-theme] .aa-ClearIcon { color:var(--ink)!important; }
+html[data-theme] .quarto-title-meta-heading { opacity:1!important; }
+html[data-theme] .search-result-header { color:var(--ink)!important; background:var(--surface)!important; }
+html[data-theme] .aa-Item .search-item { color:var(--ink)!important; background:var(--paper)!important; }
+html[data-theme] .aa-Item .search-item :is(.search-result-title-container,.search-result-text-container,.search-result-section,.search-result-text,.search-result-title) { color:var(--ink)!important; background:transparent!important; }
+html[data-theme] .aa-Item[aria-selected=true] .search-item,
+html[data-theme] .aa-Item:hover .search-item { background:var(--selected)!important; }
+html[data-theme] .aa-Item .search-item .search-match { color:var(--ink)!important; background:var(--mark)!important; }

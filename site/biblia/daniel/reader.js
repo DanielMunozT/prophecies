@@ -82,6 +82,7 @@
   function appendTranslation(translation, g, color = true) {
     g.segments.forEach(s => {
       const part = el(s.supplied ? 'em' : 'span', color && s.gender === 'm' ? 'masculine' : color && s.gender === 'f' ? 'feminine' : '', s.text);
+      if (s.poetry) part.classList.add('poetry-text');
       if (s.supplied) {
         part.classList.add('supplied');
         part.title = t('Palabras proporcionadas por la traducción.');
@@ -133,23 +134,14 @@
       const number = el('a', 'verse-number', String(v.number));
       number.href = '?chapter=' + state.chapter + '&verse=' + v.number;
       number.addEventListener('click', event => {event.preventDefault(); navigate(v.ref);});
-      let target = verse;
       let numberPlaced = false;
-      let previousPoetry = null;
       v.groups.forEach((g, index) => {
-        const isPoetry = g.poetry !== null && g.poetry !== undefined;
-        if (g.paragraph && index > 0 && !isPoetry) {
-          target = verse;
+        // q-levels are source lineation, not extra breaks in this reading view.
+        if (g.paragraph && index > 0 && g.sourcePoetry == null && g.poetry == null) {
           verse.append(el('span', 'paragraph-break'));
         }
-        if (isPoetry && (g.paragraph || index === 0 || previousPoetry !== g.poetry)) {
-          target = el('span', 'poetry-line indent-' + g.poetry);
-          verse.append(target);
-        }
-        if (!isPoetry && previousPoetry !== null) target = verse;
-        if (!numberPlaced && g.text.trim()) {target.append(number); numberPlaced = true;}
-        appendGroup(target, g);
-        previousPoetry = g.poetry;
+        if (!numberPlaced && g.text.trim()) {verse.append(number); numberPlaced = true;}
+        appendGroup(verse, g);
       });
       passage.append(verse, document.createTextNode(' '));
     });

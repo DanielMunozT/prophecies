@@ -7846,7 +7846,9 @@
     "research/daniel/reviews/gender-coverage.json": "e20945ba5ba42292deb70384dc445b3e1cefde3871954f5e18361ae7c59b274a",
     "research/daniel/reviews/lexical-gender-a.json": "1fbf286f08e30576f496c17ebf1864e581ebc87acc7baf40ba88eb82fd4ed3c9",
     "research/daniel/reviews/lexical-gender-b.json": "15998c0cbc07406ee21ce0792ee06e60c058b55c3089a152b4d3e9f53f8ad06b",
-    "research/daniel/lexical-gender-review.json": "401c23b0e2871e2f5c14e4ff9646bd772ecfd1221132b30733d9a5b0264ed5d5"
+    "research/daniel/lexical-gender-review.json": "401c23b0e2871e2f5c14e4ff9646bd772ecfd1221132b30733d9a5b0264ed5d5",
+    "research/daniel/reviews/poetry-review.json": "d2c43c35c7515f93883b797256ab0297c97fd4376e83218da54ee98fa7ca24d5",
+    "research/daniel/poetry-review.json": "94d2281a71bc32f7fd92ba490786046168c80bf7a43486e776785eaa1b4e03ce"
   },
   "limitations": [
     "These are AI-assisted chapter-sized reviews, not independent specialist certification.",

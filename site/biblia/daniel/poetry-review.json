@@ -1,0 +1,286 @@
+{
+  "schemaVersion": 1,
+  "status": "AI-assisted editorial literary review",
+  "book": "daniel",
+  "policy": "Sans-serif marks supported poems, poetic oracles, hymns and liturgical acclamations. It is an editorial literary classification, not a grammatical feature or a claim about ancient manuscript typography. Narration is excluded where separable; insufficiently supported candidates remain ordinary type. Original wording, morphology and gender colors are unchanged.",
+  "reviewedChapters": 12,
+  "acceptedSpans": [
+    {
+      "ref": "Dan.2.20–Dan.2.23",
+      "startWordId": "27emQ",
+      "endWordId": "27QUP",
+      "reason": "Inset thanksgiving hymn.",
+      "boundaryRationale": "Begins with may/be, after Answered Daniel and said; excludes first three source words.",
+      "sources": [
+        {
+          "title": "unfoldingWord Literal Text, pinned Daniel USFM",
+          "url": "https://git.door43.org/unfoldingWord/en_ult/src/commit/5503040bd9f6ae034112f35992bc4f0f3fb99fc0/27-DAN.usfm",
+          "evidence": "Directly inspected q1/q2 paragraph markers and matched existing generated groups. Six blocks: 2:20b–23;4:3;4:34b–35;6:26b–27;7:9b–10;7:13b–14. These markers are editorial layout, not Masoretic grammatical data."
+        },
+        {
+          "title": "Daud Soesilo, Translating the Poetic Sections of Daniel 1–6, The Bible Translator41(4),432–435",
+          "url": "https://translation.bible/wp-content/uploads/2024/06/soesilo-1990-translating-the-poetic-sections-of-daniel-1-6.pdf",
+          "evidence": "Identifies four inset praise sections, plus a shortened praise poem at2:47. Mentions3:28–29 benediction but does not analyze it, noting blessing formulas also occur in narrative. Uses broader pericope ranges than the typography boundaries adopted here."
+        },
+        {
+          "title": "P.M. Venter, The function of poetic speech in the narrative in Daniel2, HTS49(4),1009–1020",
+          "url": "https://hts.org.za/index.php/hts/article/download/2535/4348",
+          "evidence": "Pages1011 and1014 identify2:20b–23 and2:47b-e. The latter analysis stops at revealer of mysteries; it excludes the following causal explanation about Daniel revealing this mystery. Direct primary literary analysis."
+        }
+      ]
+    },
+    {
+      "ref": "Dan.2.47",
+      "startWordId": "278qm",
+      "endWordId": "27k6N",
+      "reason": "Short embedded praise poem missed by ULT layout.",
+      "boundaryRationale": "From In truth through mysteries. Exclude reporting formula before it and causal clause beginning27mY8 after it.",
+      "sources": [
+        {
+          "title": "P.M. Venter, The function of poetic speech in the narrative in Daniel2, HTS49(4),1009–1020",
+          "url": "https://hts.org.za/index.php/hts/article/download/2535/4348",
+          "evidence": "Pages1011 and1014 identify2:20b–23 and2:47b-e. The latter analysis stops at revealer of mysteries; it excludes the following causal explanation about Daniel revealing this mystery. Direct primary literary analysis."
+        },
+        {
+          "title": "Daud Soesilo, Translating the Poetic Sections of Daniel 1–6, The Bible Translator41(4),432–435",
+          "url": "https://translation.bible/wp-content/uploads/2024/06/soesilo-1990-translating-the-poetic-sections-of-daniel-1-6.pdf",
+          "evidence": "Identifies four inset praise sections, plus a shortened praise poem at2:47. Mentions3:28–29 benediction but does not analyze it, noting blessing formulas also occur in narrative. Uses broader pericope ranges than the typography boundaries adopted here."
+        }
+      ]
+    },
+    {
+      "ref": "Dan.4.3",
+      "startWordId": "27GBT",
+      "endWordId": "27uX2",
+      "reason": "Royal praise hymn; keep greeting and narrative announcement outside.",
+      "boundaryRationale": "Entire reader4:3, sourceMT3:33.",
+      "sources": [
+        {
+          "title": "unfoldingWord Literal Text, pinned Daniel USFM",
+          "url": "https://git.door43.org/unfoldingWord/en_ult/src/commit/5503040bd9f6ae034112f35992bc4f0f3fb99fc0/27-DAN.usfm",
+          "evidence": "Directly inspected q1/q2 paragraph markers and matched existing generated groups. Six blocks: 2:20b–23;4:3;4:34b–35;6:26b–27;7:9b–10;7:13b–14. These markers are editorial layout, not Masoretic grammatical data."
+        },
+        {
+          "title": "Daud Soesilo, Translating the Poetic Sections of Daniel 1–6, The Bible Translator41(4),432–435",
+          "url": "https://translation.bible/wp-content/uploads/2024/06/soesilo-1990-translating-the-poetic-sections-of-daniel-1-6.pdf",
+          "evidence": "Identifies four inset praise sections, plus a shortened praise poem at2:47. Mentions3:28–29 benediction but does not analyze it, noting blessing formulas also occur in narrative. Uses broader pericope ranges than the typography boundaries adopted here."
+        }
+      ]
+    },
+    {
+      "ref": "Dan.4.14–Dan.4.17",
+      "startWordId": "27GtD",
+      "endWordId": "27WfP",
+      "reason": "Watcher command/decree presented as verse by primary edition and scholarly analysis.",
+      "boundaryRationale": "Start Cut down after called aloud and said. End verse17. Do not extend automatically into watcher introduction or narrative tree description.",
+      "sources": [
+        {
+          "title": "NABRE Daniel4, USCCB official edition",
+          "url": "https://bible.usccb.org/bible/daniel/4",
+          "evidence": "Typesets watcher command in its4:11b–14 (reader4:14b–17) as verse. Tree narrative4:7–10 and concluding praise4:34 (reader4:37) remain prose. Later hymn begins after recovery report."
+        },
+        {
+          "title": "Peter Y. Lee, Aramaic Poetry in Qumran, Catholic University of America dissertation,2011",
+          "url": "https://www.scribd.com/document/80493244/Aramic-Poetry-Feature",
+          "evidence": "Dissertation pp97–105 analyzes MT4:7b–14, distinguishing introductory vision formulas. Its lineation includes tree description and watcher arrival; it explicitly records disagreement and notes that Hartman/DiLella print MT4:7–10 as prose. Chapter3 also analyzes7:23–27. Consulted transcription of the original dissertation, not Scribd AI description; book identity corroborated on author institution page."
+        }
+      ]
+    },
+    {
+      "ref": "Dan.4.34–Dan.4.35",
+      "startWordId": "27ToF",
+      "endWordId": "27Bxx",
+      "reason": "Royal thanksgiving after restoration.",
+      "boundaryRationale": "Retain ULT start at And the Most High I blessed, after reason returned. Some editions begin typography later at For his dominion(27X1j); retain existing broader praise introduction transparently.",
+      "sources": [
+        {
+          "title": "unfoldingWord Literal Text, pinned Daniel USFM",
+          "url": "https://git.door43.org/unfoldingWord/en_ult/src/commit/5503040bd9f6ae034112f35992bc4f0f3fb99fc0/27-DAN.usfm",
+          "evidence": "Directly inspected q1/q2 paragraph markers and matched existing generated groups. Six blocks: 2:20b–23;4:3;4:34b–35;6:26b–27;7:9b–10;7:13b–14. These markers are editorial layout, not Masoretic grammatical data."
+        },
+        {
+          "title": "Daud Soesilo, Translating the Poetic Sections of Daniel 1–6, The Bible Translator41(4),432–435",
+          "url": "https://translation.bible/wp-content/uploads/2024/06/soesilo-1990-translating-the-poetic-sections-of-daniel-1-6.pdf",
+          "evidence": "Identifies four inset praise sections, plus a shortened praise poem at2:47. Mentions3:28–29 benediction but does not analyze it, noting blessing formulas also occur in narrative. Uses broader pericope ranges than the typography boundaries adopted here."
+        },
+        {
+          "title": "NABRE Daniel4, USCCB official edition",
+          "url": "https://bible.usccb.org/bible/daniel/4",
+          "evidence": "Typesets watcher command in its4:11b–14 (reader4:14b–17) as verse. Tree narrative4:7–10 and concluding praise4:34 (reader4:37) remain prose. Later hymn begins after recovery report."
+        }
+      ]
+    },
+    {
+      "ref": "Dan.6.26–Dan.6.27",
+      "startWordId": "27dm8",
+      "endWordId": "27ujT",
+      "reason": "Embedded doxology within royal decree.",
+      "boundaryRationale": "Start for he is the living God. The decree preamble and command to fear remain prose. Reader6:26–27 equalsMT6:27–28.",
+      "sources": [
+        {
+          "title": "unfoldingWord Literal Text, pinned Daniel USFM",
+          "url": "https://git.door43.org/unfoldingWord/en_ult/src/commit/5503040bd9f6ae034112f35992bc4f0f3fb99fc0/27-DAN.usfm",
+          "evidence": "Directly inspected q1/q2 paragraph markers and matched existing generated groups. Six blocks: 2:20b–23;4:3;4:34b–35;6:26b–27;7:9b–10;7:13b–14. These markers are editorial layout, not Masoretic grammatical data."
+        },
+        {
+          "title": "Daud Soesilo, Translating the Poetic Sections of Daniel 1–6, The Bible Translator41(4),432–435",
+          "url": "https://translation.bible/wp-content/uploads/2024/06/soesilo-1990-translating-the-poetic-sections-of-daniel-1-6.pdf",
+          "evidence": "Identifies four inset praise sections, plus a shortened praise poem at2:47. Mentions3:28–29 benediction but does not analyze it, noting blessing formulas also occur in narrative. Uses broader pericope ranges than the typography boundaries adopted here."
+        },
+        {
+          "title": "G.T.M. Prinsloo, Two Poems in a Sea of Prose, JSOT18(59),93–108",
+          "url": "https://journals.sagepub.com/doi/10.1177/030908929301805906",
+          "evidence": "Publisher page note2 explicitly identifies Hebrew poetic passages8:23–26;9:26–27;12:1–3. Article focuses on2:20–23 and MT6:27–28. Only accessible publisher metadata/notes used; no claim to have read paywalled full text."
+        }
+      ]
+    },
+    {
+      "ref": "Dan.7.9–Dan.7.10",
+      "startWordId": "27Wdi",
+      "endWordId": "2766C",
+      "reason": "Throne scene with parallel poetic descriptions.",
+      "boundaryRationale": "Start until after I was looking; keep ULT inclusion of court/books ending in7:10, although NABRE formatting differs at that clause.",
+      "sources": [
+        {
+          "title": "unfoldingWord Literal Text, pinned Daniel USFM",
+          "url": "https://git.door43.org/unfoldingWord/en_ult/src/commit/5503040bd9f6ae034112f35992bc4f0f3fb99fc0/27-DAN.usfm",
+          "evidence": "Directly inspected q1/q2 paragraph markers and matched existing generated groups. Six blocks: 2:20b–23;4:3;4:34b–35;6:26b–27;7:9b–10;7:13b–14. These markers are editorial layout, not Masoretic grammatical data."
+        },
+        {
+          "title": "NABRE Daniel7, USCCB official edition",
+          "url": "https://bible.usccb.org/bible/daniel/7",
+          "evidence": "Displays poetic lines in throne vision, humanlike figure passage, and final interpretive oracle; prose frames remain distinct. Its7:10 ending is run with prose, whereas ULT includes the court/books clause in its poetic block; retain ULT boundary here and disclose difference."
+        },
+        {
+          "title": "William H. Shea, Poetic Relations of the Time Periods in Dan9:25, AUSS18,59–63",
+          "url": "https://www.andrews.edu/library/car/cardigital/Periodicals/AUSS/1980-1/1980-1-05.pdf",
+          "evidence": "Page59 expressly lists7:9–10,13–14,23–27 as poetic, and argues9:24–27 poetic. Used only for literary classification, not adopting chronology or interpretive conclusions."
+        }
+      ]
+    },
+    {
+      "ref": "Dan.7.13–Dan.7.14",
+      "startWordId": "278M7",
+      "endWordId": "27REV",
+      "reason": "Heavenly figure and enduring rule in poetic lines.",
+      "boundaryRationale": "Start and behold, after night-vision reporting formula; end7:14.",
+      "sources": [
+        {
+          "title": "unfoldingWord Literal Text, pinned Daniel USFM",
+          "url": "https://git.door43.org/unfoldingWord/en_ult/src/commit/5503040bd9f6ae034112f35992bc4f0f3fb99fc0/27-DAN.usfm",
+          "evidence": "Directly inspected q1/q2 paragraph markers and matched existing generated groups. Six blocks: 2:20b–23;4:3;4:34b–35;6:26b–27;7:9b–10;7:13b–14. These markers are editorial layout, not Masoretic grammatical data."
+        },
+        {
+          "title": "NABRE Daniel7, USCCB official edition",
+          "url": "https://bible.usccb.org/bible/daniel/7",
+          "evidence": "Displays poetic lines in throne vision, humanlike figure passage, and final interpretive oracle; prose frames remain distinct. Its7:10 ending is run with prose, whereas ULT includes the court/books clause in its poetic block; retain ULT boundary here and disclose difference."
+        },
+        {
+          "title": "William H. Shea, Poetic Relations of the Time Periods in Dan9:25, AUSS18,59–63",
+          "url": "https://www.andrews.edu/library/car/cardigital/Periodicals/AUSS/1980-1/1980-1-05.pdf",
+          "evidence": "Page59 expressly lists7:9–10,13–14,23–27 as poetic, and argues9:24–27 poetic. Used only for literary classification, not adopting chronology or interpretive conclusions."
+        }
+      ]
+    },
+    {
+      "ref": "Dan.7.23–Dan.7.27",
+      "startWordId": "27LSu",
+      "endWordId": "27GSJ",
+      "reason": "Specifically attested poetic interpretation, not a blanket classification of angel speech.",
+      "boundaryRationale": "Exclude Thus he said, source27FMs+27uss; start the beast. End7:27; final narrative reaction7:28 remains prose.",
+      "sources": [
+        {
+          "title": "NABRE Daniel7, USCCB official edition",
+          "url": "https://bible.usccb.org/bible/daniel/7",
+          "evidence": "Displays poetic lines in throne vision, humanlike figure passage, and final interpretive oracle; prose frames remain distinct. Its7:10 ending is run with prose, whereas ULT includes the court/books clause in its poetic block; retain ULT boundary here and disclose difference."
+        },
+        {
+          "title": "William H. Shea, Poetic Relations of the Time Periods in Dan9:25, AUSS18,59–63",
+          "url": "https://www.andrews.edu/library/car/cardigital/Periodicals/AUSS/1980-1/1980-1-05.pdf",
+          "evidence": "Page59 expressly lists7:9–10,13–14,23–27 as poetic, and argues9:24–27 poetic. Used only for literary classification, not adopting chronology or interpretive conclusions."
+        },
+        {
+          "title": "Peter Y. Lee, Aramaic Poetry in Qumran, Catholic University of America dissertation,2011",
+          "url": "https://www.scribd.com/document/80493244/Aramic-Poetry-Feature",
+          "evidence": "Dissertation pp97–105 analyzes MT4:7b–14, distinguishing introductory vision formulas. Its lineation includes tree description and watcher arrival; it explicitly records disagreement and notes that Hartman/DiLella print MT4:7–10 as prose. Chapter3 also analyzes7:23–27. Consulted transcription of the original dissertation, not Scribd AI description; book identity corroborated on author institution page."
+        }
+      ]
+    },
+    {
+      "ref": "Dan.8.23–Dan.8.26",
+      "startWordId": "27Pm6",
+      "endWordId": "2787K",
+      "reason": "Attested poetic oracle, including its confirmation and sealing conclusion.",
+      "boundaryRationale": "All words in23–26; earlier angel explanation19–22 and narrator reaction27 remain prose.",
+      "sources": [
+        {
+          "title": "NABRE Daniel8, USCCB official edition",
+          "url": "https://bible.usccb.org/bible/daniel/8",
+          "evidence": "Lineates8:23–26, including the evening/morning confirmation and sealing instruction; adjacent8:19–22 and27 are prose. No theological interpretation from its notes is incorporated."
+        },
+        {
+          "title": "G.T.M. Prinsloo, Two Poems in a Sea of Prose, JSOT18(59),93–108",
+          "url": "https://journals.sagepub.com/doi/10.1177/030908929301805906",
+          "evidence": "Publisher page note2 explicitly identifies Hebrew poetic passages8:23–26;9:26–27;12:1–3. Article focuses on2:20–23 and MT6:27–28. Only accessible publisher metadata/notes used; no claim to have read paywalled full text."
+        }
+      ]
+    },
+    {
+      "ref": "Dan.12.1–Dan.12.3",
+      "startWordId": "275xN",
+      "endWordId": "27ecu",
+      "reason": "Attested opening poetic oracle.",
+      "boundaryRationale": "All words1–3. Resume prose at sealing instruction12:4.",
+      "sources": [
+        {
+          "title": "NABRE Daniel12, USCCB official edition",
+          "url": "https://bible.usccb.org/bible/daniel/12",
+          "evidence": "Lineates12:1–3 and resumes prose at12:4. The beatitude12:12 remains in prose. This is editorial formatting evidence, not a claim of an ancient poetry tag."
+        },
+        {
+          "title": "G.T.M. Prinsloo, Two Poems in a Sea of Prose, JSOT18(59),93–108",
+          "url": "https://journals.sagepub.com/doi/10.1177/030908929301805906",
+          "evidence": "Publisher page note2 explicitly identifies Hebrew poetic passages8:23–26;9:26–27;12:1–3. Article focuses on2:20–23 and MT6:27–28. Only accessible publisher metadata/notes used; no claim to have read paywalled full text."
+        }
+      ]
+    }
+  ],
+  "unmarkedCandidates": [
+    {
+      "ref": "Dan.3.28–Dan.3.29",
+      "reason": "Blessing formula reviewed. Soesilo notes similar function but avoids identifying every narrative benediction as a poem. No sufficiently bounded consensus here; retain prose rather than color all royal praise as poetry."
+    },
+    {
+      "ref": "Dan.4.10–Dan.4.12",
+      "reason": "Lee directly analyzes this as poetry; ULT and NABRE display prose. Candidate excludes I-was-seeing formula. Conservative current release withholds poetry font pending adoption of broader tree-poem analysis."
+    },
+    {
+      "ref": "Dan.4.13–Dan.4.14",
+      "reason": "Lee includes watcher descent plus speech formula as one poetic line; NABRE begins verse layout only at command. Retain introduction as prose in selected boundary."
+    },
+    {
+      "ref": "Dan.4.37–Dan.4.37",
+      "reason": "Short concluding praise explicitly checked. NCB lineates it, whereas ULT/NABRE do not. Hymnic subject matter is clear; formal poetry classification is editorially disputed, so leave unmarked."
+    },
+    {
+      "ref": "Dan.5.25–Dan.5.28",
+      "reason": "Terse inscription, wordplay, and repeated explanations are not sufficient alone to declare a poem. No consulted scholarly source provides a firm poetry boundary; remain prose with inscription wording intact."
+    },
+    {
+      "ref": "Dan.9.4–Dan.9.19",
+      "reason": "Prayer genre and parallel petitions do not automatically establish formal verse. Keep prose; no change to its elevated language or repeated petitions."
+    },
+    {
+      "ref": "Dan.9.24–Dan.9.27",
+      "reason": "Strong case for poetry exists, but recognized rhythmic/elevated-prose alternative and different proposed extent(26–27 versus24–27). Conservative overlay leaves unmarked and documents the disagreement rather than claiming settled classification."
+    },
+    {
+      "ref": "Dan.12.12–Dan.12.12",
+      "reason": "Short blessing explicitly reviewed. Beatitude genre alone is insufficient; both inspected editions retain prose here. Leave unmarked, without denying poetic features."
+    }
+  ],
+  "reviewHashes": {
+    "research/daniel/reviews/poetry-review.json": "d2c43c35c7515f93883b797256ab0297c97fd4376e83218da54ee98fa7ca24d5"
+  },
+  "sourceWordCount": 469
+}

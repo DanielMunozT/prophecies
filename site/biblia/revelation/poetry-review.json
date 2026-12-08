@@ -1,0 +1,1190 @@
+{
+  "schemaVersion": 1,
+  "status": "AI-assisted editorial literary review",
+  "book": "revelation",
+  "policy": "Sans-serif marks supported poems, poetic oracles, hymns and liturgical acclamations. It is an editorial literary classification, not a grammatical feature or a claim about ancient manuscript typography. Narration is excluded where separable; insufficiently supported candidates remain ordinary type. Original wording, morphology and gender colors are unchanged.",
+  "reviewedChapters": 22,
+  "acceptedSpans": [
+    {
+      "ref": "Rev.1.5b–6",
+      "startWordId": "Rev.1.5.w020",
+      "endWordId": "Rev.1.6.w020",
+      "startGreek": "τῷ",
+      "endGreek": "ἀμήν",
+      "genre": "doxology",
+      "decision": "include",
+      "confidence": "medium",
+      "reason": "Begin with the dative dedication to the one loving us; end with the Amen. The preceding epistolary greeting stays prose.",
+      "sources": [
+        {
+          "url": "https://www.thegospelcoalition.org/themelios/article/songs-of-the-seer-the-purpose-of-revelations-hymns/",
+          "evidence": "Discusses 1:5–6 as a doxology; its main hymn catalog is narrower."
+        },
+        {
+          "url": "https://bible.usccb.org/bible/revelation/1",
+          "evidence": "Dedicatory clause and Amen form a syntactic unit; the edition sets it as prose."
+        }
+      ],
+      "editorialJudgment": true,
+      "disagreement": "Doxological prose versus hymn is disputed. Include as a short liturgical unit, without claiming Greek meter or sung performance.",
+      "sourceWordCount": 34
+    },
+    {
+      "ref": "Rev.1.7",
+      "startWordId": "Rev.1.7.w001",
+      "endWordId": "Rev.1.7.w025",
+      "startGreek": "ἰδοὺ",
+      "endGreek": "ἀμήν",
+      "genre": "prophetic oracle with response",
+      "decision": "include",
+      "confidence": "high",
+      "reason": "Parallel proclamation combines coming, seeing and mourning, followed by yes/Amen response.",
+      "sources": [
+        {
+          "url": "https://git.door43.org/unfoldingWord/en_ult/src/commit/5503040bd9f6ae034112f35992bc4f0f3fb99fc0/67-REV.usfm",
+          "evidence": "Explicit q1/q2 layout in 1:7; response follows m marker."
+        },
+        {
+          "url": "https://bible.usccb.org/bible/revelation/1",
+          "evidence": "The proclamation is displayed in separate lines."
+        }
+      ],
+      "editorialJudgment": true,
+      "disagreement": "Include the concluding response with the oracle although ULT returns to m for it.",
+      "sourceWordCount": 25
+    },
+    {
+      "ref": "Rev.2.26b–27",
+      "startWordId": "Rev.2.26.w012",
+      "endWordId": "Rev.2.27.w012",
+      "startGreek": "δώσω",
+      "endGreek": "συντρίβεται",
+      "genre": "scriptural poetic oracle",
+      "decision": "include",
+      "confidence": "medium",
+      "reason": "Isolate the grant of authority and the paired Psalm 2 images; exclude preceding victor formula and subsequent comparison to the Father.",
+      "sources": [
+        {
+          "url": "https://bible.usccb.org/bible/revelation/2",
+          "evidence": "Verses 26b–27 display authority, rod and vessels in separate lines; references Psalm 2."
+        },
+        {
+          "url": "https://git.door43.org/unfoldingWord/en_ult/src/commit/5503040bd9f6ae034112f35992bc4f0f3fb99fc0/67-REV.usfm",
+          "evidence": "No q markers here; source uses prose/m layout."
+        }
+      ],
+      "editorialJudgment": true,
+      "disagreement": "Editorial boundaries differ; citation alone does not establish poetry. Positive decision rests on identifiable parallel poetic clauses plus NABRE layout.",
+      "sourceWordCount": 18
+    },
+    {
+      "ref": "Rev.3.7b",
+      "startWordId": "Rev.3.7.w011",
+      "endWordId": "Rev.3.7.w029",
+      "startGreek": "ὁ",
+      "endGreek": "ἀνοίγει",
+      "genre": "parallel title/oracle",
+      "decision": "include",
+      "confidence": "medium",
+      "reason": "Start at the Holy One, after the write/says frame; preserve paired opening/shutting clauses.",
+      "sources": [
+        {
+          "url": "https://git.door43.org/unfoldingWord/en_ult/src/commit/5503040bd9f6ae034112f35992bc4f0f3fb99fc0/67-REV.usfm",
+          "evidence": "Explicit q lines for titles and opening/shutting clauses, also including English says."
+        },
+        {
+          "url": "https://bible.usccb.org/bible/revelation/3",
+          "evidence": "Titles and opening/shutting clauses are set in separate lines; says this remains prose."
+        }
+      ],
+      "editorialJudgment": true,
+      "disagreement": "A title expansion and scriptural oracle rather than a hymn. Greek says precedes the titles, so it stays prose despite English ULT placement.",
+      "sourceWordCount": 19
+    },
+    {
+      "ref": "Rev.4.8b",
+      "startWordId": "Rev.4.8.w026",
+      "endWordId": "Rev.4.8.w041",
+      "startGreek": "Ἅγιος",
+      "endGreek": "ἐρχόμενος",
+      "genre": "hymnic acclamation",
+      "decision": "include",
+      "confidence": "high",
+      "reason": "Exclude creature description and saying frame; start with first Holy.",
+      "sources": [
+        {
+          "url": "https://git.door43.org/unfoldingWord/en_ult/src/commit/5503040bd9f6ae034112f35992bc4f0f3fb99fc0/67-REV.usfm",
+          "evidence": "q1 begins at Holy."
+        },
+        {
+          "url": "https://bible.usccb.org/bible/revelation/4",
+          "evidence": "Trisagion is set apart from narrative."
+        },
+        {
+          "url": "https://www.thegospelcoalition.org/themelios/article/songs-of-the-seer-the-purpose-of-revelations-hymns/",
+          "evidence": "Lists 4:8 among commonly identified hymn fragments."
+        }
+      ],
+      "editorialJudgment": true,
+      "sourceWordCount": 16
+    },
+    {
+      "ref": "Rev.4.11",
+      "startWordId": "Rev.4.11.w001",
+      "endWordId": "Rev.4.11.w030",
+      "startGreek": "ἄξιος",
+      "endGreek": "ἐκτίσθησαν",
+      "genre": "hymn",
+      "decision": "include",
+      "confidence": "high",
+      "reason": "Worthy address and creation rationale form the elders’ praise.",
+      "sources": [
+        {
+          "url": "https://git.door43.org/unfoldingWord/en_ult/src/commit/5503040bd9f6ae034112f35992bc4f0f3fb99fc0/67-REV.usfm",
+          "evidence": "q1/q2 through 4:11."
+        },
+        {
+          "url": "https://bible.usccb.org/bible/revelation/4",
+          "evidence": "Praise displayed in lines."
+        },
+        {
+          "url": "https://www.thegospelcoalition.org/themelios/article/songs-of-the-seer-the-purpose-of-revelations-hymns/",
+          "evidence": "Lists 4:9–11 as a hymnic unit; only spoken content is styled here."
+        }
+      ],
+      "editorialJudgment": true,
+      "sourceWordCount": 30
+    },
+    {
+      "ref": "Rev.5.9b–10",
+      "startWordId": "Rev.5.9.w006",
+      "endWordId": "Rev.5.10.w014",
+      "startGreek": "ἄξιος",
+      "endGreek": "γῆς",
+      "genre": "explicit song",
+      "decision": "include",
+      "confidence": "high",
+      "reason": "Exclude they sing a new song saying; include song from Worthy through reign on earth.",
+      "sources": [
+        {
+          "url": "https://git.door43.org/unfoldingWord/en_ult/src/commit/5503040bd9f6ae034112f35992bc4f0f3fb99fc0/67-REV.usfm",
+          "evidence": "Explicit q1/q2 at 5:9b–10."
+        },
+        {
+          "url": "https://www.thegospelcoalition.org/themelios/article/songs-of-the-seer-the-purpose-of-revelations-hymns/",
+          "evidence": "Lists 5:9–10; text explicitly identifies a song."
+        }
+      ],
+      "editorialJudgment": true,
+      "sourceWordCount": 43
+    },
+    {
+      "ref": "Rev.5.12b",
+      "startWordId": "Rev.5.12.w004",
+      "endWordId": "Rev.5.12.w024",
+      "startGreek": "ἄξιόν",
+      "endGreek": "εὐλογίαν",
+      "genre": "hymnic acclamation",
+      "decision": "include",
+      "confidence": "high",
+      "reason": "Worthy-the-Lamb acclamation with sevenfold attributes; exclude loud-voice speech frame.",
+      "sources": [
+        {
+          "url": "https://www.thegospelcoalition.org/themelios/article/songs-of-the-seer-the-purpose-of-revelations-hymns/",
+          "evidence": "Lists 5:12 as a hymn fragment."
+        },
+        {
+          "url": "https://bible.usccb.org/bible/revelation/5",
+          "evidence": "NABRE lineates the three-part worthy acclamation; note classifies the angels’ words as a doxology."
+        }
+      ],
+      "editorialJudgment": true,
+      "disagreement": "ULT has no q markers here; absence of typography does not negate the independently identified acclamation.",
+      "sourceWordCount": 21
+    },
+    {
+      "ref": "Rev.5.13b",
+      "startWordId": "Rev.5.13.w027",
+      "endWordId": "Rev.5.13.w050",
+      "startGreek": "τῷ",
+      "endGreek": "αἰώνων",
+      "genre": "doxology",
+      "decision": "include",
+      "confidence": "high",
+      "reason": "Begin with the recipient dedication to the throne-sitter and Lamb; exclude narrative inventory of speakers. The response Amen in 5:14 is recorded as uncertain and not included.",
+      "sources": [
+        {
+          "url": "https://www.thegospelcoalition.org/themelios/article/songs-of-the-seer-the-purpose-of-revelations-hymns/",
+          "evidence": "Lists 5:13 as hymn fragment."
+        },
+        {
+          "url": "https://bible.usccb.org/bible/revelation/5",
+          "evidence": "NABRE lineates recipient, attributes and eternity formula separately from the long narrative speaker inventory."
+        }
+      ],
+      "editorialJudgment": true,
+      "disagreement": "ULT lacks q markers. The long speaker inventory at 5:13a is narrative and remains prose.",
+      "sourceWordCount": 24
+    },
+    {
+      "ref": "Rev.6.10b",
+      "startWordId": "Rev.6.10.w006",
+      "endWordId": "Rev.6.10.w026",
+      "startGreek": "ἕως",
+      "endGreek": "γῆς",
+      "genre": "communal lament prayer",
+      "decision": "include",
+      "confidence": "medium",
+      "reason": "Exclude cried/saying frame; include the address and how-long protest as a compact lament unit.",
+      "sources": [
+        {
+          "url": "https://etsjets.org/wp-content/uploads/2017/09/files_JETS-PDFs_60_60-3_JETS_60_3-533-555_Kuykendall.pdf",
+          "evidence": "Page 549 includes 6:10 among hymns/doxologies while noting disputed enumeration."
+        },
+        {
+          "url": "https://journals.co.za/doi/10.10520/ejc-neotest_v55_n1_a1",
+          "evidence": "Article abstract explicitly treats 6:10 as petitionary prayer."
+        },
+        {
+          "url": "https://bible.usccb.org/bible/revelation/6",
+          "evidence": "Prayer is embedded in prose, with no poetic lineation."
+        }
+      ],
+      "editorialJudgment": true,
+      "disagreement": "ULT/NABRE use prose. This is an editorial extension to lament, not a claim that every prayer is metrical or sung.",
+      "sourceWordCount": 21
+    },
+    {
+      "ref": "Rev.7.10b",
+      "startWordId": "Rev.7.10.w006",
+      "endWordId": "Rev.7.10.w018",
+      "startGreek": "ἡ",
+      "endGreek": "Ἀρνίῳ",
+      "genre": "hymnic acclamation",
+      "decision": "include",
+      "confidence": "high",
+      "reason": "Salvation acclamation begins after the loud-voice frame.",
+      "sources": [
+        {
+          "url": "https://bible.usccb.org/bible/revelation/7",
+          "evidence": "Acclamation is lineated; note on 7:10 calls it praise."
+        },
+        {
+          "url": "https://www.thegospelcoalition.org/themelios/article/songs-of-the-seer-the-purpose-of-revelations-hymns/",
+          "evidence": "Lists 7:10."
+        }
+      ],
+      "editorialJudgment": true,
+      "sourceWordCount": 13
+    },
+    {
+      "ref": "Rev.7.12b",
+      "startWordId": "Rev.7.12.w002",
+      "endWordId": "Rev.7.12.w031",
+      "startGreek": "ἀμήν",
+      "endGreek": "ἀμήν",
+      "genre": "doxology",
+      "decision": "include",
+      "confidence": "high",
+      "reason": "Include opening and closing Amen and the intervening sevenfold praise; exclude saying.",
+      "sources": [
+        {
+          "url": "https://bible.usccb.org/bible/revelation/7",
+          "evidence": "Lineated praise bracketed by Amen."
+        },
+        {
+          "url": "https://www.thegospelcoalition.org/themelios/article/songs-of-the-seer-the-purpose-of-revelations-hymns/",
+          "evidence": "Lists 7:11–12; 7:11 is narrative frame and excluded here."
+        }
+      ],
+      "editorialJudgment": true,
+      "sourceWordCount": 30
+    },
+    {
+      "ref": "Rev.7.15–17",
+      "startWordId": "Rev.7.15.w001",
+      "endWordId": "Rev.7.17.w027",
+      "startGreek": "διὰ",
+      "endGreek": "αὐτῶν",
+      "genre": "poetic assurance/oracle",
+      "decision": "include",
+      "confidence": "high",
+      "reason": "Start at therefore: coordinated sheltering, no hunger/thirst, shepherding and tears form the lineated assurance. Keep explanatory 7:14 prose.",
+      "sources": [
+        {
+          "url": "https://git.door43.org/unfoldingWord/en_ult/src/commit/5503040bd9f6ae034112f35992bc4f0f3fb99fc0/67-REV.usfm",
+          "evidence": "q1/q2 lines at 7:15–17."
+        },
+        {
+          "url": "https://bible.usccb.org/bible/revelation/7",
+          "evidence": "Displays 7:15–17 in poetic lines, separately from 7:14."
+        }
+      ],
+      "editorialJudgment": true,
+      "disagreement": "Often classified as an oracle/poetic explanation rather than a praise hymn; broader poetry category includes it.",
+      "sourceWordCount": 70
+    },
+    {
+      "ref": "Rev.11.15b",
+      "startWordId": "Rev.11.15.w014",
+      "endWordId": "Rev.11.15.w032",
+      "startGreek": "ἐγένετο",
+      "endGreek": "αἰώνων",
+      "genre": "royal acclamation",
+      "decision": "include",
+      "confidence": "high",
+      "reason": "Exclude trumpet/narrator and voices saying; start at became the kingdom.",
+      "sources": [
+        {
+          "url": "https://git.door43.org/unfoldingWord/en_ult/src/commit/5503040bd9f6ae034112f35992bc4f0f3fb99fc0/67-REV.usfm",
+          "evidence": "q1 begins with kingdom proclamation."
+        },
+        {
+          "url": "https://www.thegospelcoalition.org/themelios/article/songs-of-the-seer-the-purpose-of-revelations-hymns/",
+          "evidence": "Lists 11:15."
+        }
+      ],
+      "editorialJudgment": true,
+      "disagreement": "NABRE prints this compact acclamation inline; independent hymn identification supports inclusion.",
+      "sourceWordCount": 19
+    },
+    {
+      "ref": "Rev.11.17b–18",
+      "startWordId": "Rev.11.17.w002",
+      "endWordId": "Rev.11.18.w044",
+      "startGreek": "εὐχαριστοῦμέν",
+      "endGreek": "γῆν",
+      "genre": "thanksgiving hymn",
+      "decision": "include",
+      "confidence": "high",
+      "reason": "Begin with we give thanks after saying; continue through final destroyers-of-earth clause.",
+      "sources": [
+        {
+          "url": "https://git.door43.org/unfoldingWord/en_ult/src/commit/5503040bd9f6ae034112f35992bc4f0f3fb99fc0/67-REV.usfm",
+          "evidence": "q1/q2 at 11:17b–18."
+        },
+        {
+          "url": "https://bible.usccb.org/bible/revelation/11",
+          "evidence": "Thanksgiving and judgment clauses displayed as poetry."
+        },
+        {
+          "url": "https://www.thegospelcoalition.org/themelios/article/songs-of-the-seer-the-purpose-of-revelations-hymns/",
+          "evidence": "Lists 11:16–18; exclude the worship-action frame in 11:16."
+        }
+      ],
+      "editorialJudgment": true,
+      "sourceWordCount": 66
+    },
+    {
+      "id": "rev-poetry-12-10b-12",
+      "ref": "12:10b–12",
+      "status": "included",
+      "startWordId": "Rev.12.10.w009",
+      "endWordId": "Rev.12.12.w029",
+      "startGreek": "ἄρτι",
+      "endGreek": "ἔχει",
+      "kind": "victory hymn",
+      "confidence": "high",
+      "reason": "Begin at arti after legousan; finish the entire heavenly proclamation and its concluding woe. The surrounding dragon narrative is not lyric.",
+      "sources": [
+        {
+          "title": "unfoldingWord Literal Text, pinned Revelation USFM",
+          "url": "https://git.door43.org/unfoldingWord/en_ult/raw/commit/5503040bd9f6ae034112f35992bc4f0f3fb99fc0/67-REV.usfm",
+          "evidence": "Inspected chapters 12–22 and q1/q2/q3 versus p/m markers. These encode modern editorial layout, not ancient manuscript punctuation. q markers sometimes encompass introductory or explanatory prose."
+        },
+        {
+          "title": "Robert S. Smith, Songs of the Seer: The Purpose of Revelation’s Hymns, Themelios 43.2 (2018), 193–204",
+          "url": "https://www.thegospelcoalition.org/themelios/article/songs-of-the-seer-the-purpose-of-revelations-hymns/",
+          "evidence": "Opening inventory identifies 12:10–12, 15:2–4, 16:5–7 and the separate responses in 19:1–8. Notes distinguish singing from spoken acclamations, and identify 14:3 as a song whose words are not supplied. Footnote 1 reports a wider inventory including 13:4 and chapter 18; this is not adopted wholesale."
+        }
+      ],
+      "boundaryRule": "Inclusive original Greek word range; do not extend to the entire containing verse."
+    },
+    {
+      "id": "rev-poetry-13-4b",
+      "ref": "13:4b",
+      "status": "included",
+      "startWordId": "Rev.13.4.w016",
+      "endWordId": "Rev.13.4.w025",
+      "startGreek": "τίς",
+      "endGreek": "αὐτοῦ",
+      "kind": "parodic worship acclamation",
+      "confidence": "medium",
+      "reason": "Include only the paired questions beginning tis after legontes. Parallel interrogatives function as the beast’s praise response.",
+      "sources": [
+        {
+          "title": "Young M. Song and Jan A. du Rand, The story of the Red Sea as a theological framework of interpretation, Verbum et Ecclesia 30.2 (2009), article 337",
+          "url": "https://verbumetecclesia.org.za/index.php/ve/article/download/337/309",
+          "evidence": "Discussion of Revelation 13:4 identifies its two questions as worship language echoing Exodus 15:11 and other biblical praise; proposes parody rather than neutral dialogue. This supports a short acclamation, not a claim of Greek meter."
+        },
+        {
+          "title": "Robert S. Smith, Songs of the Seer: The Purpose of Revelation’s Hymns, Themelios 43.2 (2018), 193–204",
+          "url": "https://www.thegospelcoalition.org/themelios/article/songs-of-the-seer-the-purpose-of-revelations-hymns/",
+          "evidence": "Opening inventory identifies 12:10–12, 15:2–4, 16:5–7 and the separate responses in 19:1–8. Notes distinguish singing from spoken acclamations, and identify 14:3 as a song whose words are not supplied. Footnote 1 reports a wider inventory including 13:4 and chapter 18; this is not adopted wholesale."
+        },
+        {
+          "title": "NRSVue Revelation 13, licensed edition on Bible Gateway",
+          "url": "https://www.biblegateway.com/passage/?search=Revelation+13&version=NRSVUE",
+          "evidence": "HTML div.poetry contains the paired conditions of 13:10; the concluding endurance sentence is outside it. Verse 4 remains prose-formatted."
+        }
+      ],
+      "boundaryRule": "Inclusive original Greek word range; do not extend to the entire containing verse.",
+      "disagreement": "ULT and NRSVue print this as prose. Inclusion is an explicitly editorial extension to short acclamations; it does not label the surrounding worship narrative poetic."
+    },
+    {
+      "id": "rev-poetry-13-10a",
+      "ref": "13:10a",
+      "status": "included",
+      "startWordId": "Rev.13.10.w001",
+      "endWordId": "Rev.13.10.w015",
+      "startGreek": "εἴ",
+      "endGreek": "ἀποκτανθῆναι",
+      "kind": "parallel prophetic saying",
+      "confidence": "high",
+      "reason": "The two ei tis conditions form a balanced oracle; stop before hode estin, the explanatory endurance application. Use existing UGNT wording despite edition textual differences.",
+      "sources": [
+        {
+          "title": "NRSVue Revelation 13, licensed edition on Bible Gateway",
+          "url": "https://www.biblegateway.com/passage/?search=Revelation+13&version=NRSVUE",
+          "evidence": "HTML div.poetry contains the paired conditions of 13:10; the concluding endurance sentence is outside it. Verse 4 remains prose-formatted."
+        },
+        {
+          "title": "unfoldingWord Literal Text, pinned Revelation USFM",
+          "url": "https://git.door43.org/unfoldingWord/en_ult/raw/commit/5503040bd9f6ae034112f35992bc4f0f3fb99fc0/67-REV.usfm",
+          "evidence": "Inspected chapters 12–22 and q1/q2/q3 versus p/m markers. These encode modern editorial layout, not ancient manuscript punctuation. q markers sometimes encompass introductory or explanatory prose."
+        }
+      ],
+      "boundaryRule": "Inclusive original Greek word range; do not extend to the entire containing verse.",
+      "disagreement": "ULT has no q marker. NRSVue explicitly typesets these conditions as poetry; its textual wording is not substituted for UGNT."
+    },
+    {
+      "id": "rev-poetry-15-3b-4",
+      "ref": "15:3b–4",
+      "status": "included",
+      "startWordId": "Rev.15.3.w016",
+      "endWordId": "Rev.15.4.w027",
+      "startGreek": "μεγάλα",
+      "endGreek": "ἐφανερώθησαν",
+      "kind": "song of Moses and the Lamb",
+      "confidence": "high",
+      "reason": "Begin megala after legontes; the preceding description of singing is not itself the song.",
+      "sources": [
+        {
+          "title": "unfoldingWord Literal Text, pinned Revelation USFM",
+          "url": "https://git.door43.org/unfoldingWord/en_ult/raw/commit/5503040bd9f6ae034112f35992bc4f0f3fb99fc0/67-REV.usfm",
+          "evidence": "Inspected chapters 12–22 and q1/q2/q3 versus p/m markers. These encode modern editorial layout, not ancient manuscript punctuation. q markers sometimes encompass introductory or explanatory prose."
+        },
+        {
+          "title": "Robert S. Smith, Songs of the Seer: The Purpose of Revelation’s Hymns, Themelios 43.2 (2018), 193–204",
+          "url": "https://www.thegospelcoalition.org/themelios/article/songs-of-the-seer-the-purpose-of-revelations-hymns/",
+          "evidence": "Opening inventory identifies 12:10–12, 15:2–4, 16:5–7 and the separate responses in 19:1–8. Notes distinguish singing from spoken acclamations, and identify 14:3 as a song whose words are not supplied. Footnote 1 reports a wider inventory including 13:4 and chapter 18; this is not adopted wholesale."
+        }
+      ],
+      "boundaryRule": "Inclusive original Greek word range; do not extend to the entire containing verse."
+    },
+    {
+      "id": "rev-poetry-16-5b-6",
+      "ref": "16:5b–6",
+      "status": "included",
+      "startWordId": "Rev.16.5.w008",
+      "endWordId": "Rev.16.6.w013",
+      "startGreek": "δίκαιος",
+      "endGreek": "εἰσιν",
+      "kind": "judgment doxology",
+      "confidence": "high",
+      "reason": "Only the angel’s address, beginning dikaios; include the concluding axioi eisin.",
+      "sources": [
+        {
+          "title": "unfoldingWord Literal Text, pinned Revelation USFM",
+          "url": "https://git.door43.org/unfoldingWord/en_ult/raw/commit/5503040bd9f6ae034112f35992bc4f0f3fb99fc0/67-REV.usfm",
+          "evidence": "Inspected chapters 12–22 and q1/q2/q3 versus p/m markers. These encode modern editorial layout, not ancient manuscript punctuation. q markers sometimes encompass introductory or explanatory prose."
+        },
+        {
+          "title": "Robert S. Smith, Songs of the Seer: The Purpose of Revelation’s Hymns, Themelios 43.2 (2018), 193–204",
+          "url": "https://www.thegospelcoalition.org/themelios/article/songs-of-the-seer-the-purpose-of-revelations-hymns/",
+          "evidence": "Opening inventory identifies 12:10–12, 15:2–4, 16:5–7 and the separate responses in 19:1–8. Notes distinguish singing from spoken acclamations, and identify 14:3 as a song whose words are not supplied. Footnote 1 reports a wider inventory including 13:4 and chapter 18; this is not adopted wholesale."
+        }
+      ],
+      "boundaryRule": "Inclusive original Greek word range; do not extend to the entire containing verse."
+    },
+    {
+      "id": "rev-poetry-16-7b",
+      "ref": "16:7b",
+      "status": "included",
+      "startWordId": "Rev.16.7.w006",
+      "endWordId": "Rev.16.7.w017",
+      "startGreek": "ναί",
+      "endGreek": "σου",
+      "kind": "responsive acclamation",
+      "confidence": "high",
+      "reason": "Begin nai after legontos; preserve the intervening prose introducing the altar.",
+      "sources": [
+        {
+          "title": "unfoldingWord Literal Text, pinned Revelation USFM",
+          "url": "https://git.door43.org/unfoldingWord/en_ult/raw/commit/5503040bd9f6ae034112f35992bc4f0f3fb99fc0/67-REV.usfm",
+          "evidence": "Inspected chapters 12–22 and q1/q2/q3 versus p/m markers. These encode modern editorial layout, not ancient manuscript punctuation. q markers sometimes encompass introductory or explanatory prose."
+        },
+        {
+          "title": "Robert S. Smith, Songs of the Seer: The Purpose of Revelation’s Hymns, Themelios 43.2 (2018), 193–204",
+          "url": "https://www.thegospelcoalition.org/themelios/article/songs-of-the-seer-the-purpose-of-revelations-hymns/",
+          "evidence": "Opening inventory identifies 12:10–12, 15:2–4, 16:5–7 and the separate responses in 19:1–8. Notes distinguish singing from spoken acclamations, and identify 14:3 as a song whose words are not supplied. Footnote 1 reports a wider inventory including 13:4 and chapter 18; this is not adopted wholesale."
+        }
+      ],
+      "boundaryRule": "Inclusive original Greek word range; do not extend to the entire containing verse."
+    },
+    {
+      "id": "rev-poetry-18-2b-3",
+      "ref": "18:2b–3",
+      "status": "included",
+      "startWordId": "Rev.18.2.w007",
+      "endWordId": "Rev.18.3.w033",
+      "startGreek": "ἔπεσεν",
+      "endGreek": "ἐπλούτησαν",
+      "kind": "Babylon fall oracle",
+      "confidence": "high",
+      "reason": "Begin epesen after legon; include the three causal accusations.",
+      "sources": [
+        {
+          "title": "unfoldingWord Literal Text, pinned Revelation USFM",
+          "url": "https://git.door43.org/unfoldingWord/en_ult/raw/commit/5503040bd9f6ae034112f35992bc4f0f3fb99fc0/67-REV.usfm",
+          "evidence": "Inspected chapters 12–22 and q1/q2/q3 versus p/m markers. These encode modern editorial layout, not ancient manuscript punctuation. q markers sometimes encompass introductory or explanatory prose."
+        },
+        {
+          "title": "NRSVue Revelation 18, licensed edition on Bible Gateway",
+          "url": "https://www.biblegateway.com/passage/?search=Revelation+18&version=NRSVUE",
+          "evidence": "Poetry blocks contain 2b–3, 4b–8, 10b, 14, 16b–17a, 18b, 19b and 21b–24. Verse 20 is prose-formatted. Confirmed explicit HTML div.poetry for 14 and the utterance in 18."
+        },
+        {
+          "title": "Michael Kuykendall, The Twelve Visions of John, JETS 60.3 (2017), 533–555",
+          "url": "https://etsjets.org/wp-content/uploads/2017/09/files_JETS-PDFs_60_60-3_JETS_60_3-533-555_Kuykendall.pdf",
+          "evidence": "Discussion of hymns/doxologies gives chapter-18 units 2–3, 4–8, 10, 14, 16, 19–23; the broad unit inventory requires local separation of framing narration from utterance."
+        }
+      ],
+      "boundaryRule": "Inclusive original Greek word range; do not extend to the entire containing verse."
+    },
+    {
+      "id": "rev-poetry-18-4b-8",
+      "ref": "18:4b–8",
+      "status": "included",
+      "startWordId": "Rev.18.4.w009",
+      "endWordId": "Rev.18.8.w026",
+      "startGreek": "ἐξέλθατε",
+      "endGreek": "αὐτήν",
+      "kind": "judgment oracle",
+      "confidence": "high",
+      "reason": "Begin exelthate; the voice introduction at 18:4 words 1–8 remains prose despite ULT q1. Embedded self-boast in 18:7 stays within the oracle.",
+      "sources": [
+        {
+          "title": "unfoldingWord Literal Text, pinned Revelation USFM",
+          "url": "https://git.door43.org/unfoldingWord/en_ult/raw/commit/5503040bd9f6ae034112f35992bc4f0f3fb99fc0/67-REV.usfm",
+          "evidence": "Inspected chapters 12–22 and q1/q2/q3 versus p/m markers. These encode modern editorial layout, not ancient manuscript punctuation. q markers sometimes encompass introductory or explanatory prose."
+        },
+        {
+          "title": "NRSVue Revelation 18, licensed edition on Bible Gateway",
+          "url": "https://www.biblegateway.com/passage/?search=Revelation+18&version=NRSVUE",
+          "evidence": "Poetry blocks contain 2b–3, 4b–8, 10b, 14, 16b–17a, 18b, 19b and 21b–24. Verse 20 is prose-formatted. Confirmed explicit HTML div.poetry for 14 and the utterance in 18."
+        },
+        {
+          "title": "Michael Kuykendall, The Twelve Visions of John, JETS 60.3 (2017), 533–555",
+          "url": "https://etsjets.org/wp-content/uploads/2017/09/files_JETS-PDFs_60_60-3_JETS_60_3-533-555_Kuykendall.pdf",
+          "evidence": "Discussion of hymns/doxologies gives chapter-18 units 2–3, 4–8, 10, 14, 16, 19–23; the broad unit inventory requires local separation of framing narration from utterance."
+        }
+      ],
+      "boundaryRule": "Inclusive original Greek word range; do not extend to the entire containing verse."
+    },
+    {
+      "id": "rev-poetry-18-10b",
+      "ref": "18:10b",
+      "status": "included",
+      "startWordId": "Rev.18.10.w011",
+      "endWordId": "Rev.18.10.w028",
+      "startGreek": "οὐαὶ",
+      "endGreek": "σου",
+      "kind": "kings lament",
+      "confidence": "high",
+      "reason": "Begin the doubled ouai after legontes and include the one-hour judgment refrain.",
+      "sources": [
+        {
+          "title": "unfoldingWord Literal Text, pinned Revelation USFM",
+          "url": "https://git.door43.org/unfoldingWord/en_ult/raw/commit/5503040bd9f6ae034112f35992bc4f0f3fb99fc0/67-REV.usfm",
+          "evidence": "Inspected chapters 12–22 and q1/q2/q3 versus p/m markers. These encode modern editorial layout, not ancient manuscript punctuation. q markers sometimes encompass introductory or explanatory prose."
+        },
+        {
+          "title": "NRSVue Revelation 18, licensed edition on Bible Gateway",
+          "url": "https://www.biblegateway.com/passage/?search=Revelation+18&version=NRSVUE",
+          "evidence": "Poetry blocks contain 2b–3, 4b–8, 10b, 14, 16b–17a, 18b, 19b and 21b–24. Verse 20 is prose-formatted. Confirmed explicit HTML div.poetry for 14 and the utterance in 18."
+        },
+        {
+          "title": "Michael Kuykendall, The Twelve Visions of John, JETS 60.3 (2017), 533–555",
+          "url": "https://etsjets.org/wp-content/uploads/2017/09/files_JETS-PDFs_60_60-3_JETS_60_3-533-555_Kuykendall.pdf",
+          "evidence": "Discussion of hymns/doxologies gives chapter-18 units 2–3, 4–8, 10, 14, 16, 19–23; the broad unit inventory requires local separation of framing narration from utterance."
+        }
+      ],
+      "boundaryRule": "Inclusive original Greek word range; do not extend to the entire containing verse."
+    },
+    {
+      "id": "rev-poetry-18-14",
+      "ref": "18:14",
+      "status": "included",
+      "startWordId": "Rev.18.14.w001",
+      "endWordId": "Rev.18.14.w027",
+      "startGreek": "καὶ",
+      "endGreek": "εὑρήσουσιν",
+      "kind": "merchants lament",
+      "confidence": "high",
+      "reason": "Whole direct apostrophe contrasts departed desire and vanished luxury; no narrator introduction is present within this verse.",
+      "sources": [
+        {
+          "title": "NRSVue Revelation 18, licensed edition on Bible Gateway",
+          "url": "https://www.biblegateway.com/passage/?search=Revelation+18&version=NRSVUE",
+          "evidence": "Poetry blocks contain 2b–3, 4b–8, 10b, 14, 16b–17a, 18b, 19b and 21b–24. Verse 20 is prose-formatted. Confirmed explicit HTML div.poetry for 14 and the utterance in 18."
+        },
+        {
+          "title": "Michael Kuykendall, The Twelve Visions of John, JETS 60.3 (2017), 533–555",
+          "url": "https://etsjets.org/wp-content/uploads/2017/09/files_JETS-PDFs_60_60-3_JETS_60_3-533-555_Kuykendall.pdf",
+          "evidence": "Discussion of hymns/doxologies gives chapter-18 units 2–3, 4–8, 10, 14, 16, 19–23; the broad unit inventory requires local separation of framing narration from utterance."
+        },
+        {
+          "title": "unfoldingWord Literal Text, pinned Revelation USFM",
+          "url": "https://git.door43.org/unfoldingWord/en_ult/raw/commit/5503040bd9f6ae034112f35992bc4f0f3fb99fc0/67-REV.usfm",
+          "evidence": "Inspected chapters 12–22 and q1/q2/q3 versus p/m markers. These encode modern editorial layout, not ancient manuscript punctuation. q markers sometimes encompass introductory or explanatory prose."
+        }
+      ],
+      "boundaryRule": "Inclusive original Greek word range; do not extend to the entire containing verse.",
+      "disagreement": "ULT prints this verse without q markers; NRSVue explicitly uses a poetry block."
+    },
+    {
+      "id": "rev-poetry-18-16b-17a",
+      "ref": "18:16b–17a",
+      "status": "included",
+      "startWordId": "Rev.18.16.w002",
+      "endWordId": "Rev.18.17.w007",
+      "startGreek": "οὐαὶ",
+      "endGreek": "πλοῦτος",
+      "kind": "merchants lament",
+      "confidence": "high",
+      "reason": "Exclude legontes at 18:16; stop at ploutos in 18:17 before kai pas kybernetes starts the seafarers narrative.",
+      "sources": [
+        {
+          "title": "unfoldingWord Literal Text, pinned Revelation USFM",
+          "url": "https://git.door43.org/unfoldingWord/en_ult/raw/commit/5503040bd9f6ae034112f35992bc4f0f3fb99fc0/67-REV.usfm",
+          "evidence": "Inspected chapters 12–22 and q1/q2/q3 versus p/m markers. These encode modern editorial layout, not ancient manuscript punctuation. q markers sometimes encompass introductory or explanatory prose."
+        },
+        {
+          "title": "NRSVue Revelation 18, licensed edition on Bible Gateway",
+          "url": "https://www.biblegateway.com/passage/?search=Revelation+18&version=NRSVUE",
+          "evidence": "Poetry blocks contain 2b–3, 4b–8, 10b, 14, 16b–17a, 18b, 19b and 21b–24. Verse 20 is prose-formatted. Confirmed explicit HTML div.poetry for 14 and the utterance in 18."
+        },
+        {
+          "title": "Michael Kuykendall, The Twelve Visions of John, JETS 60.3 (2017), 533–555",
+          "url": "https://etsjets.org/wp-content/uploads/2017/09/files_JETS-PDFs_60_60-3_JETS_60_3-533-555_Kuykendall.pdf",
+          "evidence": "Discussion of hymns/doxologies gives chapter-18 units 2–3, 4–8, 10, 14, 16, 19–23; the broad unit inventory requires local separation of framing narration from utterance."
+        }
+      ],
+      "boundaryRule": "Inclusive original Greek word range; do not extend to the entire containing verse."
+    },
+    {
+      "id": "rev-poetry-18-18b",
+      "ref": "18:18b",
+      "status": "included",
+      "startWordId": "Rev.18.18.w010",
+      "endWordId": "Rev.18.18.w015",
+      "startGreek": "τίς",
+      "endGreek": "μεγάλῃ",
+      "kind": "seafarers lament acclamation",
+      "confidence": "medium",
+      "reason": "Include only the question tis homoia after legontes, a short lament utterance.",
+      "sources": [
+        {
+          "title": "NRSVue Revelation 18, licensed edition on Bible Gateway",
+          "url": "https://www.biblegateway.com/passage/?search=Revelation+18&version=NRSVUE",
+          "evidence": "Poetry blocks contain 2b–3, 4b–8, 10b, 14, 16b–17a, 18b, 19b and 21b–24. Verse 20 is prose-formatted. Confirmed explicit HTML div.poetry for 14 and the utterance in 18."
+        },
+        {
+          "title": "unfoldingWord Literal Text, pinned Revelation USFM",
+          "url": "https://git.door43.org/unfoldingWord/en_ult/raw/commit/5503040bd9f6ae034112f35992bc4f0f3fb99fc0/67-REV.usfm",
+          "evidence": "Inspected chapters 12–22 and q1/q2/q3 versus p/m markers. These encode modern editorial layout, not ancient manuscript punctuation. q markers sometimes encompass introductory or explanatory prose."
+        }
+      ],
+      "boundaryRule": "Inclusive original Greek word range; do not extend to the entire containing verse.",
+      "disagreement": "ULT leaves the question in prose; NRSVue explicitly encloses it in div.poetry. A one-line lament need not display parallel cola."
+    },
+    {
+      "id": "rev-poetry-18-19b",
+      "ref": "18:19b",
+      "status": "included",
+      "startWordId": "Rev.18.19.w014",
+      "endWordId": "Rev.18.19.w038",
+      "startGreek": "οὐαὶ",
+      "endGreek": "ἠρημώθη",
+      "kind": "seafarers lament",
+      "confidence": "high",
+      "reason": "Begin doubled ouai after legontes; dust-throwing and mourning report remain prose.",
+      "sources": [
+        {
+          "title": "unfoldingWord Literal Text, pinned Revelation USFM",
+          "url": "https://git.door43.org/unfoldingWord/en_ult/raw/commit/5503040bd9f6ae034112f35992bc4f0f3fb99fc0/67-REV.usfm",
+          "evidence": "Inspected chapters 12–22 and q1/q2/q3 versus p/m markers. These encode modern editorial layout, not ancient manuscript punctuation. q markers sometimes encompass introductory or explanatory prose."
+        },
+        {
+          "title": "NRSVue Revelation 18, licensed edition on Bible Gateway",
+          "url": "https://www.biblegateway.com/passage/?search=Revelation+18&version=NRSVUE",
+          "evidence": "Poetry blocks contain 2b–3, 4b–8, 10b, 14, 16b–17a, 18b, 19b and 21b–24. Verse 20 is prose-formatted. Confirmed explicit HTML div.poetry for 14 and the utterance in 18."
+        },
+        {
+          "title": "Michael Kuykendall, The Twelve Visions of John, JETS 60.3 (2017), 533–555",
+          "url": "https://etsjets.org/wp-content/uploads/2017/09/files_JETS-PDFs_60_60-3_JETS_60_3-533-555_Kuykendall.pdf",
+          "evidence": "Discussion of hymns/doxologies gives chapter-18 units 2–3, 4–8, 10, 14, 16, 19–23; the broad unit inventory requires local separation of framing narration from utterance."
+        }
+      ],
+      "boundaryRule": "Inclusive original Greek word range; do not extend to the entire containing verse."
+    },
+    {
+      "id": "rev-poetry-18-20",
+      "ref": "18:20",
+      "status": "included",
+      "startWordId": "Rev.18.20.w001",
+      "endWordId": "Rev.18.20.w022",
+      "startGreek": "εὐφραίνου",
+      "endGreek": "αὐτῆς",
+      "kind": "call to rejoice",
+      "confidence": "high",
+      "reason": "Separate counter-response calling heaven and holy ones to rejoice with a reason clause; keep separate from the lament’s speaker.",
+      "sources": [
+        {
+          "title": "unfoldingWord Literal Text, pinned Revelation USFM",
+          "url": "https://git.door43.org/unfoldingWord/en_ult/raw/commit/5503040bd9f6ae034112f35992bc4f0f3fb99fc0/67-REV.usfm",
+          "evidence": "Inspected chapters 12–22 and q1/q2/q3 versus p/m markers. These encode modern editorial layout, not ancient manuscript punctuation. q markers sometimes encompass introductory or explanatory prose."
+        },
+        {
+          "title": "Robert S. Smith, Songs of the Seer: The Purpose of Revelation’s Hymns, Themelios 43.2 (2018), 193–204",
+          "url": "https://www.thegospelcoalition.org/themelios/article/songs-of-the-seer-the-purpose-of-revelations-hymns/",
+          "evidence": "Opening inventory identifies 12:10–12, 15:2–4, 16:5–7 and the separate responses in 19:1–8. Notes distinguish singing from spoken acclamations, and identify 14:3 as a song whose words are not supplied. Footnote 1 reports a wider inventory including 13:4 and chapter 18; this is not adopted wholesale."
+        },
+        {
+          "title": "Michael Kuykendall, The Twelve Visions of John, JETS 60.3 (2017), 533–555",
+          "url": "https://etsjets.org/wp-content/uploads/2017/09/files_JETS-PDFs_60_60-3_JETS_60_3-533-555_Kuykendall.pdf",
+          "evidence": "Discussion of hymns/doxologies gives chapter-18 units 2–3, 4–8, 10, 14, 16, 19–23; the broad unit inventory requires local separation of framing narration from utterance."
+        },
+        {
+          "title": "NRSVue Revelation 18, licensed edition on Bible Gateway",
+          "url": "https://www.biblegateway.com/passage/?search=Revelation+18&version=NRSVUE",
+          "evidence": "Poetry blocks contain 2b–3, 4b–8, 10b, 14, 16b–17a, 18b, 19b and 21b–24. Verse 20 is prose-formatted. Confirmed explicit HTML div.poetry for 14 and the utterance in 18."
+        }
+      ],
+      "boundaryRule": "Inclusive original Greek word range; do not extend to the entire containing verse.",
+      "disagreement": "ULT marks q lines; NRSVue prints ordinary paragraph. Smith notes the call/praise/reason pattern here. Speaker attribution is not resolved by typography."
+    },
+    {
+      "id": "rev-poetry-18-21b-24",
+      "ref": "18:21b–24",
+      "status": "included",
+      "startWordId": "Rev.18.21.w016",
+      "endWordId": "Rev.18.24.w015",
+      "startGreek": "οὕτως",
+      "endGreek": "γῆς",
+      "kind": "final Babylon judgment oracle",
+      "confidence": "high",
+      "reason": "Begin houtos after legon. Repeated ou me ... eti clauses continue through the closing blood accusation. Millstone action stays prose.",
+      "sources": [
+        {
+          "title": "unfoldingWord Literal Text, pinned Revelation USFM",
+          "url": "https://git.door43.org/unfoldingWord/en_ult/raw/commit/5503040bd9f6ae034112f35992bc4f0f3fb99fc0/67-REV.usfm",
+          "evidence": "Inspected chapters 12–22 and q1/q2/q3 versus p/m markers. These encode modern editorial layout, not ancient manuscript punctuation. q markers sometimes encompass introductory or explanatory prose."
+        },
+        {
+          "title": "NRSVue Revelation 18, licensed edition on Bible Gateway",
+          "url": "https://www.biblegateway.com/passage/?search=Revelation+18&version=NRSVUE",
+          "evidence": "Poetry blocks contain 2b–3, 4b–8, 10b, 14, 16b–17a, 18b, 19b and 21b–24. Verse 20 is prose-formatted. Confirmed explicit HTML div.poetry for 14 and the utterance in 18."
+        },
+        {
+          "title": "Michael Kuykendall, The Twelve Visions of John, JETS 60.3 (2017), 533–555",
+          "url": "https://etsjets.org/wp-content/uploads/2017/09/files_JETS-PDFs_60_60-3_JETS_60_3-533-555_Kuykendall.pdf",
+          "evidence": "Discussion of hymns/doxologies gives chapter-18 units 2–3, 4–8, 10, 14, 16, 19–23; the broad unit inventory requires local separation of framing narration from utterance."
+        }
+      ],
+      "boundaryRule": "Inclusive original Greek word range; do not extend to the entire containing verse."
+    },
+    {
+      "id": "rev-poetry-19-1b-2",
+      "ref": "19:1b–2",
+      "status": "included",
+      "startWordId": "Rev.19.1.w013",
+      "endWordId": "Rev.19.2.w031",
+      "startGreek": "ἁλληλουϊά",
+      "endGreek": "αὐτῆς",
+      "kind": "hallelujah hymn",
+      "confidence": "high",
+      "reason": "Begin hallelouia after legonton, ending with the reason for vindication.",
+      "sources": [
+        {
+          "title": "unfoldingWord Literal Text, pinned Revelation USFM",
+          "url": "https://git.door43.org/unfoldingWord/en_ult/raw/commit/5503040bd9f6ae034112f35992bc4f0f3fb99fc0/67-REV.usfm",
+          "evidence": "Inspected chapters 12–22 and q1/q2/q3 versus p/m markers. These encode modern editorial layout, not ancient manuscript punctuation. q markers sometimes encompass introductory or explanatory prose."
+        },
+        {
+          "title": "NRSVue Revelation 19, licensed edition on Bible Gateway",
+          "url": "https://www.biblegateway.com/passage/?search=Revelation+19&version=NRSVUE",
+          "evidence": "Lyric blocks separate introductions and responses. The explanatory sentence at 19:8b follows the closed quotation and poetry block."
+        },
+        {
+          "title": "Robert S. Smith, Songs of the Seer: The Purpose of Revelation’s Hymns, Themelios 43.2 (2018), 193–204",
+          "url": "https://www.thegospelcoalition.org/themelios/article/songs-of-the-seer-the-purpose-of-revelations-hymns/",
+          "evidence": "Opening inventory identifies 12:10–12, 15:2–4, 16:5–7 and the separate responses in 19:1–8. Notes distinguish singing from spoken acclamations, and identify 14:3 as a song whose words are not supplied. Footnote 1 reports a wider inventory including 13:4 and chapter 18; this is not adopted wholesale."
+        }
+      ],
+      "boundaryRule": "Inclusive original Greek word range; do not extend to the entire containing verse."
+    },
+    {
+      "id": "rev-poetry-19-3b",
+      "ref": "19:3b",
+      "status": "included",
+      "startWordId": "Rev.19.3.w004",
+      "endWordId": "Rev.19.3.w014",
+      "startGreek": "ἁλληλουϊά",
+      "endGreek": "αἰώνων",
+      "kind": "hallelujah response",
+      "confidence": "high",
+      "reason": "Exclude second-speaking narration; include hallelouia and the smoke statement.",
+      "sources": [
+        {
+          "title": "unfoldingWord Literal Text, pinned Revelation USFM",
+          "url": "https://git.door43.org/unfoldingWord/en_ult/raw/commit/5503040bd9f6ae034112f35992bc4f0f3fb99fc0/67-REV.usfm",
+          "evidence": "Inspected chapters 12–22 and q1/q2/q3 versus p/m markers. These encode modern editorial layout, not ancient manuscript punctuation. q markers sometimes encompass introductory or explanatory prose."
+        },
+        {
+          "title": "NRSVue Revelation 19, licensed edition on Bible Gateway",
+          "url": "https://www.biblegateway.com/passage/?search=Revelation+19&version=NRSVUE",
+          "evidence": "Lyric blocks separate introductions and responses. The explanatory sentence at 19:8b follows the closed quotation and poetry block."
+        },
+        {
+          "title": "Robert S. Smith, Songs of the Seer: The Purpose of Revelation’s Hymns, Themelios 43.2 (2018), 193–204",
+          "url": "https://www.thegospelcoalition.org/themelios/article/songs-of-the-seer-the-purpose-of-revelations-hymns/",
+          "evidence": "Opening inventory identifies 12:10–12, 15:2–4, 16:5–7 and the separate responses in 19:1–8. Notes distinguish singing from spoken acclamations, and identify 14:3 as a song whose words are not supplied. Footnote 1 reports a wider inventory including 13:4 and chapter 18; this is not adopted wholesale."
+        }
+      ],
+      "boundaryRule": "Inclusive original Greek word range; do not extend to the entire containing verse."
+    },
+    {
+      "id": "rev-poetry-19-4b",
+      "ref": "19:4b",
+      "status": "included",
+      "startWordId": "Rev.19.4.w022",
+      "endWordId": "Rev.19.4.w023",
+      "startGreek": "ἀμήν",
+      "endGreek": "ἁλληλουϊά",
+      "kind": "brief liturgical acclamation",
+      "confidence": "high",
+      "reason": "Only amen hallelouia; elders falling and worshiping remain prose.",
+      "sources": [
+        {
+          "title": "unfoldingWord Literal Text, pinned Revelation USFM",
+          "url": "https://git.door43.org/unfoldingWord/en_ult/raw/commit/5503040bd9f6ae034112f35992bc4f0f3fb99fc0/67-REV.usfm",
+          "evidence": "Inspected chapters 12–22 and q1/q2/q3 versus p/m markers. These encode modern editorial layout, not ancient manuscript punctuation. q markers sometimes encompass introductory or explanatory prose."
+        },
+        {
+          "title": "NRSVue Revelation 19, licensed edition on Bible Gateway",
+          "url": "https://www.biblegateway.com/passage/?search=Revelation+19&version=NRSVUE",
+          "evidence": "Lyric blocks separate introductions and responses. The explanatory sentence at 19:8b follows the closed quotation and poetry block."
+        },
+        {
+          "title": "Robert S. Smith, Songs of the Seer: The Purpose of Revelation’s Hymns, Themelios 43.2 (2018), 193–204",
+          "url": "https://www.thegospelcoalition.org/themelios/article/songs-of-the-seer-the-purpose-of-revelations-hymns/",
+          "evidence": "Opening inventory identifies 12:10–12, 15:2–4, 16:5–7 and the separate responses in 19:1–8. Notes distinguish singing from spoken acclamations, and identify 14:3 as a song whose words are not supplied. Footnote 1 reports a wider inventory including 13:4 and chapter 18; this is not adopted wholesale."
+        }
+      ],
+      "boundaryRule": "Inclusive original Greek word range; do not extend to the entire containing verse."
+    },
+    {
+      "id": "rev-poetry-19-5b",
+      "ref": "19:5b",
+      "status": "included",
+      "startWordId": "Rev.19.5.w008",
+      "endWordId": "Rev.19.5.w024",
+      "startGreek": "αἰνεῖτε",
+      "endGreek": "μεγάλοι",
+      "kind": "call to praise",
+      "confidence": "high",
+      "reason": "Begin aineite after legousa, ending with small and great.",
+      "sources": [
+        {
+          "title": "unfoldingWord Literal Text, pinned Revelation USFM",
+          "url": "https://git.door43.org/unfoldingWord/en_ult/raw/commit/5503040bd9f6ae034112f35992bc4f0f3fb99fc0/67-REV.usfm",
+          "evidence": "Inspected chapters 12–22 and q1/q2/q3 versus p/m markers. These encode modern editorial layout, not ancient manuscript punctuation. q markers sometimes encompass introductory or explanatory prose."
+        },
+        {
+          "title": "NRSVue Revelation 19, licensed edition on Bible Gateway",
+          "url": "https://www.biblegateway.com/passage/?search=Revelation+19&version=NRSVUE",
+          "evidence": "Lyric blocks separate introductions and responses. The explanatory sentence at 19:8b follows the closed quotation and poetry block."
+        },
+        {
+          "title": "Robert S. Smith, Songs of the Seer: The Purpose of Revelation’s Hymns, Themelios 43.2 (2018), 193–204",
+          "url": "https://www.thegospelcoalition.org/themelios/article/songs-of-the-seer-the-purpose-of-revelations-hymns/",
+          "evidence": "Opening inventory identifies 12:10–12, 15:2–4, 16:5–7 and the separate responses in 19:1–8. Notes distinguish singing from spoken acclamations, and identify 14:3 as a song whose words are not supplied. Footnote 1 reports a wider inventory including 13:4 and chapter 18; this is not adopted wholesale."
+        }
+      ],
+      "boundaryRule": "Inclusive original Greek word range; do not extend to the entire containing verse."
+    },
+    {
+      "id": "rev-poetry-19-6b-8a",
+      "ref": "19:6b–8a",
+      "status": "included",
+      "startWordId": "Rev.19.6.w018",
+      "endWordId": "Rev.19.8.w008",
+      "startGreek": "ἁλληλουϊά",
+      "endGreek": "καθαρόν",
+      "kind": "wedding hymn",
+      "confidence": "high",
+      "reason": "Begin hallelouia; stop at katharon. Exclude the explanatory fine-linen gloss introduced by to gar.",
+      "sources": [
+        {
+          "title": "unfoldingWord Literal Text, pinned Revelation USFM",
+          "url": "https://git.door43.org/unfoldingWord/en_ult/raw/commit/5503040bd9f6ae034112f35992bc4f0f3fb99fc0/67-REV.usfm",
+          "evidence": "Inspected chapters 12–22 and q1/q2/q3 versus p/m markers. These encode modern editorial layout, not ancient manuscript punctuation. q markers sometimes encompass introductory or explanatory prose."
+        },
+        {
+          "title": "NRSVue Revelation 19, licensed edition on Bible Gateway",
+          "url": "https://www.biblegateway.com/passage/?search=Revelation+19&version=NRSVUE",
+          "evidence": "Lyric blocks separate introductions and responses. The explanatory sentence at 19:8b follows the closed quotation and poetry block."
+        },
+        {
+          "title": "Robert S. Smith, Songs of the Seer: The Purpose of Revelation’s Hymns, Themelios 43.2 (2018), 193–204",
+          "url": "https://www.thegospelcoalition.org/themelios/article/songs-of-the-seer-the-purpose-of-revelations-hymns/",
+          "evidence": "Opening inventory identifies 12:10–12, 15:2–4, 16:5–7 and the separate responses in 19:1–8. Notes distinguish singing from spoken acclamations, and identify 14:3 as a song whose words are not supplied. Footnote 1 reports a wider inventory including 13:4 and chapter 18; this is not adopted wholesale."
+        }
+      ],
+      "boundaryRule": "Inclusive original Greek word range; do not extend to the entire containing verse.",
+      "disagreement": "ULT assigns q1 even to the parenthetical explanation in 19:8b; NRSVue ends the lyric quotation before it. We treat this explanation as narrator prose."
+    },
+    {
+      "id": "rev-poetry-21-3b-4",
+      "ref": "21:3b–4",
+      "status": "included",
+      "startWordId": "Rev.21.3.w009",
+      "endWordId": "Rev.21.4.w026",
+      "startGreek": "ἰδοὺ",
+      "endGreek": "ἀπῆλθαν",
+      "kind": "restoration oracle",
+      "confidence": "high",
+      "reason": "Begin idou after legouses; repeated dwelling/presence and no-more clauses constitute a bounded salvation proclamation.",
+      "sources": [
+        {
+          "title": "NRSVue Revelation 21–22, licensed edition on Bible Gateway",
+          "url": "https://www.biblegateway.com/passage/?search=Revelation+21-22&version=NRSVUE",
+          "evidence": "Explicit HTML poetry blocks at 21:3b–4 and all of 22:17. Remaining final dialogue is prose; 22:20b is a separate response paragraph."
+        },
+        {
+          "title": "unfoldingWord Literal Text, pinned Revelation USFM",
+          "url": "https://git.door43.org/unfoldingWord/en_ult/raw/commit/5503040bd9f6ae034112f35992bc4f0f3fb99fc0/67-REV.usfm",
+          "evidence": "Inspected chapters 12–22 and q1/q2/q3 versus p/m markers. These encode modern editorial layout, not ancient manuscript punctuation. q markers sometimes encompass introductory or explanatory prose."
+        }
+      ],
+      "boundaryRule": "Inclusive original Greek word range; do not extend to the entire containing verse.",
+      "disagreement": "ULT has no q markers; NRSVue explicitly marks the proclamation as poetry. Continue using the pinned Greek text, not NRSVue variants."
+    },
+    {
+      "id": "rev-poetry-22-17",
+      "ref": "22:17",
+      "status": "included",
+      "startWordId": "Rev.22.17.w001",
+      "endWordId": "Rev.22.17.w023",
+      "startGreek": "καὶ",
+      "endGreek": "δωρεάν",
+      "kind": "liturgical invitation",
+      "confidence": "medium",
+      "reason": "The entire verse is a patterned invitation: Spirit/bride, hearer, thirsty, willing. Here the speaker formula is integral to the balanced lines, rather than an external vision-report introduction.",
+      "sources": [
+        {
+          "title": "NRSVue Revelation 21–22, licensed edition on Bible Gateway",
+          "url": "https://www.biblegateway.com/passage/?search=Revelation+21-22&version=NRSVUE",
+          "evidence": "Explicit HTML poetry blocks at 21:3b–4 and all of 22:17. Remaining final dialogue is prose; 22:20b is a separate response paragraph."
+        },
+        {
+          "title": "Knut Backhaus, Inspiration and Truth in the Book of Revelation, Biblical Annals 8.1 (2018), 71–91, p.85",
+          "url": "https://czasopisma.kul.pl/index.php/ba/article/download/2076/1998/8103",
+          "evidence": "Identifies 22:17 and 22:20 as concluding liturgical dialogue. Liturgical status supports the response category but alone does not prove sung lyrics or metrical poetry."
+        },
+        {
+          "title": "unfoldingWord Literal Text, pinned Revelation USFM",
+          "url": "https://git.door43.org/unfoldingWord/en_ult/raw/commit/5503040bd9f6ae034112f35992bc4f0f3fb99fc0/67-REV.usfm",
+          "evidence": "Inspected chapters 12–22 and q1/q2/q3 versus p/m markers. These encode modern editorial layout, not ancient manuscript punctuation. q markers sometimes encompass introductory or explanatory prose."
+        }
+      ],
+      "boundaryRule": "Inclusive original Greek word range; do not extend to the entire containing verse.",
+      "disagreement": "ULT is prose-formatted. NRSVue places all four invitation lines in a poetry block. Liturgical dialogue is supported; performance as a sung hymn is not asserted."
+    },
+    {
+      "id": "rev-poetry-22-20b",
+      "ref": "22:20b",
+      "status": "included",
+      "startWordId": "Rev.22.20.w008",
+      "endWordId": "Rev.22.20.w011",
+      "startGreek": "ἀμήν",
+      "endGreek": "Ἰησοῦ",
+      "kind": "liturgical response",
+      "confidence": "medium",
+      "reason": "Only amen through Iesou, the answering invocation; exclude the preceding testimony introduction and Jesus’ promise.",
+      "sources": [
+        {
+          "title": "NABRE Revelation 22, USCCB edition and notes",
+          "url": "https://bible.usccb.org/bible/revelation/22",
+          "evidence": "Note on 22:20 explicitly identifies the concluding invitation to Jesus as a liturgical refrain and prayer, comparing 1 Corinthians 16:22."
+        },
+        {
+          "title": "Knut Backhaus, Inspiration and Truth in the Book of Revelation, Biblical Annals 8.1 (2018), 71–91, p.85",
+          "url": "https://czasopisma.kul.pl/index.php/ba/article/download/2076/1998/8103",
+          "evidence": "Identifies 22:17 and 22:20 as concluding liturgical dialogue. Liturgical status supports the response category but alone does not prove sung lyrics or metrical poetry."
+        },
+        {
+          "title": "NRSVue Revelation 21–22, licensed edition on Bible Gateway",
+          "url": "https://www.biblegateway.com/passage/?search=Revelation+21-22&version=NRSVUE",
+          "evidence": "Explicit HTML poetry blocks at 21:3b–4 and all of 22:17. Remaining final dialogue is prose; 22:20b is a separate response paragraph."
+        }
+      ],
+      "boundaryRule": "Inclusive original Greek word range; do not extend to the entire containing verse.",
+      "disagreement": "Classified as brief liturgical refrain/prayer, not asserted to be a metrical or sung poem. NRSVue separates it as a response paragraph rather than a poetry block."
+    }
+  ],
+  "unmarkedCandidates": [
+    {
+      "ref": "Rev.1.8",
+      "reason": "Solemn divine self-declaration with triadic title, but ULT/NABRE prose and no independent song identification. Quotation alone is insufficient.",
+      "sources": [
+        {
+          "url": "https://git.door43.org/unfoldingWord/en_ult/src/commit/5503040bd9f6ae034112f35992bc4f0f3fb99fc0/67-REV.usfm",
+          "evidence": "No q markers at 1:8."
+        },
+        {
+          "url": "https://bible.usccb.org/bible/revelation/1",
+          "evidence": "Oracle printed as prose."
+        }
+      ],
+      "recommendation": "leave prose pending further specialist review"
+    },
+    {
+      "ref": "Rev.1.17b–18",
+      "reason": "Parallel self-identification and death/life antithesis are elevated language, but occur within a prose reassurance/commission.",
+      "sources": [
+        {
+          "url": "https://git.door43.org/unfoldingWord/en_ult/src/commit/5503040bd9f6ae034112f35992bc4f0f3fb99fc0/67-REV.usfm",
+          "evidence": "No q markers."
+        },
+        {
+          "url": "https://bible.usccb.org/bible/revelation/1",
+          "evidence": "Continuous prose speech."
+        }
+      ],
+      "recommendation": "leave prose"
+    },
+    {
+      "ref": "Rev.6.16b–17",
+      "reason": "Terrified collective cry combines scriptural allusions and rhetorical question; may be read as lament-like, but unlike 6:10 no corroborated hymn designation in consulted sources.",
+      "sources": [
+        {
+          "url": "https://git.door43.org/unfoldingWord/en_ult/src/commit/5503040bd9f6ae034112f35992bc4f0f3fb99fc0/67-REV.usfm",
+          "evidence": "No q markers."
+        },
+        {
+          "url": "https://bible.usccb.org/bible/revelation/6",
+          "evidence": "Cry printed inline."
+        }
+      ],
+      "recommendation": "leave prose"
+    },
+    {
+      "ref": "Rev.8.13b",
+      "reason": "Triple woe is a stylized prophetic announcement; repetition alone does not establish poetry.",
+      "sources": [
+        {
+          "url": "https://git.door43.org/unfoldingWord/en_ult/src/commit/5503040bd9f6ae034112f35992bc4f0f3fb99fc0/67-REV.usfm",
+          "evidence": "No q markers."
+        },
+        {
+          "url": "https://bible.usccb.org/bible/revelation/8",
+          "evidence": "Triple woe printed inline as warning."
+        }
+      ],
+      "recommendation": "leave prose"
+    },
+    {
+      "ref": "Rev.10.6–7",
+      "reason": "Creator formula and solemn oath may contain hymnic diction, but the unit is an oath/report with explanatory continuation; no q layout or independent hymn identification found.",
+      "sources": [
+        {
+          "url": "https://git.door43.org/unfoldingWord/en_ult/src/commit/5503040bd9f6ae034112f35992bc4f0f3fb99fc0/67-REV.usfm",
+          "evidence": "Chapter 10 has no q markers."
+        }
+      ],
+      "recommendation": "leave prose"
+    },
+    {
+      "ref": "Rev.5.14a response",
+      "startWordId": "Rev.5.14.w006",
+      "endWordId": "Rev.5.14.w006",
+      "reason": "Amen responds within a recognized hymn scene, but the consulted sources do not independently classify this single word as poetic. Scene membership alone is insufficient to distinguish hymn continuation from ordinary liturgical response.",
+      "sources": [
+        {
+          "url": "https://bible.usccb.org/bible/revelation/5",
+          "evidence": "Four creatures answer Amen after universal praise."
+        },
+        {
+          "url": "https://etsjets.org/wp-content/uploads/2017/09/files_JETS-PDFs_60_60-3_JETS_60_3-533-555_Kuykendall.pdf",
+          "evidence": "Hymnic scene range 5:8–14 includes its response."
+        }
+      ],
+      "recommendation": "leave prose; eligible for explicit later policy on liturgical responses",
+      "editorialJudgment": true
+    },
+    {
+      "ref": "14:7b",
+      "reason": "Call to worship has hymnic rhetoric but ULT/NRSVue give prose and the consulted core hymn inventory does not isolate it. Do not style automatically.",
+      "sources": [
+        "ult",
+        "nrsv14",
+        "smith"
+      ]
+    },
+    {
+      "ref": "14:8b",
+      "startWordId": "Rev.14.8.w006",
+      "endWordId": "Rev.14.8.w023",
+      "reason": "Doubled fallen and parallel 18:2 suggest a brief poetic oracle; Mareano reports a proclamation classification, not unambiguous poem status. Both inspected editions retain prose. Leave unmarked pending a broader oracle policy.",
+      "sources": [
+        "mareano",
+        "nrsv14",
+        "ult"
+      ]
+    },
+    {
+      "ref": "14:13b",
+      "reason": "Beatitude and Spirit response may be liturgical, but no positive poetry typography in inspected editions. Do not equate all beatitudes with poems.",
+      "sources": [
+        "nrsv14",
+        "ult"
+      ]
+    },
+    {
+      "ref": "19:17b–18",
+      "reason": "Prophetic banquet summons with repeated flesh clauses echoes Ezekiel but remains prose in inspected editions. Allusion and repetition alone do not settle genre.",
+      "sources": [
+        "nrsv19",
+        "ult"
+      ]
+    },
+    {
+      "ref": "22:11",
+      "startWordId": "Rev.22.11.w001",
+      "endWordId": "Rev.22.11.w020",
+      "reason": "Four balanced imperatives are a plausible short oracle, but both inspected editions print prose. Requires a defensible broader aphorism policy; no current inclusion.",
+      "sources": [
+        "nrsv21_22",
+        "ult"
+      ]
+    }
+  ],
+  "reviewHashes": {
+    "research/revelation/reviews/poetry-review-01-11.json": "e6dbe117c0df6ed46f85fbd5659c94904a368e2b15262d687c81fea4eae3fb64",
+    "research/revelation/reviews/poetry-review-12-22.json": "5b8401e3564439acd5373b658fb2e73fd3a2a0f4bc7533f8fbbf6c74c7154a1a"
+  },
+  "sourceWordCount": 1225
+}

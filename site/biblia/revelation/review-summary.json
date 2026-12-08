@@ -12357,7 +12357,10 @@
     "research/revelation/reviews/second-review-16-19.json": "4860e341c566cb12601b297678388f70a259b54db488ba88e4bacb480f82a2df",
     "research/revelation/reviews/source-order-12-22.json": "9212603f1d4711b44ce52ca862aa2696bdef28240ed8775ba7b28b62e3a4e281",
     "research/revelation/reviews/source-order-preparation-01-11.json": "de2307b697e83a6cbcbce168f7011af994693bf429f44dd9a86e6ae5fdf7d020",
-    "research/revelation/reviews/source-order-reading-01-11.json": "e67490ab2e99f57b65cb419fb41bfb31225f4582ef71d241d349f06b490b898f"
+    "research/revelation/reviews/source-order-reading-01-11.json": "e67490ab2e99f57b65cb419fb41bfb31225f4582ef71d241d349f06b490b898f",
+    "research/revelation/reviews/poetry-review-01-11.json": "e6dbe117c0df6ed46f85fbd5659c94904a368e2b15262d687c81fea4eae3fb64",
+    "research/revelation/reviews/poetry-review-12-22.json": "5b8401e3564439acd5373b658fb2e73fd3a2a0f4bc7533f8fbbf6c74c7154a1a",
+    "research/revelation/poetry-review.json": "add1577e9e11ed2a1add1f93d0722944d6cb105f7cc1dfb3b4cce37bdfccdadf"
   },
   "limitations": [
     "AI-assisted review is not specialist certification.",

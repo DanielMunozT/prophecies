@@ -1,0 +1,17 @@
+# Acerca de este libro {#about-this-book .unnumbered}
+
+Este libro reunirá las investigaciones y los hallazgos de Daniel Muñoz sobre el libro de Daniel.
+
+## Primer estudio {#first-study}
+
+El primer estudio previsto es **Daniel 8**. Los hallazgos se añadirán cuando estén listos para su publicación.
+
+## Estado de publicación {#publication-status}
+
+La estructura del libro está preparada. Todavía no se han publicado capítulos de investigación.
+
+## Leer Daniel {#read-daniel}
+
+[Abrir el lector de estudio](../../biblia/daniel/) para leer los doce capítulos, con identidades de las palabras hebreas y arameas, colores gramaticales, transliteración opcional y una concordancia de todo el libro. Esta edición inicial de estudio incluye sus fuentes, decisiones de traducción y límites de la revisión.
+
+[Ver ambos libros](../)

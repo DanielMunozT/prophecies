@@ -64,9 +64,6 @@
     if (state.selected) url.searchParams.set('word', state.selected);
     if (state.selected && state.lemma) url.searchParams.set('lemma', state.lemma);
     history.replaceState(null, '', url);
-    const other = new URL(language === 'en' ? './' : 'en.html', location.href);
-    other.search = url.search;
-    $('#language-switch').href = other.href;
   }
   function applyAppearance() {
     document.body.classList.remove('design-lectura', 'design-interlineal', 'design-subrayado');

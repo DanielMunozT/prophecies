@@ -12,8 +12,6 @@ The book structure is in place. No research chapters have been published yet.
 
 ## Read Daniel
 
-[Open the Spanish study reader](https://prophecies.munoz.app/biblia/daniel/) for all twelve chapters, with Hebrew and Aramaic word identities, grammatical colors, optional transliteration, and a concordance across the book. This initial editorial edition includes its sources, translation decisions, and review limitations.
-
-[Read Daniel in English](https://prophecies.munoz.app/biblia/daniel/en.html), with singular and plural forms of address and the same original-language concordance.
+[Open the study reader](../biblia/daniel/en.html) for all twelve chapters, with Hebrew and Aramaic word identities, grammatical colors, optional transliteration, and a concordance across the book. This initial study edition includes its sources, translation decisions, and review limitations.
 
 [Browse both books](../)

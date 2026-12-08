@@ -1,0 +1,17 @@
+# Acerca de este libro {#about-this-book .unnumbered}
+
+Este libro reunirá las investigaciones y los hallazgos de Daniel Muñoz sobre el libro de Apocalipsis.
+
+## Primer estudio {#first-study}
+
+El primer estudio previsto es **Apocalipsis 13**. Los hallazgos se añadirán cuando estén listos para su publicación.
+
+## Estado de publicación {#publication-status}
+
+La estructura del libro está preparada. Todavía no se han publicado capítulos de investigación.
+
+## Leer Apocalipsis {#read-revelation}
+
+[Abrir el lector de estudio](../../biblia/revelation/) para leer los veintidós capítulos, con identidades de las palabras griegas, colores gramaticales, transliteración opcional y una concordancia de todo el libro. Esta edición inicial de estudio incluye sus fuentes, decisiones de traducción y límites de la revisión.
+
+[Ver ambos libros](../)

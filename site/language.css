@@ -1,0 +1,8 @@
+.language-picker { display: inline-flex; align-items: center; gap: .6rem; font: 500 13px/1.4 system-ui, sans-serif; color: inherit; white-space: nowrap; }
+.language-picker select { font: inherit; color: inherit; background: #fff; border: 1px solid #bac7c3; border-radius: 6px; padding: .45rem 1.8rem .45rem .65rem; min-height: 36px; cursor: pointer; }
+.language-picker select:focus-visible { outline: 3px solid #296c83; outline-offset: 3px; }
+.header-actions { display: flex; align-items: center; gap: 1.5rem; flex-wrap: wrap; }
+.book-language-header { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: .9rem 1.25rem; margin-bottom: 1.5rem; border-bottom: 1px solid #d8e1e7; background: #f7f9fb; color: #152d42; position: relative; z-index: 1040; }
+.book-language-header a { color: inherit; font: 650 14px system-ui, sans-serif; text-decoration: none; }
+@media (max-width: 600px) { .header-actions { gap: .75rem; } .language-picker { font-size: 12px; gap: .4rem; } .site-header { flex-wrap: wrap; } .language-nav { justify-content: flex-end; margin-left: auto; } }
+@media print { .book-language-header, .language-picker { display: none !important; } }

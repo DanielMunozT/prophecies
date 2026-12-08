@@ -28,7 +28,6 @@
 @media print{.site-header,.book-tools,.design-bar,.reading-toolbar,.inspector,.bottom-nav,.below-reading,footer,.reading-bottom,.skip{display:none!important}body,main,.reading-card{background:white!important;color:black!important;margin:0!important;padding:0!important;border:0!important;box-shadow:none!important}.workspace{display:block}.passage{padding:1cm;font-size:12pt}.intro{padding:1cm 1cm 0}.word{break-inside:avoid}}
 
 .language-nav{display:flex;align-items:center;gap:24px;flex-wrap:wrap}
-.language-nav #language-switch{border-bottom:1px solid currentColor;padding-bottom:2px}
 @media(max-width:600px){.language-nav{gap:12px}}
 
 .translation .supplied{font-style:italic}

@@ -1,0 +1,5 @@
+body { font-size: 1.05rem; }
+main { line-height: 1.75; }
+h1, h2, h3, .quarto-title .title { font-family: Georgia, "Times New Roman", serif; }
+.quarto-title .title { letter-spacing: -0.025em; }
+a { text-underline-offset: 0.2em; }

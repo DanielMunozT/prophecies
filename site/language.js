@@ -9,7 +9,9 @@
     const path = url.pathname;
     const reader = path.match(/^\/biblia\/(daniel|revelation)\/(index\.html|en\.html|methodology(?:-en)?\.html)?$/);
     const study = path.match(/^\/(?:es\/)?(daniel|revelation)\/(.*)$/);
-    if (reader) {
+    if (/^\/biblia\/poetry-fonts(?:-en)?\.html$/.test(path)) {
+      url.pathname = '/biblia/poetry-fonts' + (target === 'en' ? '-en' : '') + '.html';
+    } else if (reader) {
       const methodology = (reader[2] || '').startsWith('methodology');
       url.pathname = `/biblia/${reader[1]}/` + (methodology
         ? (target === 'en' ? 'methodology-en.html' : 'methodology.html')

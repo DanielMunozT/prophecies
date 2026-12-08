@@ -43,6 +43,7 @@
     design: Object.hasOwn(descriptions, params.get('design')) ? params.get('design') : 'interlineal',
     pronunciation: params.get('pron') !== '0',
     color: params.get('color') !== '0',
+    poetryFont: ['sans','mono','condensed','hand'].includes(params.get('poetryFont')) ? params.get('poetryFont') : 'sans',
     large: params.get('size') === 'large',
     selected: data.words[params.get('word')] ? params.get('word') : null,
     group: null,
@@ -60,12 +61,15 @@
     url.searchParams.set('design', state.design);
     url.searchParams.set('pron', state.pronunciation ? '1' : '0');
     url.searchParams.set('color', state.color ? '1' : '0');
+    if (state.poetryFont !== 'sans') url.searchParams.set('poetryFont', state.poetryFont);
     if (state.large) url.searchParams.set('size', 'large');
     if (state.selected) url.searchParams.set('word', state.selected);
     if (state.selected && state.lemma) url.searchParams.set('lemma', state.lemma);
     history.replaceState(null, '', url);
   }
   function applyAppearance() {
+    document.body.dataset.poetryFont = state.poetryFont;
+    $('#poetry-font').value = state.poetryFont;
     document.body.classList.remove('design-lectura', 'design-interlineal', 'design-subrayado');
     document.body.classList.add('design-' + state.design);
     document.body.classList.toggle('has-pronunciation', state.pronunciation);
@@ -341,6 +345,7 @@
   ['#previous', '#previous-bottom'].forEach(id => $(id).addEventListener('click', () => navigate('Dan.' + (state.chapter - 1) + '.1')));
   ['#next', '#next-bottom'].forEach(id => $(id).addEventListener('click', () => navigate('Dan.' + (state.chapter + 1) + '.1')));
   document.querySelectorAll('[data-design]').forEach(b => b.addEventListener('click', () => {state.design = b.dataset.design; state.pronunciation = state.design !== 'lectura'; applyAppearance();}));
+  $('#poetry-font').addEventListener('change', event => {state.poetryFont = event.target.value; applyAppearance();});
   $('#pronunciation').addEventListener('change', event => {state.pronunciation = event.target.checked; applyAppearance();});
   $('#gender').addEventListener('change', event => {state.color = event.target.checked; applyAppearance();});
   $('#font-size').addEventListener('click', () => {state.large = !state.large; applyAppearance();});

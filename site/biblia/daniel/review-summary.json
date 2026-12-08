@@ -2070,7 +2070,7 @@
             "Dan.9.26",
             "Dan.9.27"
           ],
-          "issue": "Temporal relationships, syntax of final desolations clauses, and antecedents remain open. Sevens/septenas not converted into days or years; no historical identities assigned."
+          "issue": "Temporal relationships, syntax of final desolations clauses, and antecedents remain open. Sevens/semanas not converted into days or years; no historical identities assigned."
         },
         {
           "ref": "Dan.9.27",
@@ -7810,7 +7810,7 @@
     "research/daniel/reviews/fidelity/ch07a.json": "906789a934d9d34b28b33cfcf6b54ff137f0b8e434232980d290998809565f65",
     "research/daniel/reviews/fidelity/ch07b.json": "17386309e4d2fffd2463f650d817b0dc6a17bb04fc88dbcce45ab3bffc927390",
     "research/daniel/reviews/fidelity/ch08.json": "a72a388d3949861b258e8d23115047b41da908eba0156cc4341068ca843ae34d",
-    "research/daniel/reviews/fidelity/ch09.json": "f3f2b80f758f0d95c400e3090367503a32c298bc853c00206f0fdca2753d2f61",
+    "research/daniel/reviews/fidelity/ch09.json": "f764ba1873ef24423b7792cc2c559a40b44f88886ae4a3bd43ad649ad8c59d64",
     "research/daniel/reviews/fidelity/ch10.json": "a3fddfd0263fcf656af0dab3870d9af856053a77e977b3742821dd62b79e3076",
     "research/daniel/reviews/fidelity/ch11a.json": "487c302c4f6c61e409be603a79cc55bafa7abaf6ff6c75f0528991c025dbfca5",
     "research/daniel/reviews/fidelity/ch11b.json": "f898213b24a0d03413c7661e4eb52861852b84a0d9094187bb978b8bc614bd3a",
@@ -7823,8 +7823,8 @@
     "research/daniel/es/ch06.json": "50c7fc8ffd17e01aa08bef4b39cacc5f30e0d7128311a956b9a2bc3e61e3519c",
     "research/daniel/es/ch07.json": "4af69dc54eb42f9ae6dfbc3f1ae96306bdf4a47ce8af24a0131bac1f71b72c95",
     "research/daniel/es/ch08.json": "57654d030e211d08a18ed40c4c66e50c5eaee11b826ca54b56020697ea64df72",
-    "research/daniel/es/ch09.json": "76cb23690cdfeedcfb00cf2238b6bd8e964b241973dd31f04578ebfcea412788",
-    "research/daniel/es/ch10.json": "465540e6d5a1ed3e33ac73e6c84c2babb588533a132af3c0941599f2b864753b",
+    "research/daniel/es/ch09.json": "4aee696fc5be83784b22af522348627499529b12031b0cf08c70ba9d078179c8",
+    "research/daniel/es/ch10.json": "662b948762a82567398edae983904a1983b0088f51c81cc97357dba79443cd1a",
     "research/daniel/es/ch11.json": "3b08ee7e6adc9310710bcb90a90b0516b46d3985bb8368fa085832be9d0139ac",
     "research/daniel/es/ch12.json": "02c511fcc76bd19eb1cd3fe4bf62ca74a6e99376e4d9c98fedbf0a37b33870dd",
     "research/daniel/en/ch01.json": "b628361c92460cd44659ab4238161a1554b81c9ebb3b6c4a37bab75beb22b884",

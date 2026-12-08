@@ -5320,6 +5320,2481 @@
         "No full-book source-order transformation, public rebuild or export was run.",
         "No source/corpus morphology changed, and no theological interpretation added."
       ]
+    },
+    {
+      "schemaVersion": 1,
+      "reviewDate": "2026-12-07",
+      "status": "complete-bounded-coverage-audit",
+      "scope": "Daniel and Revelation, Spanish and English: source gender classifications, rendered black spans, explicit component links, and documented source discrepancies. Raw written corpus only; lexical noun decisions are in companion lexical reviews.",
+      "policy": "Preserve original wording, source order, raw morphology, and gender disagreements. Color source grammatical gender, never target-language agreement or inferred sex. Mixed spans may remain black unless independent parts can be grounded in source components.",
+      "baseline": {
+        "description": "Counts from generated readers before this audit fixes and lexical overlay; these are coverage categories, not counts of translation errors.",
+        "sourceComponentsByPartOfSpeechAndGender": {
+          "daniel": {
+            "N": {
+              "m": 1715,
+              "f": 515,
+              "b": 154,
+              "unmarked": 312,
+              "x": 7
+            },
+            "V": {
+              "m": 1033,
+              "f": 162,
+              "c": 145,
+              "unmarked": 128
+            },
+            "S": {
+              "m": 576,
+              "f": 47,
+              "c": 198,
+              "unmarked": 24
+            },
+            "A": {
+              "m": 193,
+              "f": 91,
+              "b": 45
+            },
+            "P": {
+              "m": 78,
+              "f": 18,
+              "c": 72,
+              "b": 12,
+              "unmarked": 1
+            },
+            "T": {
+              "unmarked": 1411
+            },
+            "C": {
+              "unmarked": 1278
+            },
+            "R": {
+              "unmarked": 1235
+            },
+            "D": {
+              "unmarked": 87
+            }
+          },
+          "revelation": {
+            "C": {
+              "unmarked": 1394
+            },
+            "V": {
+              "unmarked": 1168,
+              "m": 286,
+              "f": 62,
+              "n": 48
+            },
+            "N": {
+              "m": 1087,
+              "f": 892,
+              "n": 634
+            },
+            "E": {
+              "m": 819,
+              "f": 703,
+              "n": 486
+            },
+            "P": {
+              "unmarked": 708
+            },
+            "R": {
+              "m": 552,
+              "f": 143,
+              "n": 156,
+              "unmarked": 183
+            },
+            "A": {
+              "m": 64,
+              "f": 88,
+              "n": 49
+            },
+            "D": {
+              "unmarked": 243
+            },
+            "I": {
+              "unmarked": 56
+            },
+            "T": {
+              "unmarked": 6
+            }
+          }
+        },
+        "danielBothGenderComponents": 211,
+        "danielBothGenderNounComponents": 154,
+        "danielBothGenderNounIdentities": 24,
+        "allBothGenderNounIdentitiesCoveredByCompanionLexicalReviews": true,
+        "revelationBothCommonUnknownGenderComponents": 0,
+        "revelationUnmarkedNouns": 0,
+        "readerCoverage": {
+          "daniel-es": {
+            "blackNonemptySpansWithHomogeneousExplicitMasculineOrFeminineBasis": 0,
+            "sourceMasculineOrFeminineComponentsWithoutColoredTarget": 132,
+            "attachedToMixedBlackSpan": 109,
+            "withoutTargetBasis": 23,
+            "unsuppliedNonemptyBlackSpansWithEmptyBasis": 227
+          },
+          "daniel-en": {
+            "blackNonemptySpansWithHomogeneousExplicitMasculineOrFeminineBasis": 0,
+            "sourceMasculineOrFeminineComponentsWithoutColoredTarget": 163,
+            "attachedToMixedBlackSpan": 144,
+            "withoutTargetBasis": 19,
+            "unsuppliedNonemptyBlackSpansWithEmptyBasis": 237
+          },
+          "revelation-es": {
+            "blackNonemptySpansWithHomogeneousExplicitMasculineOrFeminineBasis": 0,
+            "sourceMasculineOrFeminineComponentsWithoutColoredTarget": 25,
+            "attachedToMixedBlackSpan": 2,
+            "withoutTargetBasis": 23,
+            "unsuppliedNonemptyBlackSpansWithEmptyBasis": 17
+          },
+          "revelation-en": {
+            "blackNonemptySpansWithHomogeneousExplicitMasculineOrFeminineBasis": 0,
+            "sourceMasculineOrFeminineComponentsWithoutColoredTarget": 26,
+            "attachedToMixedBlackSpan": 2,
+            "withoutTargetBasis": 24,
+            "unsuppliedNonemptyBlackSpansWithEmptyBasis": 6
+          }
+        }
+      },
+      "interpretation": {
+        "b": "Both-gender source category; not neuter. Lexically fixed exceptions receive separately documented editorial overlay only.",
+        "c": "Common grammatical gender, notably first-person forms. Do not infer speaker sex.",
+        "n": "Greek grammatical neuter remains black.",
+        "unmarked": "Often grammatical categories without gender. All 312 Daniel unmarked nouns are proper names; none should be assigned gender from referent sex. Revelation finite/infinitive verb absence is expected.",
+        "x": "Seven Daniel Aramaic inscription tokens Nxxxa: A4484 three, A8625 b two, A6537 b two. Unknown or unspecified is not neuter.",
+        "mixed": "Whole target phrase may represent noun plus a differently gendered suffix. Black is legitimate conservative rendering unless explicit independent spans can be authored.",
+        "unrepresented": "Repeated/shared articles, absorbed grammatical material, and lexical nouns serving as prepositions can lack independent colored spans without being omissions."
+      },
+      "implementedChanges": {
+        "danielExplicitPronounComponentCorrections": [
+          {
+            "language": "es",
+            "ref": "Dan.9.18",
+            "groupId": "Dan.9.18.g21",
+            "text": "ti",
+            "wordId": "27FpW",
+            "oldComponentIndex": 1,
+            "newComponentIndex": 2
+          },
+          {
+            "language": "es",
+            "ref": "Dan.3.14",
+            "groupId": "Dan.3.14.g9",
+            "text": "vosotros",
+            "wordId": "274VF",
+            "oldComponentIndex": 0,
+            "newComponentIndex": 1
+          },
+          {
+            "language": "es",
+            "ref": "Dan.7.10",
+            "groupId": "Dan.7.10.g10",
+            "text": "le",
+            "wordId": "27uo8",
+            "oldComponentIndex": 0,
+            "newComponentIndex": 1
+          },
+          {
+            "language": "es",
+            "ref": "Dan.7.15",
+            "groupId": "Dan.7.15.g9",
+            "text": "me",
+            "wordId": "27nWS",
+            "oldComponentIndex": 0,
+            "newComponentIndex": 1
+          },
+          {
+            "language": "es",
+            "ref": "Dan.7.16",
+            "groupId": "Dan.7.16.g16",
+            "text": "me",
+            "wordId": "27miQ",
+            "oldComponentIndex": 0,
+            "newComponentIndex": 1
+          },
+          {
+            "language": "es",
+            "ref": "Dan.7.19",
+            "groupId": "Dan.7.19.g15",
+            "text": "cuyos",
+            "wordId": "27X85",
+            "oldComponentIndex": 0,
+            "newComponentIndex": 1
+          },
+          {
+            "language": "es",
+            "ref": "Dan.7.28",
+            "groupId": "Dan.7.28.g9",
+            "text": "me",
+            "wordId": "27nEL",
+            "oldComponentIndex": 0,
+            "newComponentIndex": 1
+          },
+          {
+            "language": "es",
+            "ref": "Dan.8.4",
+            "groupId": "Dan.8.4.g12",
+            "text": "él,",
+            "wordId": "27kox",
+            "oldComponentIndex": 1,
+            "newComponentIndex": 2
+          },
+          {
+            "language": "es",
+            "ref": "Dan.8.7",
+            "groupId": "Dan.8.7.g18",
+            "text": "él.",
+            "wordId": "27Y2D",
+            "oldComponentIndex": 1,
+            "newComponentIndex": 2
+          },
+          {
+            "language": "es",
+            "ref": "Dan.8.18",
+            "groupId": "Dan.8.18.g9",
+            "text": "me",
+            "wordId": "27nTA",
+            "oldComponentIndex": 1,
+            "newComponentIndex": 2
+          },
+          {
+            "language": "es",
+            "ref": "Dan.9.12",
+            "groupId": "Dan.9.12.g9",
+            "text": "nos",
+            "wordId": "27ZsB",
+            "oldComponentIndex": 0,
+            "newComponentIndex": 1
+          },
+          {
+            "language": "es",
+            "ref": "Dan.9.16",
+            "groupId": "Dan.9.16.g21",
+            "text": "nos",
+            "wordId": "27vUK",
+            "oldComponentIndex": 0,
+            "newComponentIndex": 1
+          },
+          {
+            "language": "en",
+            "ref": "Dan.7.10",
+            "groupId": "Dan.7.10.g10",
+            "text": "him,",
+            "wordId": "27uo8",
+            "oldComponentIndex": 0,
+            "newComponentIndex": 1
+          },
+          {
+            "language": "en",
+            "ref": "Dan.7.13",
+            "groupId": "Dan.7.13.g20",
+            "text": "him",
+            "wordId": "27ySc",
+            "oldComponentIndex": 0,
+            "newComponentIndex": 1
+          },
+          {
+            "language": "en",
+            "ref": "Dan.7.15",
+            "groupId": "Dan.7.15.g9",
+            "text": "me.",
+            "wordId": "27nWS",
+            "oldComponentIndex": 0,
+            "newComponentIndex": 1
+          },
+          {
+            "language": "en",
+            "ref": "Dan.7.16",
+            "groupId": "Dan.7.16.g16",
+            "text": "me",
+            "wordId": "27miQ",
+            "oldComponentIndex": 0,
+            "newComponentIndex": 1
+          },
+          {
+            "language": "en",
+            "ref": "Dan.7.23",
+            "groupId": "Dan.7.23.g19",
+            "text": "it",
+            "wordId": "27uDX",
+            "oldComponentIndex": 1,
+            "newComponentIndex": 2
+          },
+          {
+            "language": "en",
+            "ref": "Dan.7.23",
+            "groupId": "Dan.7.23.g20",
+            "text": "it.",
+            "wordId": "27xoq",
+            "oldComponentIndex": 1,
+            "newComponentIndex": 2
+          },
+          {
+            "language": "en",
+            "ref": "Dan.7.28",
+            "groupId": "Dan.7.28.g9",
+            "text": "me",
+            "wordId": "27nEL",
+            "oldComponentIndex": 0,
+            "newComponentIndex": 1
+          },
+          {
+            "language": "en",
+            "ref": "Dan.8.4",
+            "groupId": "Dan.8.4.g12",
+            "text": "it,",
+            "wordId": "27kox",
+            "oldComponentIndex": 1,
+            "newComponentIndex": 2
+          },
+          {
+            "language": "en",
+            "ref": "Dan.8.7",
+            "groupId": "Dan.8.7.g18",
+            "text": "it.",
+            "wordId": "27Y2D",
+            "oldComponentIndex": 1,
+            "newComponentIndex": 2
+          },
+          {
+            "language": "en",
+            "ref": "Dan.8.7",
+            "groupId": "Dan.8.7.g19",
+            "text": "it",
+            "wordId": "27Meo",
+            "oldComponentIndex": 1,
+            "newComponentIndex": 2
+          },
+          {
+            "language": "en",
+            "ref": "Dan.8.7",
+            "groupId": "Dan.8.7.g21",
+            "text": "it;",
+            "wordId": "27Nsn",
+            "oldComponentIndex": 1,
+            "newComponentIndex": 2
+          },
+          {
+            "language": "en",
+            "ref": "Dan.8.18",
+            "groupId": "Dan.8.18.g9",
+            "text": "me",
+            "wordId": "27nTA",
+            "oldComponentIndex": 1,
+            "newComponentIndex": 2
+          },
+          {
+            "language": "en",
+            "ref": "Dan.9.4",
+            "groupId": "Dan.9.4.g15",
+            "text": "him",
+            "wordId": "27C5P",
+            "oldComponentIndex": 1,
+            "newComponentIndex": 2
+          },
+          {
+            "language": "en",
+            "ref": "Dan.9.7",
+            "groupId": "Dan.9.7.g21",
+            "text": "them",
+            "wordId": "27kiJ",
+            "oldComponentIndex": 0,
+            "newComponentIndex": 1
+          },
+          {
+            "language": "en",
+            "ref": "Dan.9.12",
+            "groupId": "Dan.9.12.g9",
+            "text": "us,",
+            "wordId": "27ZsB",
+            "oldComponentIndex": 0,
+            "newComponentIndex": 1
+          },
+          {
+            "language": "en",
+            "ref": "Dan.9.16",
+            "groupId": "Dan.9.16.g21",
+            "text": "us.",
+            "wordId": "27vUK",
+            "oldComponentIndex": 0,
+            "newComponentIndex": 1
+          }
+        ],
+        "danielExplicitPronounCorrectionCount": 28,
+        "rationale": "Already separated target pronouns were incorrectly linked to a noun, verb, or particle instead of their independently identifiable pronominal suffix. Final object it was changed without changing earlier subject it. First-person me/us now derive common gender rather than incorrectly inheriting masculine verb gender.",
+        "revelation": [
+          {
+            "ref": "Rev.13.1",
+            "groupId": "Rev.13.1.g27",
+            "languages": [
+              "es",
+              "en"
+            ],
+            "change": "Explicitly bind blasfemia./blasphemy. to Rev.13.1.w027 component 0 (feminine), excluding neuter name w026. Leave genitive helper de/of without gender basis.",
+            "wordingUnchanged": true
+          },
+          {
+            "ref": "Rev.21.16",
+            "language": "es",
+            "groupIds": [
+              "Rev.21.16.g19",
+              "Rev.21.16.g20"
+            ],
+            "change": "Bind existing doce to w021 component0 (neuter), existing mil to w022 component0 (feminine).",
+            "wordingUnchanged": true
+          }
+        ],
+        "rootImplementedNounSuffixSplit": {
+          "ref": "Dan.11.5",
+          "groupId": "Dan.11.5.g10",
+          "languages": [
+            "es",
+            "en"
+          ],
+          "wordId": "27jfK",
+          "change": "Separate Su/his onto masculine possessive suffix component1; dominio/dominion onto reviewed feminine H4475 noun component0. Root performed this edit after coverage inspection.",
+          "wordingUnchanged": true
+        }
+      },
+      "reviewedLexicalOverlayCoverage": {
+        "nounOccurrences": 20,
+        "languages": [
+          "es",
+          "en"
+        ],
+        "initialMixedResidualPerLanguage": 1,
+        "residual": {
+          "ref": "Dan.11.5",
+          "wordId": "27jfK",
+          "lemma": "H:4475",
+          "resolution": "Explicit noun/possessive split performed by root; remaining nineteen already have independently colored noun or homogeneous span."
+        }
+      },
+      "preservedCases": [
+        {
+          "ref": "Rev.21.16",
+          "language": "en",
+          "case": "Combined 12,000 represents neuter twelve plus feminine thousands; leave mixed black because target has no separate readable original-word portions."
+        },
+        {
+          "ref": "Dan.1.10",
+          "case": "mi señor / my lord combines common first-person suffix and masculine noun. Conservative black whole span is not automatically an error; explicit manual split can improve granularity."
+        },
+        {
+          "ref": "Dan.3.15",
+          "case": "mis manos / my hands similarly combines common possessive and feminine noun; possible future explicit split, without forced agreement."
+        },
+        {
+          "ref": "Dan.7.23",
+          "wordIds": [
+            "27FMs",
+            "27U8L"
+          ],
+          "case": "Existing notes withhold color for Thus source adjective Aampa and all source verb Vqi3fs; suspect raw analyses are preserved instead of silently applied."
+        },
+        {
+          "ref": "Rev.15.6",
+          "case": "Source λίθον is masculine stone; clean/bright adjectives carry source neuter ANS tags and remain black. Existing note explains ambiguous -ον analysis. No automatic agreement repair; black follows retained source n, not a special withholding mechanism."
+        }
+      ],
+      "unresolvedSourceIssues": [
+        {
+          "ref": "Dan.4.23",
+          "wordId": "27v3n",
+          "lemma": "A:5732",
+          "surface": "עִדָּנִין",
+          "morph": "AAcbsa",
+          "issue": "Times is anomalously classified cardinal numeral, both, singular, whereas other occurrences are noun masculine plural and BDB classifies the lexeme noun masculine. This lies outside the noun-b overlay scope.",
+          "action": "Documented only; no source or display annotation changed. Requires separate word-level morphology review.",
+          "evidenceUrl": "https://biblehub.com/bdb/5732.htm"
+        }
+      ],
+      "verification": {
+        "chapterGroupWordingAndOrderIdenticalToHEAD": true,
+        "allExplicitPartsConcatenateToOriginalText": true,
+        "filesChecked": [
+          "research/daniel/en/ch07.json",
+          "research/daniel/en/ch08.json",
+          "research/daniel/en/ch09.json",
+          "research/daniel/en/ch11.json",
+          "research/daniel/es/ch03.json",
+          "research/daniel/es/ch07.json",
+          "research/daniel/es/ch08.json",
+          "research/daniel/es/ch09.json",
+          "research/daniel/es/ch11.json",
+          "research/revelation/en/ch13.json",
+          "research/revelation/es/ch13.json",
+          "research/revelation/es/ch21.json"
+        ],
+        "rawCorpusUnmodifiedByThisAgent": true,
+        "generatedReadersNotRebuiltByThisAgent": true,
+        "buildOwner": "root agent"
+      },
+      "limitations": [
+        "Mechanical complete coverage plus bounded manual alignment review is not an exhaustive linguistic edition or independent human philological review.",
+        "Do not require every original component to have an independently colored target when the target phrase cannot locate it unambiguously.",
+        "No attempt made to infer proper-name gender, first-person sex, or normalize neighboring words to a noun lexical classification.",
+        "Revelation zero unmarked nouns does not certify every raw Greek annotation; documented discrepancies remain visible."
+      ],
+      "sources": [
+        {
+          "title": "Open Scriptures Hebrew morphology codes",
+          "url": "https://hb.openscriptures.org/parsing/HebrewMorphologyCodes.html"
+        },
+        {
+          "title": "BDB Aramaic iddan lexical entry",
+          "url": "https://biblehub.com/bdb/5732.htm"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "scope": "Nine assigned Hebrew noun lemmas tagged b in the pinned Daniel written corpus; lexical classification only, not agreement interpretation.",
+      "reviewDate": "2026-12-07",
+      "reviewer": "AI lexical review agent A",
+      "status": "complete",
+      "corpusSha256": "f1b1d1d1085574891dc6772de0e71aab946e7fcf65883639f6cfbc96bd2fcc77",
+      "policy": "Preserve raw source morphology. A reviewed lexical overlay may replace a broad b noun display classification only when the consulted lexicon gives a specific lexical gender without a qualifying alternative. Never propagate noun gender to verbs, adjectives, pronouns, suffixes, or other components. Retain debated and explicitly variable lemmas as b.",
+      "summary": {
+        "lemmasReviewed": 9,
+        "writtenOccurrencesReviewed": 112,
+        "overlayLemmaKeys": [
+          "H:7161 a"
+        ],
+        "overlayOccurrences": 9,
+        "retainedLemmaKeys": [
+          "H:3027",
+          "H:776",
+          "H:3956",
+          "H:6440",
+          "H:7307",
+          "H:5869 a",
+          "H:6635 a",
+          "H:6256"
+        ]
+      },
+      "entries": [
+        {
+          "lemmaKey": "H:3027",
+          "headwordTransliteration": "yad",
+          "gloss": "hand",
+          "sourceGender": "b",
+          "writtenOccurrenceCount": 16,
+          "lexicalEvidenceGender": "feminine, with masculine uses",
+          "recommendation": "b",
+          "decision": "retain-source",
+          "reason": "Retain the broad source category because the lexicon explicitly recognizes masculine usage; do not recolor all instances feminine.",
+          "exceptionsOrQualifiedExamples": [
+            "Exodus 17:12"
+          ],
+          "sources": [
+            {
+              "title": "Brown-Driver-Briggs, yad",
+              "url": "https://biblehub.com/bdb/3027.htm",
+              "evidence": "BDB describes the noun as feminine and explicitly notes a masculine use at Exodus 17:12; its heading also discusses several masculine-predicate constructions."
+            }
+          ],
+          "occurrences": [
+            {
+              "wordId": "2737c",
+              "reference": "Dan.1.2",
+              "componentIndex": 1,
+              "code": "Ncbsc",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "27xxn",
+              "reference": "Dan.1.20",
+              "componentIndex": 0,
+              "code": "Ncbpa",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "27VkX",
+              "reference": "Dan.8.4",
+              "componentIndex": 1,
+              "code": "Ncbsc",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "275cU",
+              "reference": "Dan.8.7",
+              "componentIndex": 1,
+              "code": "Ncbsc",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "27QBD",
+              "reference": "Dan.8.25",
+              "componentIndex": 1,
+              "code": "Ncbsc",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "27Npq",
+              "reference": "Dan.8.25",
+              "componentIndex": 0,
+              "code": "Ncbsa",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "27M3R",
+              "reference": "Dan.9.10",
+              "componentIndex": 1,
+              "code": "Ncbsc",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "27kTv",
+              "reference": "Dan.9.15",
+              "componentIndex": 1,
+              "code": "Ncbsa",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "27m2R",
+              "reference": "Dan.10.4",
+              "componentIndex": 0,
+              "code": "Ncbsc",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "27eZb",
+              "reference": "Dan.10.10",
+              "componentIndex": 0,
+              "code": "Ncbsa",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "27ia1",
+              "reference": "Dan.10.10",
+              "componentIndex": 0,
+              "code": "Ncbdc",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "27fGo",
+              "reference": "Dan.11.11",
+              "componentIndex": 1,
+              "code": "Ncbsc",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "27sGy",
+              "reference": "Dan.11.16",
+              "componentIndex": 1,
+              "code": "Ncbsc",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "27Gbr",
+              "reference": "Dan.11.41",
+              "componentIndex": 1,
+              "code": "Ncbsc",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "27XT1",
+              "reference": "Dan.11.42",
+              "componentIndex": 0,
+              "code": "Ncbsc",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "27CiC",
+              "reference": "Dan.12.7",
+              "componentIndex": 0,
+              "code": "Ncbsc",
+              "sourceGender": "b"
+            }
+          ]
+        },
+        {
+          "lemmaKey": "H:776",
+          "headwordTransliteration": "erets",
+          "gloss": "earth, land",
+          "sourceGender": "b",
+          "writtenOccurrenceCount": 20,
+          "lexicalEvidenceGender": "feminine and, rarely, masculine",
+          "recommendation": "b",
+          "decision": "retain-source",
+          "reason": "Retain both-gender classification, despite feminine predominance.",
+          "exceptionsOrQualifiedExamples": [
+            "Genesis 13:16"
+          ],
+          "sources": [
+            {
+              "title": "Brown-Driver-Briggs, erets",
+              "url": "https://biblehub.com/bdb/776.htm",
+              "evidence": "BDB explicitly lists both genders, with Genesis 13:16 as an example for the less frequent masculine category."
+            }
+          ],
+          "occurrences": [
+            {
+              "wordId": "27yw4",
+              "reference": "Dan.1.2",
+              "componentIndex": 0,
+              "code": "Ncbsc",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "27kqz",
+              "reference": "Dan.8.5",
+              "componentIndex": 1,
+              "code": "Ncbsa",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "27C7D",
+              "reference": "Dan.8.5",
+              "componentIndex": 1,
+              "code": "Ncbsa",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "27h5c",
+              "reference": "Dan.8.7",
+              "componentIndex": 0,
+              "code": "Ncbsa",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "27eRW",
+              "reference": "Dan.8.10",
+              "componentIndex": 0,
+              "code": "Ncbsa",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "27mju",
+              "reference": "Dan.8.12",
+              "componentIndex": 0,
+              "code": "Ncbsa",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "275PZ",
+              "reference": "Dan.8.18",
+              "componentIndex": 0,
+              "code": "Ncbsa",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "27HT2",
+              "reference": "Dan.9.6",
+              "componentIndex": 1,
+              "code": "Ncbsa",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "27pbQ",
+              "reference": "Dan.9.7",
+              "componentIndex": 1,
+              "code": "Ncbpa",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "27b9d",
+              "reference": "Dan.9.15",
+              "componentIndex": 1,
+              "code": "Ncbsc",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "271B3",
+              "reference": "Dan.10.9",
+              "componentIndex": 0,
+              "code": "Ncbsa",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "275Jk",
+              "reference": "Dan.10.15",
+              "componentIndex": 0,
+              "code": "Ncbsa",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "27VX2",
+              "reference": "Dan.11.16",
+              "componentIndex": 1,
+              "code": "Ncbsc",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "27sDg",
+              "reference": "Dan.11.19",
+              "componentIndex": 0,
+              "code": "Ncbsc",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "279Gq",
+              "reference": "Dan.11.28",
+              "componentIndex": 0,
+              "code": "Ncbsc",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "27bCg",
+              "reference": "Dan.11.28",
+              "componentIndex": 1,
+              "code": "Ncbsc",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "27zfB",
+              "reference": "Dan.11.40",
+              "componentIndex": 1,
+              "code": "Ncbpa",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "27CvK",
+              "reference": "Dan.11.41",
+              "componentIndex": 1,
+              "code": "Ncbsc",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "273Mm",
+              "reference": "Dan.11.42",
+              "componentIndex": 1,
+              "code": "Ncbpa",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "27zXt",
+              "reference": "Dan.11.42",
+              "componentIndex": 1,
+              "code": "Ncbsc",
+              "sourceGender": "b"
+            }
+          ]
+        },
+        {
+          "lemmaKey": "H:3956",
+          "headwordTransliteration": "lashon",
+          "gloss": "tongue, language",
+          "sourceGender": "b",
+          "writtenOccurrenceCount": 1,
+          "lexicalEvidenceGender": "masculine and, more often, feminine",
+          "recommendation": "b",
+          "decision": "retain-source",
+          "reason": "Retain both-gender classification.",
+          "exceptionsOrQualifiedExamples": [
+            "Joshua 7:21",
+            "Isaiah 28:11"
+          ],
+          "sources": [
+            {
+              "title": "Brown-Driver-Briggs, lashon",
+              "url": "https://biblehub.com/bdb/3956.htm",
+              "evidence": "BDB explicitly gives masculine (Joshua 7:21) and more frequent feminine (Isaiah 28:11)."
+            }
+          ],
+          "occurrences": [
+            {
+              "wordId": "27L4k",
+              "reference": "Dan.1.4",
+              "componentIndex": 1,
+              "code": "Ncbsc",
+              "sourceGender": "b"
+            }
+          ]
+        },
+        {
+          "lemmaKey": "H:6440",
+          "headwordTransliteration": "panim",
+          "gloss": "face, presence",
+          "sourceGender": "b",
+          "writtenOccurrenceCount": 33,
+          "lexicalEvidenceGender": "masculine and feminine",
+          "recommendation": "b",
+          "decision": "retain-source",
+          "reason": "Retain both-gender classification; do not infer a fixed gender from a translated prepositional use such as before.",
+          "exceptionsOrQualifiedExamples": [],
+          "sources": [
+            {
+              "title": "Brown-Driver-Briggs, panim",
+              "url": "https://biblehub.com/bdb/6440.htm",
+              "evidence": "BDB gives both genders for the plural noun; it discusses exceptional agreement and the edge sense. The web transcription has a garbled reference in the heading, so no exact reference is asserted for that particular exception."
+            }
+          ],
+          "occurrences": [
+            {
+              "wordId": "2787B",
+              "reference": "Dan.1.5",
+              "componentIndex": 1,
+              "code": "Ncbpc",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "27C32",
+              "reference": "Dan.1.9",
+              "componentIndex": 1,
+              "code": "Ncbpc",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "27AxB",
+              "reference": "Dan.1.10",
+              "componentIndex": 0,
+              "code": "Ncbpc",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "27U4a",
+              "reference": "Dan.1.13",
+              "componentIndex": 1,
+              "code": "Ncbpc",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "27kDf",
+              "reference": "Dan.1.18",
+              "componentIndex": 1,
+              "code": "Ncbpc",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "2768C",
+              "reference": "Dan.1.19",
+              "componentIndex": 1,
+              "code": "Ncbpc",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "27d3U",
+              "reference": "Dan.2.2",
+              "componentIndex": 1,
+              "code": "Ncbpc",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "27iQU",
+              "reference": "Dan.8.3",
+              "componentIndex": 1,
+              "code": "Ncbpc",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "27kox",
+              "reference": "Dan.8.4",
+              "componentIndex": 1,
+              "code": "Ncbpc",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "27sCL",
+              "reference": "Dan.8.5",
+              "componentIndex": 0,
+              "code": "Ncbpc",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "27trS",
+              "reference": "Dan.8.6",
+              "componentIndex": 1,
+              "code": "Ncbpc",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "27Y2D",
+              "reference": "Dan.8.7",
+              "componentIndex": 1,
+              "code": "Ncbpc",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "27iXF",
+              "reference": "Dan.8.17",
+              "componentIndex": 0,
+              "code": "Ncbpc",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "27MaF",
+              "reference": "Dan.8.18",
+              "componentIndex": 0,
+              "code": "Ncbpc",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "27u6M",
+              "reference": "Dan.8.23",
+              "componentIndex": 0,
+              "code": "Ncbpa",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "27ixo",
+              "reference": "Dan.9.3",
+              "componentIndex": 0,
+              "code": "Ncbpc",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "279hc",
+              "reference": "Dan.9.7",
+              "componentIndex": 1,
+              "code": "Ncbpa",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "27s2X",
+              "reference": "Dan.9.8",
+              "componentIndex": 1,
+              "code": "Ncbpa",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "27rXs",
+              "reference": "Dan.9.10",
+              "componentIndex": 1,
+              "code": "Ncbpc",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "27mRM",
+              "reference": "Dan.9.13",
+              "componentIndex": 0,
+              "code": "Ncbpc",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "27gAE",
+              "reference": "Dan.9.17",
+              "componentIndex": 0,
+              "code": "Ncbpc",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "27FpW",
+              "reference": "Dan.9.18",
+              "componentIndex": 1,
+              "code": "Ncbpc",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "272eu",
+              "reference": "Dan.9.20",
+              "componentIndex": 1,
+              "code": "Ncbpc",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "27FeL",
+              "reference": "Dan.10.6",
+              "componentIndex": 1,
+              "code": "Ncbpc",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "2762X",
+              "reference": "Dan.10.9",
+              "componentIndex": 0,
+              "code": "Ncbpc",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "27hQZ",
+              "reference": "Dan.10.9",
+              "componentIndex": 1,
+              "code": "Ncbpc",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "27B8t",
+              "reference": "Dan.10.12",
+              "componentIndex": 1,
+              "code": "Ncbpc",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "27Sin",
+              "reference": "Dan.10.15",
+              "componentIndex": 0,
+              "code": "Ncbpc",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "2773F",
+              "reference": "Dan.11.16",
+              "componentIndex": 1,
+              "code": "Ncbpc",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "27ZYF",
+              "reference": "Dan.11.17",
+              "componentIndex": 0,
+              "code": "Ncbpc",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "27mxn",
+              "reference": "Dan.11.18",
+              "componentIndex": 0,
+              "code": "Ncbpc",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "27qiM",
+              "reference": "Dan.11.19",
+              "componentIndex": 0,
+              "code": "Ncbpc",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "272um",
+              "reference": "Dan.11.22",
+              "componentIndex": 2,
+              "code": "Ncbpc",
+              "sourceGender": "b"
+            }
+          ]
+        },
+        {
+          "lemmaKey": "H:7307",
+          "headwordTransliteration": "ruach",
+          "gloss": "wind, breath, spirit",
+          "sourceGender": "b",
+          "writtenOccurrenceCount": 4,
+          "lexicalEvidenceGender": "feminine and, less often, masculine",
+          "recommendation": "b",
+          "decision": "retain-source",
+          "reason": "Retain both-gender classification. This agrees with the user instruction to keep wind black; do not infer noun color from the form of four.",
+          "exceptionsOrQualifiedExamples": [
+            "Exodus 10:13"
+          ],
+          "sources": [
+            {
+              "title": "Brown-Driver-Briggs, ruach",
+              "url": "https://biblehub.com/bdb/7307.htm",
+              "evidence": "BDB explicitly gives feminine with less frequent masculine usage, citing Exodus 10:13 for masculine."
+            }
+          ],
+          "occurrences": [
+            {
+              "wordId": "27YxK",
+              "reference": "Dan.2.1",
+              "componentIndex": 0,
+              "code": "Ncbsc",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "27Zuo",
+              "reference": "Dan.2.3",
+              "componentIndex": 0,
+              "code": "Ncbsc",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "27V4e",
+              "reference": "Dan.8.8",
+              "componentIndex": 0,
+              "code": "Ncbpc",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "27iDE",
+              "reference": "Dan.11.4",
+              "componentIndex": 0,
+              "code": "Ncbpc",
+              "sourceGender": "b"
+            }
+          ]
+        },
+        {
+          "lemmaKey": "H:5869 a",
+          "headwordTransliteration": "ayin",
+          "gloss": "eye",
+          "sourceGender": "b",
+          "writtenOccurrenceCount": 7,
+          "lexicalEvidenceGender": "feminine and masculine",
+          "recommendation": "b",
+          "decision": "retain-source",
+          "reason": "Retain both-gender classification.",
+          "exceptionsOrQualifiedExamples": [
+            "Zechariah 3:9",
+            "Zechariah 4:10"
+          ],
+          "sources": [
+            {
+              "title": "Brown-Driver-Briggs, ayin",
+              "url": "https://biblehub.com/bdb/5869.htm",
+              "evidence": "BDB explicitly gives feminine and masculine, citing Zechariah 3:9 and 4:10 for the masculine category."
+            }
+          ],
+          "occurrences": [
+            {
+              "wordId": "27wQx",
+              "reference": "Dan.8.3",
+              "componentIndex": 0,
+              "code": "Ncbdc",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "27cJJ",
+              "reference": "Dan.8.5",
+              "componentIndex": 0,
+              "code": "Ncbdc",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "27xmF",
+              "reference": "Dan.8.21",
+              "componentIndex": 0,
+              "code": "Ncbdc",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "27S4Y",
+              "reference": "Dan.9.18",
+              "componentIndex": 0,
+              "code": "Ncbdc",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "27Xqr",
+              "reference": "Dan.10.5",
+              "componentIndex": 0,
+              "code": "Ncbdc",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "27sJT",
+              "reference": "Dan.10.6",
+              "componentIndex": 1,
+              "code": "Ncbdc",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "27KFN",
+              "reference": "Dan.10.6",
+              "componentIndex": 1,
+              "code": "Ncbsc",
+              "sourceGender": "b"
+            }
+          ]
+        },
+        {
+          "lemmaKey": "H:7161 a",
+          "headwordTransliteration": "qeren",
+          "gloss": "horn",
+          "sourceGender": "b",
+          "writtenOccurrenceCount": 9,
+          "lexicalEvidenceGender": "feminine",
+          "recommendation": "f",
+          "decision": "lexical-overlay",
+          "reason": "Use a reviewed feminine lexical-gender overlay for the noun only, retaining OSHB raw b and its original morphological code. This is a documented lexical classification, not a claim that every related predicate or pronoun must be feminine, nor proof that masculine agreement is impossible. In particular, preserve Daniel 8:9 yatsa as masculine.",
+          "exceptionsOrQualifiedExamples": [],
+          "sources": [
+            {
+              "title": "Brown-Driver-Briggs, qeren",
+              "url": "https://biblehub.com/bdb/7161.htm",
+              "evidence": "BDB labels the Hebrew horn entry feminine and gives no masculine exception in its lexical heading. Gesenius-Kautzsch-Cowley section 122 includes horn among feminine body-part nouns."
+            },
+            {
+              "title": "Gesenius-Kautzsch-Cowley Hebrew Grammar, section 122, gender of nouns",
+              "url": "https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/122._Indication_of_the_Gender_of_the_Noun",
+              "evidence": "Lists qeren, horn, among feminine body-part nouns; this lexical classification does not normalize exceptional agreement."
+            }
+          ],
+          "occurrences": [
+            {
+              "wordId": "27W71",
+              "reference": "Dan.8.3",
+              "componentIndex": 0,
+              "code": "Ncbda",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "2788E",
+              "reference": "Dan.8.3",
+              "componentIndex": 2,
+              "code": "Ncbda",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "27XGJ",
+              "reference": "Dan.8.5",
+              "componentIndex": 0,
+              "code": "Ncbsc",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "27mj8",
+              "reference": "Dan.8.6",
+              "componentIndex": 1,
+              "code": "Ncbda",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "27aM6",
+              "reference": "Dan.8.7",
+              "componentIndex": 0,
+              "code": "Ncbdc",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "27ti5",
+              "reference": "Dan.8.8",
+              "componentIndex": 1,
+              "code": "Ncbsa",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "27udF",
+              "reference": "Dan.8.9",
+              "componentIndex": 0,
+              "code": "Ncbsa",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "27JGF",
+              "reference": "Dan.8.20",
+              "componentIndex": 1,
+              "code": "Ncbda",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "27t9t",
+              "reference": "Dan.8.21",
+              "componentIndex": 2,
+              "code": "Ncbsa",
+              "sourceGender": "b"
+            }
+          ]
+        },
+        {
+          "lemmaKey": "H:6635 a",
+          "headwordTransliteration": "tsaba",
+          "gloss": "host, army, warfare",
+          "sourceGender": "b",
+          "writtenOccurrenceCount": 6,
+          "lexicalEvidenceGender": "masculine, with possible feminine uses",
+          "recommendation": "b",
+          "decision": "retain-source",
+          "reason": "Retain b rather than forcing masculine or feminine across the lemma. The Daniel 8:12 case is expressly disputed in the consulted lexicon and especially inappropriate for automatic harmonization.",
+          "exceptionsOrQualifiedExamples": [
+            "Daniel 8:12",
+            "Isaiah 10:2",
+            "Isaiah 40:2"
+          ],
+          "sources": [
+            {
+              "title": "Brown-Driver-Briggs, tsaba",
+              "url": "https://biblehub.com/bdb/6635.htm",
+              "evidence": "BDB gives masculine but explicitly discusses possible feminine uses including Daniel 8:12, Isaiah 10:2, and Isaiah 40:2, with further scholarly qualifications."
+            }
+          ],
+          "occurrences": [
+            {
+              "wordId": "27Mpt",
+              "reference": "Dan.8.10",
+              "componentIndex": 0,
+              "code": "Ncbsc",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "27R4T",
+              "reference": "Dan.8.10",
+              "componentIndex": 1,
+              "code": "Ncbsa",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "27V1j",
+              "reference": "Dan.8.11",
+              "componentIndex": 1,
+              "code": "Ncbsa",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "27yK5",
+              "reference": "Dan.8.12",
+              "componentIndex": 1,
+              "code": "Ncbsa",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "27g6w",
+              "reference": "Dan.8.13",
+              "componentIndex": 1,
+              "code": "Ncbsa",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "277ZE",
+              "reference": "Dan.10.1",
+              "componentIndex": 1,
+              "code": "Ncbsa",
+              "sourceGender": "b"
+            }
+          ]
+        },
+        {
+          "lemmaKey": "H:6256",
+          "headwordTransliteration": "eth",
+          "gloss": "time",
+          "sourceGender": "b",
+          "writtenOccurrenceCount": 16,
+          "lexicalEvidenceGender": "feminine and, rarely, masculine",
+          "recommendation": "b",
+          "decision": "retain-source",
+          "reason": "Retain both-gender classification.",
+          "exceptionsOrQualifiedExamples": [
+            "Ezra 10:14"
+          ],
+          "sources": [
+            {
+              "title": "Brown-Driver-Briggs, eth",
+              "url": "https://biblehub.com/bdb/6256.htm",
+              "evidence": "BDB explicitly gives feminine and less frequent, mostly late masculine usage, citing Ezra 10:14."
+            }
+          ],
+          "occurrences": [
+            {
+              "wordId": "27eUm",
+              "reference": "Dan.8.17",
+              "componentIndex": 1,
+              "code": "Ncbsc",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "279CN",
+              "reference": "Dan.9.21",
+              "componentIndex": 1,
+              "code": "Ncbsc",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "27R3h",
+              "reference": "Dan.9.25",
+              "componentIndex": 1,
+              "code": "Ncbpa",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "27qQy",
+              "reference": "Dan.11.6",
+              "componentIndex": 1,
+              "code": "Ncbpa",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "27MNP",
+              "reference": "Dan.11.13",
+              "componentIndex": 1,
+              "code": "Ncbpa",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "27ZR9",
+              "reference": "Dan.11.14",
+              "componentIndex": 2,
+              "code": "Ncbpa",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "274J2",
+              "reference": "Dan.11.24",
+              "componentIndex": 0,
+              "code": "Ncbsa",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "27N2d",
+              "reference": "Dan.11.35",
+              "componentIndex": 0,
+              "code": "Ncbsc",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "27zYd",
+              "reference": "Dan.11.40",
+              "componentIndex": 2,
+              "code": "Ncbsc",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "275xN",
+              "reference": "Dan.12.1",
+              "componentIndex": 2,
+              "code": "Ncbsa",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "27suC",
+              "reference": "Dan.12.1",
+              "componentIndex": 0,
+              "code": "Ncbsc",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "27AS3",
+              "reference": "Dan.12.1",
+              "componentIndex": 1,
+              "code": "Ncbsa",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "27ooW",
+              "reference": "Dan.12.1",
+              "componentIndex": 2,
+              "code": "Ncbsa",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "272ZK",
+              "reference": "Dan.12.4",
+              "componentIndex": 0,
+              "code": "Ncbsc",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "27fiw",
+              "reference": "Dan.12.9",
+              "componentIndex": 0,
+              "code": "Ncbsc",
+              "sourceGender": "b"
+            },
+            {
+              "wordId": "272v1",
+              "reference": "Dan.12.11",
+              "componentIndex": 2,
+              "code": "Ncbsa",
+              "sourceGender": "b"
+            }
+          ]
+        }
+      ],
+      "limitations": [
+        "This is an AI review of primary lexical descriptions, not specialist certification.",
+        "BDB source text as transcribed on BibleHub may contain OCR/reference errors; these are not silently promoted into certainty.",
+        "A feminine lexical overlay for horn does not claim that all occurrences always show feminine syntactic agreement."
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "scope": "Assigned lexical review B: all Daniel noun components tagged b for the 15 listed identities. Counts refer to written corpus words, not marginal readings.",
+      "reviewDate": "2026-12-07",
+      "status": "complete",
+      "policy": "Keep raw source gender and code unchanged. Recommendations concern a separately attributed lexical display annotation for only the listed noun components. No agreement harmonization; no changes to verbs, adjectives, numerals, pronouns or suffixes. A b recommendation means no fixed display override, not neuter.",
+      "summary": {
+        "lexemesReviewed": 15,
+        "sourceBothGenderComponents": 42,
+        "fixedGenderRecommendations": [
+          "H:5771",
+          "H:4474",
+          "H:4475",
+          "H:7239",
+          "A:8122",
+          "A:1611"
+        ],
+        "componentsRecommendedForFixedGender": 11
+      },
+      "entries": [
+        {
+          "lexeme": "H:5771",
+          "gloss": "iniquity / guilt",
+          "sourceGender": "b",
+          "recommendation": "m",
+          "confidence": "high",
+          "affectedComponentCount": 3,
+          "affectedComponents": [
+            {
+              "wordId": "274we",
+              "componentIndex": 1,
+              "ref": "Dan.9.13",
+              "sourceRef": "Dan.9.13",
+              "surface": "עֲוֺנֵ֔",
+              "sourceCode": "Ncbsc"
+            },
+            {
+              "wordId": "27q48",
+              "componentIndex": 2,
+              "ref": "Dan.9.16",
+              "sourceRef": "Dan.9.16",
+              "surface": "עֲוֺנ֣וֹת",
+              "sourceCode": "Ncbpc"
+            },
+            {
+              "wordId": "273AT",
+              "componentIndex": 0,
+              "ref": "Dan.9.24",
+              "sourceRef": "Dan.9.24",
+              "surface": "עָוֺ֔ן",
+              "sourceCode": "Ncbsa"
+            }
+          ],
+          "evidence": [
+            {
+              "source": "Brown, Driver and Briggs, A Hebrew and English Lexicon of the Old Testament, entry reproduced by Bible Hub",
+              "url": "https://biblehub.com/bdb/5771.htm",
+              "shortQuote": "noun masculine",
+              "assessment": "BDB classifies avon as a masculine noun, including the Daniel 9:13, 9:16 and 9:24 senses. The plural ending -ot does not by itself make the noun feminine."
+            }
+          ],
+          "caution": "No feminine lexical gender is supplied in the entry heading. References involving disputed readings must not be used to normalize neighboring forms."
+        },
+        {
+          "lexeme": "H:5439",
+          "gloss": "surroundings / around",
+          "sourceGender": "b",
+          "recommendation": "b",
+          "confidence": "unresolved",
+          "affectedComponentCount": 1,
+          "affectedComponents": [
+            {
+              "wordId": "27vUK",
+              "componentIndex": 0,
+              "ref": "Dan.9.16",
+              "sourceRef": "Dan.9.16",
+              "surface": "סְבִיבֹתֵֽי",
+              "sourceCode": "Ncbpc"
+            }
+          ],
+          "evidence": [
+            {
+              "source": "Brown, Driver and Briggs, A Hebrew and English Lexicon of the Old Testament, entry reproduced by Bible Hub",
+              "url": "https://biblehub.com/bdb/5439.htm",
+              "shortQuote": "substantive, used mostly as adverb and preposition",
+              "assessment": "BDB does not supply a fixed grammatical-gender label for sabib/sebibah. Its discussion of masculine and neuter senses distinguishes persons from surrounding places; those semantic labels are not a Hebrew neuter morphology."
+            }
+          ],
+          "caution": "Retain source b. Do not infer gender merely from plural spelling or from the Spanish rendering of the spatial expression in Daniel 9:16."
+        },
+        {
+          "lexeme": "H:3899",
+          "gloss": "bread / food",
+          "sourceGender": "b",
+          "recommendation": "b",
+          "confidence": "high",
+          "affectedComponentCount": 1,
+          "affectedComponents": [
+            {
+              "wordId": "27JzX",
+              "componentIndex": 0,
+              "ref": "Dan.10.3",
+              "sourceRef": "Dan.10.3",
+              "surface": "לֶ֣חֶם",
+              "sourceCode": "Ncbsc"
+            }
+          ],
+          "evidence": [
+            {
+              "source": "Brown, Driver and Briggs, A Hebrew and English Lexicon of the Old Testament, entry reproduced by Bible Hub",
+              "url": "https://biblehub.com/bdb/3899.htm",
+              "shortQuote": "noun masculine and (rarely) feminine",
+              "assessment": "BDB explicitly records both genders: normally masculine, with a rare feminine use in Genesis 49:20."
+            }
+          ],
+          "caution": "Retain b even though the ordinary lexical classification is predominantly masculine; do not infer a fixed gender from the local genitive construction in Daniel 10:3."
+        },
+        {
+          "lexeme": "H:784",
+          "gloss": "fire",
+          "sourceGender": "b",
+          "recommendation": "b",
+          "confidence": "high",
+          "affectedComponentCount": 1,
+          "affectedComponents": [
+            {
+              "wordId": "274SZ",
+              "componentIndex": 0,
+              "ref": "Dan.10.6",
+              "sourceRef": "Dan.10.6",
+              "surface": "אֵ֔שׁ",
+              "sourceCode": "Ncbsa"
+            }
+          ],
+          "evidence": [
+            {
+              "source": "Brown, Driver and Briggs, A Hebrew and English Lexicon of the Old Testament, entry reproduced by Bible Hub",
+              "url": "https://biblehub.com/bdb/784.htm",
+              "shortQuote": "noun feminine; masculine is dubious",
+              "assessment": "BDB records feminine and masculine agreement and explicitly disputes several masculine examples, including proposing alternate readings."
+            }
+          ],
+          "caution": "Retain b because a fixed-gender override would silently resolve disputed textual and grammatical evidence. Do not adopt proposed emendations or recolor adjectives to agree."
+        },
+        {
+          "lexeme": "H:2220",
+          "gloss": "arm / strength / military forces",
+          "sourceGender": "b",
+          "recommendation": "b",
+          "confidence": "high",
+          "affectedComponentCount": 6,
+          "affectedComponents": [
+            {
+              "wordId": "27ujg",
+              "componentIndex": 1,
+              "ref": "Dan.10.6",
+              "sourceRef": "Dan.10.6",
+              "surface": "זְרֹֽעֹתָי",
+              "sourceCode": "Ncbpc"
+            },
+            {
+              "wordId": "278Wu",
+              "componentIndex": 1,
+              "ref": "Dan.11.6",
+              "sourceRef": "Dan.11.6",
+              "surface": "זְּר֗וֹעַ",
+              "sourceCode": "Ncbsa"
+            },
+            {
+              "wordId": "273R8",
+              "componentIndex": 1,
+              "ref": "Dan.11.6",
+              "sourceRef": "Dan.11.6",
+              "surface": "זְרֹע֔",
+              "sourceCode": "Ncbsc"
+            },
+            {
+              "wordId": "27DJK",
+              "componentIndex": 1,
+              "ref": "Dan.11.15",
+              "sourceRef": "Dan.11.15",
+              "surface": "זְרֹע֤וֹת",
+              "sourceCode": "Ncbpc"
+            },
+            {
+              "wordId": "27QFL",
+              "componentIndex": 1,
+              "ref": "Dan.11.22",
+              "sourceRef": "Dan.11.22",
+              "surface": "זְרֹע֥וֹת",
+              "sourceCode": "Ncbpc"
+            },
+            {
+              "wordId": "27QQU",
+              "componentIndex": 1,
+              "ref": "Dan.11.31",
+              "sourceRef": "Dan.11.31",
+              "surface": "זְרֹעִ֖ים",
+              "sourceCode": "Ncbpa"
+            }
+          ],
+          "evidence": [
+            {
+              "source": "Brown, Driver and Briggs, A Hebrew and English Lexicon of the Old Testament, entry reproduced by Bible Hub",
+              "url": "https://biblehub.com/bdb/2220.htm",
+              "shortQuote": "noun feminine and (rare) masculine",
+              "assessment": "BDB explicitly records both genders and names Daniel 11:15, 11:22 and 11:31 as masculine political or military-force uses. Literal arms in Daniel 10:6 and strength/arm in 11:6 are also discussed."
+            }
+          ],
+          "caution": "Retain b for this lexical policy. Keep every verb, adjective and suffix gender independently; do not flatten these contextual differences into uniform feminine."
+        },
+        {
+          "lexeme": "H:4474",
+          "gloss": "dominion",
+          "sourceGender": "b",
+          "recommendation": "m",
+          "confidence": "medium",
+          "affectedComponentCount": 2,
+          "affectedComponents": [
+            {
+              "wordId": "27nXP",
+              "componentIndex": 0,
+              "ref": "Dan.11.3",
+              "sourceRef": "Dan.11.3",
+              "surface": "מִמְשָׁ֣ל",
+              "sourceCode": "Ncbsa"
+            },
+            {
+              "wordId": "27wNv",
+              "componentIndex": 0,
+              "ref": "Dan.11.5",
+              "sourceRef": "Dan.11.5",
+              "surface": "מִמְשָׁ֥ל",
+              "sourceCode": "Ncbsa"
+            }
+          ],
+          "evidence": [
+            {
+              "source": "Brown, Driver and Briggs, A Hebrew and English Lexicon of the Old Testament, entry reproduced by Bible Hub",
+              "url": "https://biblehub.com/bdb/4474.htm",
+              "shortQuote": "noun [masculine]",
+              "assessment": "BDB supplies bracketed masculine for mimshal and explicitly cites the two Daniel occurrences, 11:3 and 11:5."
+            }
+          ],
+          "caution": "The bracketed form of the lexicon label should be disclosed as a lexical editorial classification, not a replacement of the original morphology. Do not merge with H4475, the distinct feminine noun."
+        },
+        {
+          "lexeme": "H:4475",
+          "gloss": "rule / dominion / realm",
+          "sourceGender": "b",
+          "recommendation": "f",
+          "confidence": "high",
+          "affectedComponentCount": 1,
+          "affectedComponents": [
+            {
+              "wordId": "27jfK",
+              "componentIndex": 0,
+              "ref": "Dan.11.5",
+              "sourceRef": "Dan.11.5",
+              "surface": "מֶמְשַׁלְתּֽ",
+              "sourceCode": "Ncbsc"
+            }
+          ],
+          "evidence": [
+            {
+              "source": "Brown, Driver and Briggs, A Hebrew and English Lexicon of the Old Testament, entry reproduced by Bible Hub",
+              "url": "https://biblehub.com/bdb/4475.htm",
+              "shortQuote": "noun feminine",
+              "assessment": "BDB explicitly classifies memshalah as feminine and includes Daniel 11:5. This is a distinct lexeme from masculine mimshal H4474, which occurs in the same verse."
+            }
+          ],
+          "caution": "Only the noun component is feminine; its masculine possessive suffix must remain masculine and be colored independently."
+        },
+        {
+          "lexeme": "H:7628 a",
+          "gloss": "captivity / captives",
+          "sourceGender": "b",
+          "recommendation": "b",
+          "confidence": "cautious",
+          "affectedComponentCount": 2,
+          "affectedComponents": [
+            {
+              "wordId": "27FCx",
+              "componentIndex": 1,
+              "ref": "Dan.11.8",
+              "sourceRef": "Dan.11.8",
+              "surface": "שְּׁבִ֖י",
+              "sourceCode": "Ncbsa"
+            },
+            {
+              "wordId": "27sh2",
+              "componentIndex": 1,
+              "ref": "Dan.11.33",
+              "sourceRef": "Dan.11.33",
+              "surface": "שְׁבִ֥י",
+              "sourceCode": "Ncbsa"
+            }
+          ],
+          "evidence": [
+            {
+              "source": "Brown, Driver and Briggs, A Hebrew and English Lexicon of the Old Testament, entry reproduced by Bible Hub",
+              "url": "https://biblehub.com/bdb/7628.htm",
+              "shortQuote": "noun masculine; apparently feminine singular in Isaiah 52:2",
+              "assessment": "BDB heads shebi as masculine and cites Daniel 11:8 and 11:33 under the state of captivity. It also records an apparently feminine collective occurrence in Isaiah 52:2, immediately raising an alternative lexical analysis."
+            }
+          ],
+          "caution": "Conservatively retain b in a fixed-lemma policy until the apparently feminine occurrence and the augmented a/b lexeme split receive specialist review. The Daniel state-of-captivity sense is a strong masculine candidate; do not present it as a universally fixed classification without explaining the exception."
+        },
+        {
+          "lexeme": "H:7239",
+          "gloss": "myriad / ten thousand",
+          "sourceGender": "b",
+          "recommendation": "f",
+          "confidence": "high",
+          "affectedComponentCount": 1,
+          "affectedComponents": [
+            {
+              "wordId": "27Ghm",
+              "componentIndex": 0,
+              "ref": "Dan.11.12",
+              "sourceRef": "Dan.11.12",
+              "surface": "רִבֹּא֖וֹת",
+              "sourceCode": "Ncbpa"
+            }
+          ],
+          "evidence": [
+            {
+              "source": "Brown, Driver and Briggs, A Hebrew and English Lexicon of the Old Testament, entry reproduced by Bible Hub",
+              "url": "https://biblehub.com/bdb/7239.htm",
+              "shortQuote": "noun feminine",
+              "assessment": "BDB classifies ribbo/ribboa as a feminine noun and explicitly includes the plural Daniel 11:12 usage."
+            }
+          ],
+          "caution": "This noun must be distinguished from superficially similar forms of the adjective many, including disputed readings discussed for Daniel 11:41; do not change that other lexeme."
+        },
+        {
+          "lexeme": "H:3519",
+          "gloss": "glory / honor",
+          "sourceGender": "b",
+          "recommendation": "b",
+          "confidence": "high",
+          "affectedComponentCount": 1,
+          "affectedComponents": [
+            {
+              "wordId": "272jd",
+              "componentIndex": 0,
+              "ref": "Dan.11.39",
+              "sourceRef": "Dan.11.39",
+              "surface": "כָב֑וֹד",
+              "sourceCode": "Ncbsa"
+            }
+          ],
+          "evidence": [
+            {
+              "source": "Brown, Driver and Briggs, A Hebrew and English Lexicon of the Old Testament, entry reproduced by Bible Hub",
+              "url": "https://biblehub.com/bdb/3519.htm",
+              "shortQuote": "noun masculine and feminine",
+              "assessment": "BDB explicitly records both genders for kabod, with feminine in Genesis 49:6. Daniel 11:39 belongs to its honor/dignity discussion."
+            }
+          ],
+          "caution": "Retain b. Do not treat the masculine majority as excluding the attested feminine classification."
+        },
+        {
+          "lexeme": "H:2416 a",
+          "gloss": "living / life in oath formula",
+          "sourceGender": "b",
+          "recommendation": "b",
+          "confidence": "unresolved",
+          "affectedComponentCount": 1,
+          "affectedComponents": [
+            {
+              "wordId": "27mvX",
+              "componentIndex": 1,
+              "ref": "Dan.12.7",
+              "sourceRef": "Dan.12.7",
+              "surface": "חֵ֣י",
+              "sourceCode": "Ncbsc"
+            }
+          ],
+          "evidence": [
+            {
+              "source": "Brown, Driver and Briggs, A Hebrew and English Lexicon of the Old Testament, entry reproduced by Bible Hub",
+              "url": "https://biblehub.com/bdb/2416.htm",
+              "shortQuote": "adjective alive, living",
+              "assessment": "BDB discusses Daniel 12:7 under the adjective hay and the oath formula, distinguishing masculine, feminine and plural forms. The corpus instead tags this occurrence as noun both genders construct."
+            }
+          ],
+          "caution": "Retain b pending a separate part-of-speech and oath-construction review. A noun-only lexical override cannot silently resolve noun-versus-substantivized-adjective analysis. Do not recolor it based on the identity or perceived sex of its referent."
+        },
+        {
+          "lexeme": "A:3779",
+          "gloss": "Chaldean",
+          "sourceGender": "b",
+          "recommendation": "b",
+          "confidence": "unresolved",
+          "affectedComponentCount": 1,
+          "affectedComponents": [
+            {
+              "wordId": "276RX",
+              "componentIndex": 1,
+              "ref": "Dan.2.10",
+              "sourceRef": "Dan.2.10",
+              "surface": "כַשְׂדָּֽי",
+              "sourceCode": "Ngbsa"
+            }
+          ],
+          "evidence": [
+            {
+              "source": "Brown, Driver and Briggs, A Hebrew and English Lexicon of the Old Testament, entry reproduced by Bible Hub",
+              "url": "https://biblehub.com/bdb/3779.htm",
+              "shortQuote": "proper name, of a people",
+              "assessment": "BDB documents the absolute singular in Daniel 2:10 but does not give an explicit fixed gender in its heading. Most other source occurrences are tagged masculine; that alone is not a lexical justification to override this singular gentilic."
+            }
+          ],
+          "caution": "Retain b pending an explicit Aramaic grammatical source. Bible Hub lexical-summary labels masculine, but that summary is not enough to replace primary evidence for this decision."
+        },
+        {
+          "lexeme": "A:5135",
+          "gloss": "fire",
+          "sourceGender": "b",
+          "recommendation": "b",
+          "confidence": "high",
+          "affectedComponentCount": 17,
+          "affectedComponents": [
+            {
+              "wordId": "27V8j",
+              "componentIndex": 0,
+              "ref": "Dan.3.6",
+              "sourceRef": "Dan.3.6",
+              "surface": "נוּרָ֖",
+              "sourceCode": "Ncbsd"
+            },
+            {
+              "wordId": "27hyH",
+              "componentIndex": 0,
+              "ref": "Dan.3.11",
+              "sourceRef": "Dan.3.11",
+              "surface": "נוּרָ֖",
+              "sourceCode": "Ncbsd"
+            },
+            {
+              "wordId": "273it",
+              "componentIndex": 0,
+              "ref": "Dan.3.15",
+              "sourceRef": "Dan.3.15",
+              "surface": "נוּרָ֖",
+              "sourceCode": "Ncbsd"
+            },
+            {
+              "wordId": "27bcM",
+              "componentIndex": 0,
+              "ref": "Dan.3.17",
+              "sourceRef": "Dan.3.17",
+              "surface": "נוּרָ֧",
+              "sourceCode": "Ncbsd"
+            },
+            {
+              "wordId": "27yWa",
+              "componentIndex": 0,
+              "ref": "Dan.3.20",
+              "sourceRef": "Dan.3.20",
+              "surface": "נוּרָ֖",
+              "sourceCode": "Ncbsd"
+            },
+            {
+              "wordId": "27rtz",
+              "componentIndex": 0,
+              "ref": "Dan.3.21",
+              "sourceRef": "Dan.3.21",
+              "surface": "נוּרָ֖",
+              "sourceCode": "Ncbsd"
+            },
+            {
+              "wordId": "27FaQ",
+              "componentIndex": 0,
+              "ref": "Dan.3.22",
+              "sourceRef": "Dan.3.22",
+              "surface": "נוּרָֽ",
+              "sourceCode": "Ncbsd"
+            },
+            {
+              "wordId": "27zqp",
+              "componentIndex": 0,
+              "ref": "Dan.3.23",
+              "sourceRef": "Dan.3.23",
+              "surface": "נוּרָ֥",
+              "sourceCode": "Ncbsd"
+            },
+            {
+              "wordId": "279KR",
+              "componentIndex": 0,
+              "ref": "Dan.3.24",
+              "sourceRef": "Dan.3.24",
+              "surface": "נוּרָ",
+              "sourceCode": "Ncbsd"
+            },
+            {
+              "wordId": "27PRD",
+              "componentIndex": 0,
+              "ref": "Dan.3.25",
+              "sourceRef": "Dan.3.25",
+              "surface": "נוּרָ֔",
+              "sourceCode": "Ncbsd"
+            },
+            {
+              "wordId": "27iTL",
+              "componentIndex": 0,
+              "ref": "Dan.3.26",
+              "sourceRef": "Dan.3.26",
+              "surface": "נוּרָ֣",
+              "sourceCode": "Ncbsd"
+            },
+            {
+              "wordId": "27pwA",
+              "componentIndex": 0,
+              "ref": "Dan.3.26",
+              "sourceRef": "Dan.3.26",
+              "surface": "נוּרָֽ",
+              "sourceCode": "Ncbsd"
+            },
+            {
+              "wordId": "27xF2",
+              "componentIndex": 0,
+              "ref": "Dan.3.27",
+              "sourceRef": "Dan.3.27",
+              "surface": "נוּרָ֜",
+              "sourceCode": "Ncbsd"
+            },
+            {
+              "wordId": "27U2p",
+              "componentIndex": 0,
+              "ref": "Dan.3.27",
+              "sourceRef": "Dan.3.27",
+              "surface": "נ֔וּר",
+              "sourceCode": "Ncbsa"
+            },
+            {
+              "wordId": "273Cy",
+              "componentIndex": 0,
+              "ref": "Dan.7.9",
+              "sourceRef": "Dan.7.9",
+              "surface": "נ֔וּר",
+              "sourceCode": "Ncbsa"
+            },
+            {
+              "wordId": "27xv7",
+              "componentIndex": 0,
+              "ref": "Dan.7.9",
+              "sourceRef": "Dan.7.9",
+              "surface": "נ֥וּר",
+              "sourceCode": "Ncbsa"
+            },
+            {
+              "wordId": "27CK1",
+              "componentIndex": 0,
+              "ref": "Dan.7.10",
+              "sourceRef": "Dan.7.10",
+              "surface": "נ֗וּר",
+              "sourceCode": "Ncbsa"
+            }
+          ],
+          "evidence": [
+            {
+              "source": "Brown, Driver and Briggs, A Hebrew and English Lexicon of the Old Testament, entry reproduced by Bible Hub",
+              "url": "https://biblehub.com/bdb/5135.htm",
+              "shortQuote": "noun feminine and masculine",
+              "assessment": "BDB explicitly labels nur feminine in Daniel 3:6 and masculine in Daniel 7:9. These are within the same book, not merely remote lexical exceptions."
+            }
+          ],
+          "caution": "Retain b, including all 17 written Daniel occurrences. Do not make the neighboring participles/adjectives agree by recoloring them."
+        },
+        {
+          "lexeme": "A:8122",
+          "gloss": "sun",
+          "sourceGender": "b",
+          "recommendation": "m",
+          "confidence": "medium",
+          "affectedComponentCount": 1,
+          "affectedComponents": [
+            {
+              "wordId": "27VnF",
+              "componentIndex": 0,
+              "ref": "Dan.6.14",
+              "sourceRef": "Dan.6.15",
+              "surface": "שִׁמְשָׁ֔",
+              "sourceCode": "Ncbsd"
+            }
+          ],
+          "evidence": [
+            {
+              "source": "Brown, Driver and Briggs, A Hebrew and English Lexicon of the Old Testament, entry reproduced by Bible Hub",
+              "url": "https://biblehub.com/bdb/8122.htm",
+              "shortQuote": "noun [masculine]",
+              "assessment": "BDB assigns bracketed masculine to shemash and cites the sole occurrence as Daniel 6:15 in Hebrew/Aramaic numbering, reader Daniel 6:14."
+            }
+          ],
+          "caution": "Disclose the bracketed lexicographic classification and reference mapping; do not claim that this single occurrence independently demonstrates every aspect of gender."
+        },
+        {
+          "lexeme": "A:1611",
+          "gloss": "wing",
+          "sourceGender": "b",
+          "recommendation": "f",
+          "confidence": "high",
+          "affectedComponentCount": 3,
+          "affectedComponents": [
+            {
+              "wordId": "27amo",
+              "componentIndex": 1,
+              "ref": "Dan.7.4",
+              "sourceRef": "Dan.7.4",
+              "surface": "גַפִּ֥ין",
+              "sourceCode": "Ncbpa"
+            },
+            {
+              "wordId": "27G3x",
+              "componentIndex": 0,
+              "ref": "Dan.7.4",
+              "sourceRef": "Dan.7.4",
+              "surface": "גַפַּ֜י",
+              "sourceCode": "Ncbpc"
+            },
+            {
+              "wordId": "27zFY",
+              "componentIndex": 0,
+              "ref": "Dan.7.6",
+              "sourceRef": "Dan.7.6",
+              "surface": "גַּפִּ֥ין",
+              "sourceCode": "Ncbpa"
+            }
+          ],
+          "evidence": [
+            {
+              "source": "Brown, Driver and Briggs, A Hebrew and English Lexicon of the Old Testament, entry reproduced by Bible Hub",
+              "url": "https://biblehub.com/bdb/1611.htm",
+              "shortQuote": "noun feminine",
+              "assessment": "BDB explicitly labels the Aramaic wing noun gaph feminine and cites Daniel 7:4 and 7:6. The masculine-looking plural ending is not by itself a grammatical-gender classification."
+            }
+          ],
+          "caution": "Only gaph noun components receive the lexical display override; attached suffixes and nearby verbs keep their own original morphology."
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "status": "AI-reviewed lexical annotation",
+      "policy": "Review all source-b noun identities; use specific lexical gender only with documented dictionary support. Retain variable and unresolved nouns. Preserve raw morphology and never normalize agreement.",
+      "entries": {
+        "A:1611": {
+          "gender": "f",
+          "reasonEs": "BDB clasifica ala en arameo como sustantivo femenino y cita Daniel 7:4 y 7:6. La terminación plural no determina por sí sola el género. Los sufijos y verbos conservan su morfología independiente.",
+          "reasonEn": "BDB explicitly labels the Aramaic wing noun gaph feminine and cites Daniel 7:4 and 7:6. The masculine-looking plural ending is not by itself a grammatical-gender classification. Only gaph noun components receive the lexical display override; attached suffixes and nearby verbs keep their own original morphology.",
+          "sources": [
+            {
+              "title": "Brown-Driver-Briggs · A:1611",
+              "url": "https://biblehub.com/bdb/1611.htm"
+            }
+          ]
+        },
+        "A:3779": {
+          "gender": "b",
+          "reasonEs": "BDB registra el gentilicio caldeo, incluido Daniel 2:10, sin dar evidencia primaria suficiente para sustituir esta etiqueta singular de ambos géneros. Se conserva la tinta oscura.",
+          "reasonEn": "BDB documents the absolute singular in Daniel 2:10 but does not give an explicit fixed gender in its heading. Most other source occurrences are tagged masculine; that alone is not a lexical justification to override this singular gentilic. Retain b pending an explicit Aramaic grammatical source. Bible Hub lexical-summary labels masculine, but that summary is not enough to replace primary evidence for this decision.",
+          "sources": [
+            {
+              "title": "Brown-Driver-Briggs · A:3779",
+              "url": "https://biblehub.com/bdb/3779.htm"
+            }
+          ]
+        },
+        "A:5135": {
+          "gender": "b",
+          "reasonEs": "BDB registra fuego en arameo como femenino y masculino, citando Daniel 3:6 y 7:9 respectivamente. Se conserva la tinta oscura y el género propio de cada palabra relacionada.",
+          "reasonEn": "BDB explicitly labels nur feminine in Daniel 3:6 and masculine in Daniel 7:9. These are within the same book, not merely remote lexical exceptions. Retain b, including all 17 written Daniel occurrences. Do not make the neighboring participles/adjectives agree by recoloring them.",
+          "sources": [
+            {
+              "title": "Brown-Driver-Briggs · A:5135",
+              "url": "https://biblehub.com/bdb/5135.htm"
+            }
+          ]
+        },
+        "A:8122": {
+          "gender": "m",
+          "reasonEs": "BDB clasifica sol en arameo como masculino entre corchetes. Se documenta esa clasificación lexicográfica; su referencia Daniel 6:15 corresponde a Daniel 6:14 en la numeración del lector.",
+          "reasonEn": "BDB assigns bracketed masculine to shemash and cites the sole occurrence as Daniel 6:15 in Hebrew/Aramaic numbering, reader Daniel 6:14. Disclose the bracketed lexicographic classification and reference mapping; do not claim that this single occurrence independently demonstrates every aspect of gender.",
+          "sources": [
+            {
+              "title": "Brown-Driver-Briggs · A:8122",
+              "url": "https://biblehub.com/bdb/8122.htm"
+            }
+          ]
+        },
+        "H:2220": {
+          "gender": "b",
+          "reasonEs": "BDB registra ambos géneros para brazo/fuerza. Cita usos militares masculinos en Daniel 11:15, 22 y 31. Se conserva la clasificación amplia y la morfología independiente de las palabras relacionadas.",
+          "reasonEn": "BDB explicitly records both genders and names Daniel 11:15, 11:22 and 11:31 as masculine political or military-force uses. Literal arms in Daniel 10:6 and strength/arm in 11:6 are also discussed. Retain b for this lexical policy. Keep every verb, adjective and suffix gender independently; do not flatten these contextual differences into uniform feminine.",
+          "sources": [
+            {
+              "title": "Brown-Driver-Briggs · H:2220",
+              "url": "https://biblehub.com/bdb/2220.htm"
+            }
+          ]
+        },
+        "H:2416 a": {
+          "gender": "b",
+          "reasonEs": "La fuente analiza esta forma de Daniel 12:7 como sustantivo de ambos géneros; BDB la trata dentro del adjetivo vivo y de la fórmula de juramento. Se conserva la tinta oscura porque una corrección solo de género no resuelve ese análisis gramatical.",
+          "reasonEn": "BDB discusses Daniel 12:7 under the adjective hay and the oath formula, distinguishing masculine, feminine and plural forms. The corpus instead tags this occurrence as noun both genders construct. Retain b pending a separate part-of-speech and oath-construction review. A noun-only lexical override cannot silently resolve noun-versus-substantivized-adjective analysis. Do not recolor it based on the identity or perceived sex of its referent.",
+          "sources": [
+            {
+              "title": "Brown-Driver-Briggs · H:2416 a",
+              "url": "https://biblehub.com/bdb/2416.htm"
+            }
+          ]
+        },
+        "H:3027": {
+          "gender": "b",
+          "reasonEs": "BDB registra género femenino y usos masculinos para mano. Se conserva la clasificación de ambos géneros, sin inferir el color a partir de las palabras vecinas.",
+          "reasonEn": "Retain the broad source category because the lexicon explicitly recognizes masculine usage; do not recolor all instances feminine. Lexical evidence: feminine, with masculine uses.",
+          "sources": [
+            {
+              "title": "Brown-Driver-Briggs, yad",
+              "url": "https://biblehub.com/bdb/3027.htm"
+            }
+          ]
+        },
+        "H:3519": {
+          "gender": "b",
+          "reasonEs": "BDB registra género masculino y femenino para gloria/honor. Se conserva la clasificación de ambos géneros.",
+          "reasonEn": "BDB explicitly records both genders for kabod, with feminine in Genesis 49:6. Daniel 11:39 belongs to its honor/dignity discussion. Retain b. Do not treat the masculine majority as excluding the attested feminine classification.",
+          "sources": [
+            {
+              "title": "Brown-Driver-Briggs · H:3519",
+              "url": "https://biblehub.com/bdb/3519.htm"
+            }
+          ]
+        },
+        "H:3899": {
+          "gender": "b",
+          "reasonEs": "BDB registra género masculino y, raramente, femenino para pan/alimento. Se conserva la clasificación de ambos géneros.",
+          "reasonEn": "BDB explicitly records both genders: normally masculine, with a rare feminine use in Genesis 49:20. Retain b even though the ordinary lexical classification is predominantly masculine; do not infer a fixed gender from the local genitive construction in Daniel 10:3.",
+          "sources": [
+            {
+              "title": "Brown-Driver-Briggs · H:3899",
+              "url": "https://biblehub.com/bdb/3899.htm"
+            }
+          ]
+        },
+        "H:3956": {
+          "gender": "b",
+          "reasonEs": "BDB registra género masculino y, con mayor frecuencia, femenino para lengua. Se conserva la clasificación de ambos géneros.",
+          "reasonEn": "Retain both-gender classification. Lexical evidence: masculine and, more often, feminine.",
+          "sources": [
+            {
+              "title": "Brown-Driver-Briggs, lashon",
+              "url": "https://biblehub.com/bdb/3956.htm"
+            }
+          ]
+        },
+        "H:4474": {
+          "gender": "m",
+          "reasonEs": "BDB clasifica mimshal, dominio, como masculino entre corchetes. Se usa esa clasificación lexicográfica documentada, sin sustituir el código original. No se confunde con memshalah, el sustantivo femenino distinto que también aparece en Daniel 11:5.",
+          "reasonEn": "BDB supplies bracketed masculine for mimshal and explicitly cites the two Daniel occurrences, 11:3 and 11:5. The bracketed form of the lexicon label should be disclosed as a lexical editorial classification, not a replacement of the original morphology. Do not merge with H4475, the distinct feminine noun.",
+          "sources": [
+            {
+              "title": "Brown-Driver-Briggs · H:4474",
+              "url": "https://biblehub.com/bdb/4474.htm"
+            }
+          ]
+        },
+        "H:4475": {
+          "gender": "f",
+          "reasonEs": "BDB clasifica memshalah, dominio, como sustantivo femenino. El sufijo posesivo masculino de Daniel 11:5 conserva su propio género; no se recolorea para concordar con el sustantivo.",
+          "reasonEn": "BDB explicitly classifies memshalah as feminine and includes Daniel 11:5. This is a distinct lexeme from masculine mimshal H4474, which occurs in the same verse. Only the noun component is feminine; its masculine possessive suffix must remain masculine and be colored independently.",
+          "sources": [
+            {
+              "title": "Brown-Driver-Briggs · H:4475",
+              "url": "https://biblehub.com/bdb/4475.htm"
+            }
+          ]
+        },
+        "H:5439": {
+          "gender": "b",
+          "reasonEs": "BDB describe esta expresión espacial como sustantivo usado principalmente de forma adverbial o preposicional, sin una clasificación fija de género suficiente para esta corrección. Se conserva la etiqueta de la fuente y la tinta oscura.",
+          "reasonEn": "BDB does not supply a fixed grammatical-gender label for sabib/sebibah. Its discussion of masculine and neuter senses distinguishes persons from surrounding places; those semantic labels are not a Hebrew neuter morphology. Retain source b. Do not infer gender merely from plural spelling or from the Spanish rendering of the spatial expression in Daniel 9:16.",
+          "sources": [
+            {
+              "title": "Brown-Driver-Briggs · H:5439",
+              "url": "https://biblehub.com/bdb/5439.htm"
+            }
+          ]
+        },
+        "H:5771": {
+          "gender": "m",
+          "reasonEs": "BDB clasifica iniquidad/culpa como sustantivo masculino. La terminación plural -ot no cambia por sí sola el género del sustantivo. La corrección léxica afecta únicamente a este componente.",
+          "reasonEn": "BDB classifies avon as a masculine noun, including the Daniel 9:13, 9:16 and 9:24 senses. The plural ending -ot does not by itself make the noun feminine. No feminine lexical gender is supplied in the entry heading. References involving disputed readings must not be used to normalize neighboring forms.",
+          "sources": [
+            {
+              "title": "Brown-Driver-Briggs · H:5771",
+              "url": "https://biblehub.com/bdb/5771.htm"
+            }
+          ]
+        },
+        "H:5869 a": {
+          "gender": "b",
+          "reasonEs": "BDB registra género femenino y usos masculinos para ojo. Se conserva la clasificación de ambos géneros.",
+          "reasonEn": "Retain both-gender classification. Lexical evidence: feminine and masculine.",
+          "sources": [
+            {
+              "title": "Brown-Driver-Briggs, ayin",
+              "url": "https://biblehub.com/bdb/5869.htm"
+            }
+          ]
+        },
+        "H:6256": {
+          "gender": "b",
+          "reasonEs": "BDB registra género femenino y usos masculinos menos frecuentes para tiempo. Se conserva la clasificación de ambos géneros.",
+          "reasonEn": "Retain both-gender classification. Lexical evidence: feminine and, rarely, masculine.",
+          "sources": [
+            {
+              "title": "Brown-Driver-Briggs, eth",
+              "url": "https://biblehub.com/bdb/6256.htm"
+            }
+          ]
+        },
+        "H:6440": {
+          "gender": "b",
+          "reasonEs": "BDB registra ambos géneros para rostro/presencia. Sus usos preposicionales no justifican asignarle un género único.",
+          "reasonEn": "Retain both-gender classification; do not infer a fixed gender from a translated prepositional use such as before. Lexical evidence: masculine and feminine.",
+          "sources": [
+            {
+              "title": "Brown-Driver-Briggs, panim",
+              "url": "https://biblehub.com/bdb/6440.htm"
+            }
+          ]
+        },
+        "H:6635 a": {
+          "gender": "b",
+          "reasonEs": "BDB registra género masculino y posibles usos femeninos para ejército/hueste, incluido el caso discutido de Daniel 8:12. Se conserva la clasificación amplia sin resolver esa discusión mediante el color.",
+          "reasonEn": "Retain b rather than forcing masculine or feminine across the lemma. The Daniel 8:12 case is expressly disputed in the consulted lexicon and especially inappropriate for automatic harmonization. Lexical evidence: masculine, with possible feminine uses.",
+          "sources": [
+            {
+              "title": "Brown-Driver-Briggs, tsaba",
+              "url": "https://biblehub.com/bdb/6635.htm"
+            }
+          ]
+        },
+        "H:7161 a": {
+          "gender": "f",
+          "reasonEs": "BDB clasifica cuerno como sustantivo femenino; la gramática de Gesenius también lo incluye entre los nombres femeninos de partes del cuerpo. Se aplica esa clasificación léxica al sustantivo, conservando la etiqueta original de ambos géneros. No se afirma que todo predicado deba concordar: salió en Daniel 8:9 permanece masculino.",
+          "reasonEn": "Use a reviewed feminine lexical-gender overlay for the noun only, retaining OSHB raw b and its original morphological code. This is a documented lexical classification, not a claim that every related predicate or pronoun must be feminine, nor proof that masculine agreement is impossible. In particular, preserve Daniel 8:9 yatsa as masculine. Lexical evidence: feminine.",
+          "sources": [
+            {
+              "title": "Brown-Driver-Briggs, qeren",
+              "url": "https://biblehub.com/bdb/7161.htm"
+            },
+            {
+              "title": "Gesenius-Kautzsch-Cowley Hebrew Grammar, section 122, gender of nouns",
+              "url": "https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/122._Indication_of_the_Gender_of_the_Noun"
+            }
+          ]
+        },
+        "H:7239": {
+          "gender": "f",
+          "reasonEs": "BDB clasifica miríada/diez mil como sustantivo femenino e incluye Daniel 11:12. No se modifica el adjetivo muchos ni otras palabras de aspecto semejante.",
+          "reasonEn": "BDB classifies ribbo/ribboa as a feminine noun and explicitly includes the plural Daniel 11:12 usage. This noun must be distinguished from superficially similar forms of the adjective many, including disputed readings discussed for Daniel 11:41; do not change that other lexeme.",
+          "sources": [
+            {
+              "title": "Brown-Driver-Briggs · H:7239",
+              "url": "https://biblehub.com/bdb/7239.htm"
+            }
+          ]
+        },
+        "H:7307": {
+          "gender": "b",
+          "reasonEs": "BDB registra género femenino y usos masculinos menos frecuentes para viento/espíritu. Se conserva la tinta oscura; el género del numeral no se traslada al sustantivo.",
+          "reasonEn": "Retain both-gender classification. This agrees with the user instruction to keep wind black; do not infer noun color from the form of four. Lexical evidence: feminine and, less often, masculine.",
+          "sources": [
+            {
+              "title": "Brown-Driver-Briggs, ruach",
+              "url": "https://biblehub.com/bdb/7307.htm"
+            }
+          ]
+        },
+        "H:7628 a": {
+          "gender": "b",
+          "reasonEs": "BDB clasifica cautiverio como masculino, pero discute un uso colectivo aparentemente femenino en Isaías 52:2 y una interpretación alternativa. Se conserva la clasificación amplia hasta resolver el alcance de esa distinción léxica.",
+          "reasonEn": "BDB heads shebi as masculine and cites Daniel 11:8 and 11:33 under the state of captivity. It also records an apparently feminine collective occurrence in Isaiah 52:2, immediately raising an alternative lexical analysis. Conservatively retain b in a fixed-lemma policy until the apparently feminine occurrence and the augmented a/b lexeme split receive specialist review. The Daniel state-of-captivity sense is a strong masculine candidate; do not present it as a universally fixed classification without explaining the exception.",
+          "sources": [
+            {
+              "title": "Brown-Driver-Briggs · H:7628 a",
+              "url": "https://biblehub.com/bdb/7628.htm"
+            }
+          ]
+        },
+        "H:776": {
+          "gender": "b",
+          "reasonEs": "BDB registra género femenino y, con menor frecuencia, masculino para tierra. Se conserva la clasificación de ambos géneros.",
+          "reasonEn": "Retain both-gender classification, despite feminine predominance. Lexical evidence: feminine and, rarely, masculine.",
+          "sources": [
+            {
+              "title": "Brown-Driver-Briggs, erets",
+              "url": "https://biblehub.com/bdb/776.htm"
+            }
+          ]
+        },
+        "H:784": {
+          "gender": "b",
+          "reasonEs": "BDB registra fuego como femenino y discute ejemplos de concordancia masculina. Se conserva la etiqueta amplia para no resolver silenciosamente esas dificultades textuales o gramaticales.",
+          "reasonEn": "BDB records feminine and masculine agreement and explicitly disputes several masculine examples, including proposing alternate readings. Retain b because a fixed-gender override would silently resolve disputed textual and grammatical evidence. Do not adopt proposed emendations or recolor adjectives to agree.",
+          "sources": [
+            {
+              "title": "Brown-Driver-Briggs · H:784",
+              "url": "https://biblehub.com/bdb/784.htm"
+            }
+          ]
+        }
+      }
     }
   ],
   "inputHashes": {
@@ -5342,15 +7817,15 @@
     "research/daniel/reviews/fidelity/ch12.json": "f8883a622c2c41f4f2add5dae781b167b9b8696f08559498f2da3ee60940c6c7",
     "research/daniel/es/ch01.json": "765596694280716cc39a5db3ddf4139dbe9a0f930cf0a1e8880349ecd80133ce",
     "research/daniel/es/ch02.json": "93d75dc2243d5f785dca893d40480a12b33a9b592d7508ffb3b6351cfe6b18d0",
-    "research/daniel/es/ch03.json": "3bcd0da58fb671833a88a84f9e4c741aa2b9955ad722be5f23d93585209d370b",
+    "research/daniel/es/ch03.json": "f55bd1cc0021c093d507ca178e7f61d153470a6902b3d6d8ceae096f0f0409d0",
     "research/daniel/es/ch04.json": "1cb57edfcc6c1bd148fd3fb61921e7d3441d96967c9444ce6233444593abc5fb",
     "research/daniel/es/ch05.json": "d0c51e381bdbe6a9d395119274540a518f2b0bede32ab7ca92964a9e7cbd4a79",
     "research/daniel/es/ch06.json": "50c7fc8ffd17e01aa08bef4b39cacc5f30e0d7128311a956b9a2bc3e61e3519c",
-    "research/daniel/es/ch07.json": "70c0140448a5d50ef6e63d39c582cd5bdcb677b7b72d91c7d35750c2cb8a7ca0",
-    "research/daniel/es/ch08.json": "13a973962d82f935d6bc9a6572afc6ecef5316db7115404eaf4bdc5ff288bd52",
-    "research/daniel/es/ch09.json": "19252bbf6e96b319055d16a34670e764a7feaf38e491f79484245e875b47b9bf",
+    "research/daniel/es/ch07.json": "4af69dc54eb42f9ae6dfbc3f1ae96306bdf4a47ce8af24a0131bac1f71b72c95",
+    "research/daniel/es/ch08.json": "57654d030e211d08a18ed40c4c66e50c5eaee11b826ca54b56020697ea64df72",
+    "research/daniel/es/ch09.json": "76cb23690cdfeedcfb00cf2238b6bd8e964b241973dd31f04578ebfcea412788",
     "research/daniel/es/ch10.json": "465540e6d5a1ed3e33ac73e6c84c2babb588533a132af3c0941599f2b864753b",
-    "research/daniel/es/ch11.json": "746921890dc3ecc5db9b7e12b8f4117d58a8f96458cc7badbab395a25d5ff646",
+    "research/daniel/es/ch11.json": "3b08ee7e6adc9310710bcb90a90b0516b46d3985bb8368fa085832be9d0139ac",
     "research/daniel/es/ch12.json": "02c511fcc76bd19eb1cd3fe4bf62ca74a6e99376e4d9c98fedbf0a37b33870dd",
     "research/daniel/en/ch01.json": "b628361c92460cd44659ab4238161a1554b81c9ebb3b6c4a37bab75beb22b884",
     "research/daniel/en/ch02.json": "be27712368dec7b4321887bdd18ac1ab295a62af6771ff4660409a9c2725bbb6",
@@ -5358,16 +7833,20 @@
     "research/daniel/en/ch04.json": "8a04e580de573dbceee6cd5c995591ad720db859fcc7324d51dc0e445d840594",
     "research/daniel/en/ch05.json": "567243e43ee272c5d2765dbd75f10f8080452b7d3fd0982f229c579c841b3468",
     "research/daniel/en/ch06.json": "88e0107be8130ca3d86e3880c026c0db1c0eeb88bee15fed723609b0a1bdaa83",
-    "research/daniel/en/ch07.json": "6270f48f15aae982b2b05a9ca3e63c631688c3f6f0d00f339220644d96fb622b",
-    "research/daniel/en/ch08.json": "a9414d51ea373ef9f708374b7ca9cb09c4ed7fd8ee599b26a55bfbe3f7635770",
-    "research/daniel/en/ch09.json": "3f4daec3eafb4ef631c08731b59479b8120872b97b0237f36bc48695c071d9ea",
+    "research/daniel/en/ch07.json": "936a2e8a065f5711ac06dfa4f9a79cebf7b9de48db99dafdce7b6459ffe558df",
+    "research/daniel/en/ch08.json": "aa9bc35547a6c6251b16f930fbb828a1e1f2ec4aacd6c9190e101fb61c770538",
+    "research/daniel/en/ch09.json": "6b8757a53f6a5269533722bbc0e87daf2a012963bdb37787ffc28186140f4eac",
     "research/daniel/en/ch10.json": "d7265854c5aaaaae387ec9859a328ffdcc5d597ef8f29eac4f9c187549b502fb",
-    "research/daniel/en/ch11.json": "73360b5702e8dbf93b7561436fe7b07fb8004a63ceac70b98971007224b746f5",
+    "research/daniel/en/ch11.json": "e53786218c18d1cbe0537575b2957f97f59074f14698d0a5a935b1b140c3bfd7",
     "research/daniel/en/ch12.json": "b1b72bed3234fb9a0e0a2a786a9536a4aa71ab47d9f69f7503fd68ed4cd62569",
     "research/daniel/reviews/fidelity/cross-review-root.json": "31cb0407176bc372c9b1ab114453a078045343936222e8ec2e2193d2a02264a4",
     "research/daniel/reviews/fidelity/word-order-ch12.json": "b571e89ec7b86b14fddd82c25a999bf1130938eb4931a26eb0f583c69294bc3c",
     "research/daniel/reviews/fidelity/word-order-root-ch02.json": "a433cfd2e65ba84ba3f4c1e8a2694d1ea72db5109effe078f54128f1b0ae68f0",
-    "research/daniel/reviews/fidelity/word-order.json": "40dec6a09013ac7cabc797f9a6474bed574256022df458cc4138c652a1e79654"
+    "research/daniel/reviews/fidelity/word-order.json": "40dec6a09013ac7cabc797f9a6474bed574256022df458cc4138c652a1e79654",
+    "research/daniel/reviews/gender-coverage.json": "e20945ba5ba42292deb70384dc445b3e1cefde3871954f5e18361ae7c59b274a",
+    "research/daniel/reviews/lexical-gender-a.json": "1fbf286f08e30576f496c17ebf1864e581ebc87acc7baf40ba88eb82fd4ed3c9",
+    "research/daniel/reviews/lexical-gender-b.json": "15998c0cbc07406ee21ce0792ee06e60c058b55c3089a152b4d3e9f53f8ad06b",
+    "research/daniel/lexical-gender-review.json": "401c23b0e2871e2f5c14e4ff9646bd772ecfd1221132b30733d9a5b0264ed5d5"
   },
   "limitations": [
     "These are AI-assisted chapter-sized reviews, not independent specialist certification.",

@@ -1009,6 +1009,80 @@
       "humanReview": "Human specialist review remains pending; this bounded second review is not whole-book certification."
     },
     {
+      "schemaVersion": 1,
+      "reviewDate": "2026-12-07",
+      "status": "complete-bounded-coverage-audit",
+      "scope": "Cross-book gender coverage review; Revelation component-link corrections documented alongside Daniel. Raw morphology and translation wording unchanged.",
+      "policy": "Preserve original wording, source order, raw morphology, and gender disagreements. Color source grammatical gender, never target-language agreement or inferred sex. Mixed spans may remain black unless independent parts can be grounded in source components.",
+      "implementedChanges": {
+        "revelation": [
+          {
+            "ref": "Rev.13.1",
+            "groupId": "Rev.13.1.g27",
+            "languages": [
+              "es",
+              "en"
+            ],
+            "change": "Explicitly bind blasfemia./blasphemy. to Rev.13.1.w027 component 0 (feminine), excluding neuter name w026. Leave genitive helper de/of without gender basis.",
+            "wordingUnchanged": true
+          },
+          {
+            "ref": "Rev.21.16",
+            "language": "es",
+            "groupIds": [
+              "Rev.21.16.g19",
+              "Rev.21.16.g20"
+            ],
+            "change": "Bind existing doce to w021 component0 (neuter), existing mil to w022 component0 (feminine).",
+            "wordingUnchanged": true
+          }
+        ]
+      },
+      "preservedCases": [
+        {
+          "ref": "Rev.21.16",
+          "language": "en",
+          "case": "Combined 12,000 represents neuter twelve plus feminine thousands; leave mixed black because target has no separate readable original-word portions."
+        },
+        {
+          "ref": "Dan.1.10",
+          "case": "mi señor / my lord combines common first-person suffix and masculine noun. Conservative black whole span is not automatically an error; explicit manual split can improve granularity."
+        },
+        {
+          "ref": "Dan.3.15",
+          "case": "mis manos / my hands similarly combines common possessive and feminine noun; possible future explicit split, without forced agreement."
+        },
+        {
+          "ref": "Dan.7.23",
+          "wordIds": [
+            "27FMs",
+            "27U8L"
+          ],
+          "case": "Existing notes withhold color for Thus source adjective Aampa and all source verb Vqi3fs; suspect raw analyses are preserved instead of silently applied."
+        },
+        {
+          "ref": "Rev.15.6",
+          "case": "Source λίθον is masculine stone; clean/bright adjectives carry source neuter ANS tags and remain black. Existing note explains ambiguous -ον analysis. No automatic agreement repair; black follows retained source n, not a special withholding mechanism."
+        }
+      ],
+      "limitations": [
+        "Mechanical complete coverage plus bounded manual alignment review is not an exhaustive linguistic edition or independent human philological review.",
+        "Do not require every original component to have an independently colored target when the target phrase cannot locate it unambiguously.",
+        "No attempt made to infer proper-name gender, first-person sex, or normalize neighboring words to a noun lexical classification.",
+        "Revelation zero unmarked nouns does not certify every raw Greek annotation; documented discrepancies remain visible."
+      ],
+      "sources": [
+        {
+          "title": "Open Scriptures Hebrew morphology codes",
+          "url": "https://hb.openscriptures.org/parsing/HebrewMorphologyCodes.html"
+        },
+        {
+          "title": "BDB Aramaic iddan lexical entry",
+          "url": "https://biblehub.com/bdb/5732.htm"
+        }
+      ]
+    },
+    {
       "status": "targeted-consistency-review",
       "languages": [
         "es",
@@ -12240,7 +12314,7 @@
     "research/revelation/es/ch10.json": "7386678048ef7c027459e402026734aabf8c02d60cef3beb8ceaccd436a95b51",
     "research/revelation/es/ch11.json": "f672a2d43860d6e5ea2a3d1389ddc39b5c49eef0ca04609f9d5ebf771ff36e07",
     "research/revelation/es/ch12.json": "b3e1c942ab74c91d27ffeb5f279752d9e2b1c6850b4a470c72e6239751581c40",
-    "research/revelation/es/ch13.json": "634055e59b2594dfde8cd6934011a372ce13a38b0919b0113bd4bf87e8860343",
+    "research/revelation/es/ch13.json": "7e92439faa388b645c21ae4b36c521d3cb22547c189d50a6a0b24c347d6fcf51",
     "research/revelation/es/ch14.json": "7c7d490dd006f1efed809d70c8455c09e79c57ef21e380bf080d85ca7c9b55ee",
     "research/revelation/es/ch15.json": "ab119de548282f049afbc8e5a19a353c1eb612d662dbf5b8c6f160b2c84af53a",
     "research/revelation/es/ch16.json": "06efff9136b8532e079a2e446487355fb30d8ec7fdab698bd420bcb27c523d5a",
@@ -12248,7 +12322,7 @@
     "research/revelation/es/ch18.json": "5fe3b2ad3f8f915352e7461f6c5cd0209372553843d712f6ac557ca1199f3430",
     "research/revelation/es/ch19.json": "94763c6e031accaf0ffb78788477e161a97d577184fb7dda6222f431a4dba82e",
     "research/revelation/es/ch20.json": "34f25adde9b45f238109b385d3fcad4cb7d18821d6b9ef6ca44f239a3644e735",
-    "research/revelation/es/ch21.json": "e8a1193231984507383e4645329411233435760f584a22b440b8f50f0c7be771",
+    "research/revelation/es/ch21.json": "ccca59f21f7654c25edad247c3396f3c0bd26f51a52933db4f880ff6ddbbb6f4",
     "research/revelation/es/ch22.json": "6a4bf2943af1bc928001bfc43d84bdbd4ef9742930e059d60c61ee6672692766",
     "research/revelation/en/ch01.json": "2de65de5c83be0743b0f775a4d4ec7d3870486d10bfec8bd950fadf3d5e8466b",
     "research/revelation/en/ch02.json": "2bf048ee52ebe05fec42b2a28ee0d74ada47bae857483e2e893ed9edd054bf2e",
@@ -12262,7 +12336,7 @@
     "research/revelation/en/ch10.json": "12ab349f7abb25fc559744da12169e7c1c90caf3984f0f3c17a462c86a5a6d25",
     "research/revelation/en/ch11.json": "4a9620edbc361e167deec45225fcc1ddf5893d6f4b24e860bb28cf2efc1da2d9",
     "research/revelation/en/ch12.json": "caffe2c4af4500c2e90d0424d2dfe0305b2e923d2888eac4d8ab002fbe994570",
-    "research/revelation/en/ch13.json": "e3ba331ef01daaa8a8277de8b42c98cc3ee2145657aea84564544e236d512737",
+    "research/revelation/en/ch13.json": "68beec9c9a1de4ff4b6b264eb49dbc34b8070d0269a72c49dd7643b5f8d8afed",
     "research/revelation/en/ch14.json": "8792d7f32e756caf415efdb0f2af6c98c740c31f1d4096d955ac99e0a74f379f",
     "research/revelation/en/ch15.json": "5f6c7aa24ece5ad06a55b5399a67cddf54335af3aeddfc49faae59dcfe15b9fb",
     "research/revelation/en/ch16.json": "3ffee4b184000bdbd2a1bb97ba98fd3991c2c643853025050db79feeae779119",
@@ -12274,6 +12348,7 @@
     "research/revelation/en/ch22.json": "f2bda87bcfd05b7069112704380c8c4817dd47c7d4fa8107a160446ea9ef47f3",
     "research/revelation/reviews/cross-age-wording.json": "38c37b7521a0f0d07ffff8cbce3c7c816b2b44bdba9f374b671ce89d228617a8",
     "research/revelation/reviews/cross-corpus-4-10-20.json": "101dbed9a6dd494fece0c20210f97abb65af5e0d1222a6ac19659b4cd6bedf59",
+    "research/revelation/reviews/cross-gender-coverage.json": "fe17e33479acd5e5d08925e0fcaceb46e03424244f1bed9a9e4c2b40c43ba271",
     "research/revelation/reviews/cross-helper-and-vessel-consistency.json": "af619343f1867c1110052d268878659a45dbeb95a895985fea46d0629ae6915f",
     "research/revelation/reviews/cross-review-07.json": "923263d485a2f767218d91ad43d0afbc12f26e14141a7247cd201e078d36ca50",
     "research/revelation/reviews/cross-review-13-21.json": "fe32fb6ce36a2d02af6bcd46851fc0161e438bf6abd4dd5ff9435312dd557f69",

@@ -226,6 +226,23 @@
     const grammar = el('div', 'grammar');
     word.components.forEach(c => {
       const p = el('p'); p.append(el('span', 'component-original', c.surface + ' '), el('strong', '', c.description), document.createTextNode(' '), el('code', '', c.code)); grammar.append(p);
+      if (c.genderReview) {
+        const review = c.genderReview;
+        const labels = language === 'en' ? {f:'feminine', m:'masculine', b:'both genders'} : {f:'femenino', m:'masculino', b:'ambos géneros'};
+        const details = el('details', 'editorial-notes');
+        details.append(el('summary', '', (language === 'en' ? 'Reviewed lexical gender: ' : 'Género léxico revisado: ') + labels[review.gender]));
+        details.append(el('p', 'detail-note', review.reason));
+        details.append(el('p', 'detail-note', language === 'en'
+          ? 'The source tag above is preserved. This review applies to the noun only; verbs, adjectives, pronouns, and suffixes retain their own morphology.'
+          : 'Se conserva arriba la etiqueta de la fuente. La revisión afecta solo al sustantivo; verbos, adjetivos, pronombres y sufijos mantienen su propia morfología.'));
+        review.sources.forEach(source => {
+          const p = el('p', 'detail-note');
+          const link = el('a', '', source.title);
+          link.href = source.url;
+          p.append(link); details.append(p);
+        });
+        grammar.append(details);
+      }
     }); panel.append(grammar);
     if (group?.note) panel.append(el('p', 'detail-note', group.note));
     if (word.notes?.length) panel.append(el('p', 'detail-note', word.notes.join(' ')));

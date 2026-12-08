@@ -1,11 +1,13 @@
-/* Local font previews; the published default remains DejaVu Sans. */
+/* Patrick Hand is the default poetry face; alternatives remain available. */
+:root{--poetry-font:PoetryHand,cursive}
+@font-face{font-family:PoetryHand;src:url(fonts/StudyHand-Oblique.ttf) format("truetype");font-weight:400;font-style:italic;font-display:swap}
 @font-face{font-family:StudyPoetry;src:url(fonts/DejaVuSans.ttf) format("truetype");font-weight:400;font-style:normal;font-display:swap}
 @font-face{font-family:StudyPoetry;src:url(fonts/DejaVuSans-Oblique.ttf) format("truetype");font-weight:400;font-style:italic;font-display:swap}
 @font-face{font-family:PoetryMono;src:url(fonts/DejaVuSansMono.ttf) format("truetype");font-weight:400;font-style:normal;font-display:swap}
 @font-face{font-family:PoetryMono;src:url(fonts/DejaVuSansMono-Oblique.ttf) format("truetype");font-weight:400;font-style:italic;font-display:swap}
 @font-face{font-family:PoetryCondensed;src:url(fonts/Oswald-Variable.ttf) format("truetype");font-weight:200 700;font-style:normal;font-display:swap}
 @font-face{font-family:PoetryHand;src:url(fonts/PatrickHand-Regular.ttf) format("truetype");font-weight:400;font-style:normal;font-display:swap}
-:root,[data-poetry-font="sans"]{--poetry-font:StudyPoetry,Arial,sans-serif}
+[data-poetry-font="sans"]{--poetry-font:StudyPoetry,Arial,sans-serif}
 [data-poetry-font="mono"]{--poetry-font:PoetryMono,monospace}
 [data-poetry-font="condensed"]{--poetry-font:PoetryCondensed,sans-serif}
 [data-poetry-font="hand"]{--poetry-font:PoetryHand,cursive}

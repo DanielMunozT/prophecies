@@ -4,7 +4,7 @@
   const spanish = language === 'es';
   const choices = [
     { key: 'sans', letter: 'A', family: 'DejaVu Sans',
-      title: spanish ? 'Actual' : 'Current',
+      title: spanish ? 'Sans clásica' : 'Classic sans',
       description: spanish ? 'Formas abiertas y sencillas, con un contraste suave frente a la prosa.' : 'Open, simple shapes with a gentle contrast against the prose.' },
     { key: 'mono', letter: 'B', family: 'DejaVu Sans Mono',
       title: spanish ? 'Monoespaciada' : 'Monospaced',
@@ -13,7 +13,7 @@
       title: spanish ? 'Alta y estrecha' : 'Tall and narrow',
       description: spanish ? 'Trazos compactos y verticales que distinguen la poesía con claridad.' : 'Compact, vertical shapes that clearly distinguish the poetry.' },
     { key: 'hand', letter: 'D', family: 'Patrick Hand',
-      title: spanish ? 'Manuscrita vertical' : 'Upright handwriting',
+      title: spanish ? 'Actual · manuscrita vertical' : 'Current · upright handwriting',
       description: spanish ? 'Un trazo manuscrito informal; las palabras proporcionadas siguen en cursiva.' : 'An informal handwritten style; supplied words remain italic.' },
   ];
   const container = document.getElementById('comparisons');

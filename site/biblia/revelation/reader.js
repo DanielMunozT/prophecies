@@ -44,7 +44,7 @@
     design: Object.hasOwn(descriptions, params.get('design')) ? params.get('design') : 'interlineal',
     pronunciation: params.get('pron') !== '0',
     color: params.get('color') !== '0',
-    poetryFont: ['sans','mono','condensed','hand'].includes(params.get('poetryFont')) ? params.get('poetryFont') : 'sans',
+    poetryFont: ['sans','mono','condensed','hand'].includes(params.get('poetryFont')) ? params.get('poetryFont') : 'hand',
     large: params.get('size') === 'large',
     selected: data.words[params.get('word')] ? params.get('word') : null,
     group: null,
@@ -62,7 +62,7 @@
     url.searchParams.set('design', state.design);
     url.searchParams.set('pron', state.pronunciation ? '1' : '0');
     url.searchParams.set('color', state.color ? '1' : '0');
-    if (state.poetryFont !== 'sans') url.searchParams.set('poetryFont', state.poetryFont);
+    if (state.poetryFont !== 'hand') url.searchParams.set('poetryFont', state.poetryFont);
     if (state.large) url.searchParams.set('size', 'large');
     if (state.selected) url.searchParams.set('word', state.selected);
     if (state.selected && state.lemma) url.searchParams.set('lemma', state.lemma);

@@ -14,4 +14,6 @@ mkdir -p _site
 cp -R site/. _site/
 "$quarto_bin" render books/daniel --to html
 "$quarto_bin" render books/revelation --to html
+"$quarto_bin" render books/es/daniel --to html
+"$quarto_bin" render books/es/revelation --to html
 python3 scripts/check-site.py _site

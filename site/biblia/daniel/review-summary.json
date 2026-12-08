@@ -6,11 +6,11 @@
   "languages": {
     "es": {
       "reviewedVerses": 357,
-      "suppliedSpans": 436
+      "suppliedSpans": 441
     },
     "en": {
       "reviewedVerses": 357,
-      "suppliedSpans": 501
+      "suppliedSpans": 503
     }
   },
   "reviewedVerses": 357,
@@ -4445,6 +4445,881 @@
         "No theological or prophetic identification was introduced.",
         "No public rebuild, commit or push."
       ]
+    },
+    {
+      "status": "completed",
+      "checkedRefs": [
+        "Dan.12.1",
+        "Dan.12.2",
+        "Dan.12.3",
+        "Dan.12.4",
+        "Dan.12.5",
+        "Dan.12.6",
+        "Dan.12.7",
+        "Dan.12.8",
+        "Dan.12.9",
+        "Dan.12.10",
+        "Dan.12.11",
+        "Dan.12.12",
+        "Dan.12.13"
+      ],
+      "scope": "Final original-word-order attachment review against pinned source scaffold/corpus and regenerated ordered previews; this is an agent review, not specialist certification.",
+      "changes": [
+        {
+          "ref": "Dan.12.1",
+          "details": "Restored overt definite time articles now that demonstratives follow their nouns; explicit component references preserve article/noun colors. Spanish postnominal gran corrected to grande."
+        },
+        {
+          "ref": "Dan.12.2",
+          "details": "Moved the supplied la/the article into the ground/tierra segment, preventing tierra de la polvo and keeping supplied status. Blank legacy article group absorbs into g4 with reason."
+        },
+        {
+          "refs": [
+            "Dan.12.4",
+            "Dan.12.10"
+          ],
+          "details": "Lowercased canonical many/Muchos when now mid-clause after source-order arrangement."
+        },
+        {
+          "ref": "Dan.12.10",
+          "details": "Negative particle group27mri now Y no/And not; source quantifier27U84 now ninguno de/any of, preserving no-member scope. Spanish singular verb agreement with ninguno is explicitly noted while original plural morphology remains unchanged."
+        },
+        {
+          "refs": [
+            "Dan.12.1",
+            "Dan.12.7",
+            "Dan.12.12"
+          ],
+          "details": "English nominalizer one marked supplied in three participial phrases; source article and participle remain linked."
+        },
+        {
+          "ref": "Dan.12.6",
+          "details": "Updated note to describe source-ordered until how long rather than obsolete natural target order."
+        },
+        {
+          "ref": "Dan.12.12",
+          "details": "Spanish tres centenas expresses 300 with separate source IDs and colors (feminine numeral272Kd; common-gender hundred27LPE), preserving original numeric order without a renderer change. Full count remains1335 days; verse note explains."
+        }
+      ]
+    },
+    {
+      "status": "completed-with-documented-uncertainties",
+      "checkedRefs": [
+        "Dan.2.1",
+        "Dan.2.2",
+        "Dan.2.3",
+        "Dan.2.4",
+        "Dan.2.5",
+        "Dan.2.6",
+        "Dan.2.7",
+        "Dan.2.8",
+        "Dan.2.9",
+        "Dan.2.10",
+        "Dan.2.11",
+        "Dan.2.12",
+        "Dan.2.13",
+        "Dan.2.14",
+        "Dan.2.15",
+        "Dan.2.16",
+        "Dan.2.17",
+        "Dan.2.18",
+        "Dan.2.19",
+        "Dan.2.20",
+        "Dan.2.21",
+        "Dan.2.22",
+        "Dan.2.23",
+        "Dan.2.24",
+        "Dan.2.25",
+        "Dan.2.26",
+        "Dan.2.27",
+        "Dan.2.28",
+        "Dan.2.29",
+        "Dan.2.30",
+        "Dan.2.31",
+        "Dan.2.32",
+        "Dan.2.33",
+        "Dan.2.34",
+        "Dan.2.35",
+        "Dan.2.36",
+        "Dan.2.37",
+        "Dan.2.38",
+        "Dan.2.39",
+        "Dan.2.40",
+        "Dan.2.41",
+        "Dan.2.42",
+        "Dan.2.43",
+        "Dan.2.44",
+        "Dan.2.45",
+        "Dan.2.46",
+        "Dan.2.47",
+        "Dan.2.48",
+        "Dan.2.49"
+      ],
+      "scope": "Full reordered Spanish/English prose reread in batches1–25 and26–49; source-word anchors checked for changed prepositions, pronouns, negation and inflected expansions. Original-token order is checked mechanically across the entire book.",
+      "changes": [
+        {
+          "language": "es",
+          "groupId": "Dan.2.3.g4",
+          "before": "les",
+          "after": "a ellos"
+        },
+        {
+          "language": "es",
+          "groupId": "Dan.2.5.g11",
+          "before": "no me dais a conocer",
+          "after": "no me dais a conocer"
+        },
+        {
+          "language": "es",
+          "groupId": "Dan.2.5.g17",
+          "before": "serán convertidas en",
+          "after": "serán convertidas"
+        },
+        {
+          "language": "es",
+          "groupId": "Dan.2.5.g18",
+          "before": "un montón de escombros.",
+          "after": "en un montón de escombros."
+        },
+        {
+          "language": "es",
+          "groupId": "Dan.2.6.g9",
+          "before": "gran",
+          "after": "grande"
+        },
+        {
+          "language": "es",
+          "groupId": "Dan.2.9.g5",
+          "before": "no me dais a conocer",
+          "after": "no me dais a conocer"
+        },
+        {
+          "language": "es",
+          "groupId": "Dan.2.10.g6",
+          "before": "«No hay",
+          "after": "No hay"
+        },
+        {
+          "language": "es",
+          "groupId": "Dan.2.10.g19",
+          "before": "ningún",
+          "after": "todo no"
+        },
+        {
+          "language": "es",
+          "groupId": "Dan.2.11.g7",
+          "before": "no hay",
+          "after": "no hay"
+        },
+        {
+          "language": "es",
+          "groupId": "Dan.2.11.g19",
+          "before": "no está",
+          "after": "no está"
+        },
+        {
+          "language": "es",
+          "groupId": "Dan.2.16.g7",
+          "before": "le diera",
+          "after": "a él diera"
+        },
+        {
+          "language": "es",
+          "groupId": "Dan.2.17.g6",
+          "before": "dio a conocer a",
+          "after": "dio a conocer"
+        },
+        {
+          "language": "es",
+          "groupId": "Dan.2.17.g7",
+          "before": "Ananías,",
+          "after": "a Ananías,"
+        },
+        {
+          "language": "es",
+          "groupId": "Dan.2.18.g14",
+          "before": "no destruyeran a",
+          "after": "no destruyeran a"
+        },
+        {
+          "language": "es",
+          "groupId": "Dan.2.20.g19",
+          "before": "suyos.",
+          "after": "de él."
+        },
+        {
+          "language": "es",
+          "groupId": "Dan.2.23.g4",
+          "before": "te doy gracias",
+          "after": "a ti, doy gracias"
+        },
+        {
+          "language": "es",
+          "groupId": "Dan.2.23.g5",
+          "before": "y te alabo,",
+          "after": "y alabo,"
+        },
+        {
+          "language": "es",
+          "groupId": "Dan.2.24.g11",
+          "before": "para destruir a",
+          "after": "para destruir"
+        },
+        {
+          "language": "es",
+          "groupId": "Dan.2.24.g12",
+          "before": "los sabios de",
+          "after": "a los sabios de"
+        },
+        {
+          "language": "es",
+          "groupId": "Dan.2.24.g17",
+          "before": "le",
+          "after": "a él"
+        },
+        {
+          "language": "es",
+          "groupId": "Dan.2.24.g20",
+          "before": "«No destruyas a",
+          "after": "No destruyas"
+        },
+        {
+          "language": "es",
+          "groupId": "Dan.2.24.g21",
+          "before": "los sabios de",
+          "after": "a los sabios de"
+        },
+        {
+          "language": "es",
+          "groupId": "Dan.2.25.g11",
+          "before": "le",
+          "after": "a él"
+        },
+        {
+          "language": "es",
+          "groupId": "Dan.2.25.g10",
+          "before": "dijo:",
+          "after": "dijo:"
+        },
+        {
+          "language": "es",
+          "groupId": "Dan.2.27.g16",
+          "before": "no pueden",
+          "after": "no pueden"
+        },
+        {
+          "language": "es",
+          "groupId": "Dan.2.28.g7",
+          "before": "y ha dado a conocer al",
+          "after": "y ha dado a conocer"
+        },
+        {
+          "language": "es",
+          "groupId": "Dan.2.28.g8",
+          "before": "rey",
+          "after": "al rey"
+        },
+        {
+          "language": "es",
+          "groupId": "Dan.2.30.g4",
+          "before": "se me ha revelado",
+          "after": "ha sido revelado a mí"
+        },
+        {
+          "language": "es",
+          "groupId": "Dan.2.30.g18",
+          "before": "den a conocer al",
+          "after": "den a conocer"
+        },
+        {
+          "language": "es",
+          "groupId": "Dan.2.30.g19",
+          "before": "rey",
+          "after": "al rey"
+        },
+        {
+          "language": "es",
+          "groupId": "Dan.2.30.g22",
+          "before": "y conozcas",
+          "after": "conozcas"
+        },
+        {
+          "language": "es",
+          "groupId": "Dan.2.30.g23",
+          "before": "los pensamientos de",
+          "after": "y los pensamientos de"
+        },
+        {
+          "language": "es",
+          "groupId": "Dan.2.34.g17",
+          "before": "y los trituró.",
+          "after": "y trituró a ellos."
+        },
+        {
+          "language": "es",
+          "groupId": "Dan.2.35.g17",
+          "before": "los",
+          "after": "a ellos"
+        },
+        {
+          "language": "es",
+          "groupId": "Dan.2.35.g19",
+          "before": "y ningún",
+          "after": "y todo no"
+        },
+        {
+          "language": "es",
+          "groupId": "Dan.2.35.g31",
+          "before": "gran",
+          "after": "grande"
+        },
+        {
+          "language": "es",
+          "groupId": "Dan.2.37.g5",
+          "before": "a",
+          "after": "a ti"
+        },
+        {
+          "language": "es",
+          "groupId": "Dan.2.37.g6",
+          "before": "quien",
+          "after": "que"
+        },
+        {
+          "language": "es",
+          "groupId": "Dan.2.39.g8",
+          "before": "tercer",
+          "after": "tercero"
+        },
+        {
+          "language": "es",
+          "groupId": "Dan.2.43.g8",
+          "before": "se mezclarán",
+          "after": "estarán mezclándose"
+        },
+        {
+          "language": "es",
+          "groupId": "Dan.2.43.g15",
+          "before": "no se adherirán",
+          "after": "no estarán adhiriéndose"
+        },
+        {
+          "language": "es",
+          "groupId": "Dan.2.43.g24",
+          "before": "no se mezcla",
+          "after": "no se mezcla"
+        },
+        {
+          "language": "es",
+          "groupId": "Dan.2.44.g11",
+          "before": "",
+          "after": "por eras"
+        },
+        {
+          "language": "es",
+          "groupId": "Dan.2.44.g12",
+          "before": "no será destruido",
+          "after": "no será destruido"
+        },
+        {
+          "language": "es",
+          "groupId": "Dan.2.44.g17",
+          "before": "no será dejado",
+          "after": "no será dejado"
+        },
+        {
+          "language": "es",
+          "groupId": "Dan.2.44.g28",
+          "before": "por los siglos.",
+          "after": "por las eras."
+        },
+        {
+          "language": "es",
+          "groupId": "Dan.2.45.g19",
+          "before": "gran",
+          "after": "grande"
+        },
+        {
+          "language": "es",
+          "groupId": "Dan.2.45.g21",
+          "before": "ha dado a conocer al",
+          "after": "ha dado a conocer"
+        },
+        {
+          "language": "es",
+          "groupId": "Dan.2.45.g22",
+          "before": "rey",
+          "after": "al rey"
+        },
+        {
+          "language": "es",
+          "groupId": "Dan.2.46.g8",
+          "before": "se postró ante",
+          "after": "se postró"
+        },
+        {
+          "language": "es",
+          "groupId": "Dan.2.46.g9",
+          "before": "Daniel,",
+          "after": "ante Daniel,"
+        },
+        {
+          "language": "es",
+          "groupId": "Dan.2.48.g3",
+          "before": "engrandeció a",
+          "after": "engrandeció"
+        },
+        {
+          "language": "es",
+          "groupId": "Dan.2.48.g4",
+          "before": "Daniel,",
+          "after": "a Daniel,"
+        },
+        {
+          "language": "es",
+          "groupId": "Dan.2.48.g7",
+          "before": "le dio",
+          "after": "a él dio"
+        },
+        {
+          "language": "es",
+          "groupId": "Dan.2.49.g5",
+          "before": "y este designó a",
+          "after": "y este designó"
+        },
+        {
+          "language": "es",
+          "groupId": "Dan.2.49.g6",
+          "before": "Sadrac,",
+          "after": "a Sadrac,"
+        },
+        {
+          "language": "en",
+          "groupId": "Dan.2.7.g4",
+          "before": "“Let",
+          "after": "“May"
+        },
+        {
+          "language": "en",
+          "groupId": "Dan.2.10.g19",
+          "before": "no",
+          "after": "any not"
+        },
+        {
+          "language": "en",
+          "groupId": "Dan.2.15.g17",
+          "before": "Daniel",
+          "after": "to Daniel"
+        },
+        {
+          "language": "en",
+          "groupId": "Dan.2.15.g18",
+          "before": "know",
+          "after": "known"
+        },
+        {
+          "language": "en",
+          "groupId": "Dan.2.17.g6",
+          "before": "he made known to",
+          "after": "he made known"
+        },
+        {
+          "language": "en",
+          "groupId": "Dan.2.17.g7",
+          "before": "Hananiah,",
+          "after": "to Hananiah,"
+        },
+        {
+          "language": "en",
+          "groupId": "Dan.2.20.g19",
+          "before": "his.",
+          "after": "of him."
+        },
+        {
+          "language": "en",
+          "groupId": "Dan.2.23.g4",
+          "before": "thank",
+          "after": "give thanks"
+        },
+        {
+          "language": "en",
+          "groupId": "Dan.2.23.g6",
+          "before": "thee,",
+          "after": "to thee,"
+        },
+        {
+          "language": "en",
+          "groupId": "Dan.2.25.g10",
+          "before": "he said",
+          "after": "he said:"
+        },
+        {
+          "language": "en",
+          "groupId": "Dan.2.25.g22",
+          "before": "the king",
+          "after": "to the king"
+        },
+        {
+          "language": "en",
+          "groupId": "Dan.2.25.g23",
+          "before": "know",
+          "after": "known"
+        },
+        {
+          "language": "en",
+          "groupId": "Dan.2.27.g16",
+          "before": "cannot",
+          "after": "can not"
+        },
+        {
+          "language": "en",
+          "groupId": "Dan.2.28.g8",
+          "before": "the king",
+          "after": "to the king"
+        },
+        {
+          "language": "en",
+          "groupId": "Dan.2.28.g10",
+          "before": "know",
+          "after": "known"
+        },
+        {
+          "language": "en",
+          "groupId": "Dan.2.30.g19",
+          "before": "the king",
+          "after": "to the king"
+        },
+        {
+          "language": "en",
+          "groupId": "Dan.2.30.g20",
+          "before": "know",
+          "after": "known"
+        },
+        {
+          "language": "en",
+          "groupId": "Dan.2.30.g22",
+          "before": "and thou mayest know",
+          "after": "thou mayest know"
+        },
+        {
+          "language": "en",
+          "groupId": "Dan.2.30.g23",
+          "before": "the thoughts of",
+          "after": "and the thoughts of"
+        },
+        {
+          "language": "en",
+          "groupId": "Dan.2.35.g19",
+          "before": "and no",
+          "after": "and any not"
+        },
+        {
+          "language": "en",
+          "groupId": "Dan.2.37.g5",
+          "before": "to",
+          "after": "to thee"
+        },
+        {
+          "language": "en",
+          "groupId": "Dan.2.37.g6",
+          "before": "whom",
+          "after": "that"
+        },
+        {
+          "language": "en",
+          "groupId": "Dan.2.44.g11",
+          "before": "never",
+          "after": "for the ages not"
+        },
+        {
+          "language": "en",
+          "groupId": "Dan.2.45.g22",
+          "before": "the king",
+          "after": "to the king"
+        },
+        {
+          "language": "en",
+          "groupId": "Dan.2.45.g23",
+          "before": "know",
+          "after": "known"
+        },
+        {
+          "language": "en",
+          "groupId": "Dan.2.46.g8",
+          "before": "bowed down to",
+          "after": "bowed down"
+        },
+        {
+          "language": "en",
+          "groupId": "Dan.2.46.g9",
+          "before": "Daniel,",
+          "after": "to Daniel,"
+        }
+      ],
+      "limitations": [
+        "Contiguous functional compounds such as Aramaic because and compound proper names can have one target expression spanning their source tokens; pronunciation retains every token in order.",
+        "Same-word inflection and bound suffixes can use natural target grammar.",
+        "Not human specialist certification."
+      ]
+    },
+    {
+      "status": "source-order-fragments-and-sentence-review-complete",
+      "checkedRefs": [
+        "Dan.5.4",
+        "Dan.5.23",
+        "Dan.7.6",
+        "Dan.7.7",
+        "Dan.7.8",
+        "Dan.7.20",
+        "Dan.7.24",
+        "Dan.8.3",
+        "Dan.8.5",
+        "Dan.8.7",
+        "Dan.8.8",
+        "Dan.8.9",
+        "Dan.8.20",
+        "Dan.8.21",
+        "Dan.8.22"
+      ],
+      "changes": [
+        {
+          "language": "es",
+          "ref": "Dan.7.6",
+          "groupOrderBefore": [
+            "g10",
+            "g11"
+          ],
+          "groupOrderAfter": [
+            "g11",
+            "g10"
+          ],
+          "sourceSequence": [
+            "27zFY",
+            "27Rhm"
+          ],
+          "note": "Se conserva el orden escrito del sustantivo y el numeral/calificativo: alas cuatro. Las cuatro cabezas sí presentan numeral antes del sustantivo en arameo; ese orden se conserva."
+        },
+        {
+          "language": "es",
+          "ref": "Dan.7.7",
+          "groupOrderBefore": [
+            "g36",
+            "g37"
+          ],
+          "groupOrderAfter": [
+            "g37",
+            "g36"
+          ],
+          "sourceSequence": [
+            "271wp",
+            "27aq2"
+          ],
+          "note": "Se conserva el orden escrito del sustantivo y el numeral/calificativo: cuernos diez."
+        },
+        {
+          "language": "es",
+          "ref": "Dan.7.8",
+          "groupOrderBefore": [
+            "g13",
+            "g14"
+          ],
+          "groupOrderAfter": [
+            "g14",
+            "g13"
+          ],
+          "sourceSequence": [
+            "27Xnm",
+            "27V6c"
+          ],
+          "note": "Se conserva el orden escrito del sustantivo y el numeral/calificativo: cuernos primeros."
+        },
+        {
+          "language": "es",
+          "ref": "Dan.7.20",
+          "groupOrderBefore": [
+            "g3",
+            "g4"
+          ],
+          "groupOrderAfter": [
+            "g4",
+            "g3"
+          ],
+          "sourceSequence": [
+            "27mrd",
+            "278NY"
+          ],
+          "note": "Se conserva el orden escrito del sustantivo y el numeral/calificativo: cuernos diez."
+        },
+        {
+          "language": "es",
+          "ref": "Dan.7.24",
+          "groupOrderBefore": [
+            "g2",
+            "g3"
+          ],
+          "groupOrderAfter": [
+            "g3",
+            "g2"
+          ],
+          "sourceSequence": [
+            "27p8s",
+            "27u7q"
+          ],
+          "note": "Se conserva el orden escrito del sustantivo y el numeral/calificativo: cuernos diez."
+        },
+        {
+          "language": "en",
+          "ref": "Dan.7.6",
+          "groupOrderBefore": [
+            "g10",
+            "g11"
+          ],
+          "groupOrderAfter": [
+            "g11",
+            "g10"
+          ],
+          "sourceSequence": [
+            "27zFY",
+            "27Rhm"
+          ],
+          "note": "The written noun–number/modifier order is preserved: wings four.Four heads has the numeral before the noun in Aramaic; that order remains unchanged."
+        },
+        {
+          "language": "en",
+          "ref": "Dan.7.7",
+          "groupOrderBefore": [
+            "g36",
+            "g37"
+          ],
+          "groupOrderAfter": [
+            "g37",
+            "g36"
+          ],
+          "sourceSequence": [
+            "271wp",
+            "27aq2"
+          ],
+          "note": "The written noun–number/modifier order is preserved: horns ten."
+        },
+        {
+          "language": "en",
+          "ref": "Dan.7.8",
+          "groupOrderBefore": [
+            "g13",
+            "g14"
+          ],
+          "groupOrderAfter": [
+            "g14",
+            "g13"
+          ],
+          "sourceSequence": [
+            "27Xnm",
+            "27V6c"
+          ],
+          "note": "The written noun–number/modifier order is preserved: horns first."
+        },
+        {
+          "language": "en",
+          "ref": "Dan.7.20",
+          "groupOrderBefore": [
+            "g3",
+            "g4"
+          ],
+          "groupOrderAfter": [
+            "g4",
+            "g3"
+          ],
+          "sourceSequence": [
+            "27mrd",
+            "278NY"
+          ],
+          "note": "The written noun–number/modifier order is preserved: horns ten."
+        },
+        {
+          "language": "en",
+          "ref": "Dan.7.24",
+          "groupOrderBefore": [
+            "g2",
+            "g3"
+          ],
+          "groupOrderAfter": [
+            "g3",
+            "g2"
+          ],
+          "sourceSequence": [
+            "27p8s",
+            "27u7q"
+          ],
+          "note": "The written noun–number/modifier order is preserved: horns ten."
+        },
+        {
+          "language": "es",
+          "ref": "Dan.8.3",
+          "sourceSequence": [
+            "275sF",
+            "27Rdh"
+          ],
+          "note": "Se conserva el orden escrito: carnero uno."
+        },
+        {
+          "language": "es",
+          "ref": "Dan.8.9",
+          "sourceSequence": [
+            "27udF",
+            "27Sy4"
+          ],
+          "note": "Se conserva el orden escrito: cuerno uno pequeño."
+        },
+        {
+          "language": "es",
+          "ref": "Dan.8.21",
+          "sourceSequence": [
+            "27pPj",
+            "27n48"
+          ],
+          "note": "Se conserva el orden escrito: rey primero."
+        },
+        {
+          "language": "en",
+          "ref": "Dan.8.3",
+          "sourceSequence": [
+            "275sF",
+            "27Rdh"
+          ],
+          "note": "The written order is retained: ram one."
+        },
+        {
+          "language": "en",
+          "ref": "Dan.8.9",
+          "sourceSequence": [
+            "27udF",
+            "27Sy4"
+          ],
+          "note": "The written order is retained: horn one little."
+        },
+        {
+          "language": "en",
+          "ref": "Dan.8.21",
+          "sourceSequence": [
+            "27pPj",
+            "27n48"
+          ],
+          "note": "The written order is retained: king first."
+        },
+        {
+          "language": "en",
+          "ref": "Dan.8.7",
+          "sourceSequence": [
+            "27aoc",
+            "27aM6"
+          ],
+          "note": "Split absorbed numeral from its two horns: two / horns of it preserves numeral-token then possessed-noun token."
+        }
+      ],
+      "limitations": [
+        "No full-book source-order transformation, public rebuild or export was run.",
+        "No source/corpus morphology changed, and no theological interpretation added."
+      ]
     }
   ],
   "inputHashes": {
@@ -4465,31 +5340,34 @@
     "research/daniel/reviews/fidelity/ch11a.json": "487c302c4f6c61e409be603a79cc55bafa7abaf6ff6c75f0528991c025dbfca5",
     "research/daniel/reviews/fidelity/ch11b.json": "f898213b24a0d03413c7661e4eb52861852b84a0d9094187bb978b8bc614bd3a",
     "research/daniel/reviews/fidelity/ch12.json": "f8883a622c2c41f4f2add5dae781b167b9b8696f08559498f2da3ee60940c6c7",
-    "research/daniel/es/ch01.json": "e7d4652d848e0562af1edf78bb1965cc790ed9f85062c80d408ebd9745ef8bf4",
-    "research/daniel/es/ch02.json": "87b96aa192514e63188bee2e6ae24da158b907cd6aced8bccefd25dc080da6c3",
-    "research/daniel/es/ch03.json": "4419245299ab27662cba1d08a8ca21b90b3e9f4b064b2e85813d3cd3df2d6e98",
-    "research/daniel/es/ch04.json": "22e5125c940b2146d4a68d9e93b306104c87dd1ffdcb320246eb45c819611129",
-    "research/daniel/es/ch05.json": "83b2c2689e68f2f6fcd0b18122884d63c0d42e92fe2763a549ae30687dbb6857",
-    "research/daniel/es/ch06.json": "c802044d6e69363f81b00b4368ea16889d72f9c60e46d752a51030678f901d85",
-    "research/daniel/es/ch07.json": "1fb3937d3c133fc5f8a1d27258a049e2846c6a40387e2d1126947496ad647481",
-    "research/daniel/es/ch08.json": "915af82a6c9ece29a9baac8ff4f9c8ea3c672310a1bd6fda32a236258d18ae4b",
-    "research/daniel/es/ch09.json": "56345f16de7e8e42b215086089e60a1d358a967c3478608321f4e9e9bbed826e",
-    "research/daniel/es/ch10.json": "a4e3ead91c0c1b3448b11a0aac8afaa5ce51d2ce131b682bece13327b734c0b7",
-    "research/daniel/es/ch11.json": "6460a05b6b752df34a64596f992012f88430d78cb61a2905a358edfcd09244b8",
-    "research/daniel/es/ch12.json": "86569f522b07e18a9e504bcc3ece5874820e7e71585ba635f1f47374b46e65e3",
-    "research/daniel/en/ch01.json": "14acdf9d617d3a8b06476b5fc921efc8db87fda9c65e9aab86cf3134eddbd327",
-    "research/daniel/en/ch02.json": "dbe625c3f0e49532db55a1610bfe9d98805e201d13db09d97302da729239643a",
-    "research/daniel/en/ch03.json": "9fa995845ed3ae79e43a83969ee034b0d0170dbb40f4f20c399c627d5f21b704",
-    "research/daniel/en/ch04.json": "ecabddc2048bea453cff5012258c83db65eec5d5daa9bd4ad4c5a12ac1db7d6e",
-    "research/daniel/en/ch05.json": "11336dce9cfad227b39b0b2e761498f7074b54c7c3605869bc1da68b00a02e73",
-    "research/daniel/en/ch06.json": "969cfdbdf666511ced0f4720130f7d576d556e129f4d4dd632037dc0251b2cc7",
-    "research/daniel/en/ch07.json": "145dff8f13b1f150c2002a9dda112c25ea214fb3133ef357d64c37ce3be082c0",
-    "research/daniel/en/ch08.json": "c8a0f3ad89b4312913105aac811e75a08d6c6eb6e423ec392d865729b0756562",
-    "research/daniel/en/ch09.json": "489c132730ed60b7c9e38932a2faf5273cb76c16b3c5be3236efe524c0d8167f",
-    "research/daniel/en/ch10.json": "ed3898f3027ed308d5ad3ab1dd9ba95c37b6b5257768ae71cb5357edf6742f2f",
-    "research/daniel/en/ch11.json": "a3131a04fc4f1f07384cdb5c87a6f55faa9809581a99b6040f5d7d2c0cfd22d8",
-    "research/daniel/en/ch12.json": "d9c2c945c0b8a3be38e2499cca9ec97d771b9c413b1f9fc72ca8a11586ce4087",
-    "research/daniel/reviews/fidelity/cross-review-root.json": "31cb0407176bc372c9b1ab114453a078045343936222e8ec2e2193d2a02264a4"
+    "research/daniel/es/ch01.json": "765596694280716cc39a5db3ddf4139dbe9a0f930cf0a1e8880349ecd80133ce",
+    "research/daniel/es/ch02.json": "93d75dc2243d5f785dca893d40480a12b33a9b592d7508ffb3b6351cfe6b18d0",
+    "research/daniel/es/ch03.json": "3bcd0da58fb671833a88a84f9e4c741aa2b9955ad722be5f23d93585209d370b",
+    "research/daniel/es/ch04.json": "1cb57edfcc6c1bd148fd3fb61921e7d3441d96967c9444ce6233444593abc5fb",
+    "research/daniel/es/ch05.json": "d0c51e381bdbe6a9d395119274540a518f2b0bede32ab7ca92964a9e7cbd4a79",
+    "research/daniel/es/ch06.json": "50c7fc8ffd17e01aa08bef4b39cacc5f30e0d7128311a956b9a2bc3e61e3519c",
+    "research/daniel/es/ch07.json": "70c0140448a5d50ef6e63d39c582cd5bdcb677b7b72d91c7d35750c2cb8a7ca0",
+    "research/daniel/es/ch08.json": "13a973962d82f935d6bc9a6572afc6ecef5316db7115404eaf4bdc5ff288bd52",
+    "research/daniel/es/ch09.json": "19252bbf6e96b319055d16a34670e764a7feaf38e491f79484245e875b47b9bf",
+    "research/daniel/es/ch10.json": "465540e6d5a1ed3e33ac73e6c84c2babb588533a132af3c0941599f2b864753b",
+    "research/daniel/es/ch11.json": "746921890dc3ecc5db9b7e12b8f4117d58a8f96458cc7badbab395a25d5ff646",
+    "research/daniel/es/ch12.json": "02c511fcc76bd19eb1cd3fe4bf62ca74a6e99376e4d9c98fedbf0a37b33870dd",
+    "research/daniel/en/ch01.json": "b628361c92460cd44659ab4238161a1554b81c9ebb3b6c4a37bab75beb22b884",
+    "research/daniel/en/ch02.json": "be27712368dec7b4321887bdd18ac1ab295a62af6771ff4660409a9c2725bbb6",
+    "research/daniel/en/ch03.json": "12e916504fee3dea06cab99738d559b2e38a80d11887b25a425c4a36b495907b",
+    "research/daniel/en/ch04.json": "8a04e580de573dbceee6cd5c995591ad720db859fcc7324d51dc0e445d840594",
+    "research/daniel/en/ch05.json": "567243e43ee272c5d2765dbd75f10f8080452b7d3fd0982f229c579c841b3468",
+    "research/daniel/en/ch06.json": "88e0107be8130ca3d86e3880c026c0db1c0eeb88bee15fed723609b0a1bdaa83",
+    "research/daniel/en/ch07.json": "6270f48f15aae982b2b05a9ca3e63c631688c3f6f0d00f339220644d96fb622b",
+    "research/daniel/en/ch08.json": "a9414d51ea373ef9f708374b7ca9cb09c4ed7fd8ee599b26a55bfbe3f7635770",
+    "research/daniel/en/ch09.json": "3f4daec3eafb4ef631c08731b59479b8120872b97b0237f36bc48695c071d9ea",
+    "research/daniel/en/ch10.json": "d7265854c5aaaaae387ec9859a328ffdcc5d597ef8f29eac4f9c187549b502fb",
+    "research/daniel/en/ch11.json": "73360b5702e8dbf93b7561436fe7b07fb8004a63ceac70b98971007224b746f5",
+    "research/daniel/en/ch12.json": "b1b72bed3234fb9a0e0a2a786a9536a4aa71ab47d9f69f7503fd68ed4cd62569",
+    "research/daniel/reviews/fidelity/cross-review-root.json": "31cb0407176bc372c9b1ab114453a078045343936222e8ec2e2193d2a02264a4",
+    "research/daniel/reviews/fidelity/word-order-ch12.json": "b571e89ec7b86b14fddd82c25a999bf1130938eb4931a26eb0f583c69294bc3c",
+    "research/daniel/reviews/fidelity/word-order-root-ch02.json": "a433cfd2e65ba84ba3f4c1e8a2694d1ea72db5109effe078f54128f1b0ae68f0",
+    "research/daniel/reviews/fidelity/word-order.json": "40dec6a09013ac7cabc797f9a6474bed574256022df458cc4138c652a1e79654"
   },
   "limitations": [
     "These are AI-assisted chapter-sized reviews, not independent specialist certification.",

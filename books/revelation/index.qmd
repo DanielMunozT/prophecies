@@ -10,4 +10,10 @@ The first planned study is **Revelation 13**. The findings will be added here wh
 
 The book structure is in place. No research chapters have been published yet.
 
+## Read Revelation
+
+[Open the Spanish study reader](https://prophecies.munoz.app/biblia/revelation/) for all twenty-two chapters, with Greek word identities, grammatical colors, optional transliteration, and a concordance across the book. This initial editorial edition documents its sources, translation decisions, and review limitations.
+
+[Read Revelation in English](https://prophecies.munoz.app/biblia/revelation/en.html), with singular and plural forms of address and the same original-language concordance.
+
 [Browse both books](../)
